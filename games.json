@@ -269,7 +269,7 @@
     "size": 2499580117,
     "sha256": "90c05a32a7b558d230a0116f1c47cef55f03166840e72d806127d50a99c67485",
     "version": "v1.1.9.0",
-    "scanned": ""
+    "scanned": "2026-12-28"
    },
    "windows": {
     "file": "CityLightsLoveBites-v1.1.9-CN.zip",
@@ -788,6 +788,38 @@
     "scanned": "2026-12-24"
    },
    "online": true
+  },
+  {
+   "id": "blacksouls2",
+   "name": "黑之魂2 BLACK SOULS II",
+   "name_hant": "黑之魂2 BLACK SOULS II",
+   "about": "踏入暗黑童话仙境寻找爱丽丝，在错综地图与强敌战斗中推进多线结局",
+   "about_hant": "踏入暗黑童話仙境尋找愛麗絲，在錯綜地圖與強敵戰鬥中推進多線結局",
+   "original": "BLACKSOULSII ~愛しき貴方へ贈る不思議の国~",
+   "part": "角色扮演 RPG",
+   "play": [
+    "回合制RPG",
+    "地牢探索"
+   ],
+   "score": 0,
+   "hours": 0,
+   "url": "https://huangyouku.com/g/blacksouls2",
+   "android": {
+    "file": "BlackSouls2-v4.4-Android.apk",
+    "size": 1922055190,
+    "sha256": "950f196e53da2caafd2892828b4a0521993b5b813b647cb2bb9b5d3fb490d5d0",
+    "version": "v4.4",
+    "scanned": "",
+    "first_run": "第一次打开会离线释放约 1.80 GB 数据，手机先留 6 GB 空间"
+   },
+   "windows": {
+    "file": "BlackSouls2-v4.4-CN.zip",
+    "size": 1854468200,
+    "sha256": "c102455ae1f0e7d9fb07f57365bba0594091fade08112ef35a7ecb7b652a53a5",
+    "version": "v4.4",
+    "scanned": ""
+   },
+   "online": false
   },
   {
    "id": "bodycount",
@@ -1344,11 +1376,11 @@
     "scanned": "2026-12-27"
    },
    "windows": {
-    "file": "Cursed-Armor-2-v7.28-CN.zip",
-    "size": 3930833141,
-    "sha256": "712171fe3b7c1d0f28c6902989f142d0ae54182adfb831ff2ccff526bfc224ae",
+    "file": "Cursed-Armor-2-v7.28-CN-r2.zip",
+    "size": 3930767208,
+    "sha256": "5825486f3bf2ffd61542d7847c99e77d2f8b7c8c55fe701ab3adc8f4f9c5034a",
     "version": "V7.28 + 独角兽牧场 DLC",
-    "scanned": "2026-12-25"
+    "scanned": ""
    },
    "online": true
   },
@@ -1493,7 +1525,7 @@
     "size": 3281094604,
     "sha256": "a9e7a037fbed5c95eeacb7b9a8f6d22915c09f06f490029074a0c45a180e47bb",
     "version": "v0.22.4",
-    "scanned": ""
+    "scanned": "2026-12-28"
    },
    "windows": {
     "file": "DesertStalker-v0.22.4-CN-r2.zip",
@@ -1682,14 +1714,14 @@
     "size": 2919566995,
     "sha256": "f8d38d180099513125b970aec99166b9dd55e2c9e7cb64ccb99a12f34d00e284",
     "version": "v1.0.10",
-    "scanned": ""
+    "scanned": "2026-12-28"
    },
    "windows": {
-    "file": "Unholy-Maiden-v1.0.10-CN-r2.zip",
-    "size": 2997914719,
-    "sha256": "f3d916f3c51ee87405dda99782d4d76e78e6f381f7ece1620ce4d96c6d5c4fc8",
+    "file": "Unholy-Maiden-v1.0.10-CN-r3.zip",
+    "size": 2997918713,
+    "sha256": "bb09844edab314eea545043b660914ac5d49beb1495899457fe43127f5b47881",
     "version": "v1.0.10",
-    "scanned": "2026-12-25"
+    "scanned": ""
    },
    "online": true
   },
@@ -2072,7 +2104,7 @@
     "version": "",
     "scanned": "2026-12-24"
    },
-   "online": true
+   "online": false
   },
   {
    "id": "friendship-with-benefits",
@@ -2439,7 +2471,7 @@
     "scanned": "2026-12-16"
    },
    "windows": null,
-   "online": true
+   "online": false
   },
   {
    "id": "hana-no-no-ni-saku",
@@ -2814,7 +2846,9 @@
    "original": "",
    "part": "角色扮演 RPG",
    "play": [
-    "回合制RPG"
+    "回合制RPG",
+    "养成调教",
+    "时间管理"
    ],
    "score": 0,
    "hours": 0,
@@ -2827,11 +2861,11 @@
     "scanned": "2026-12-25"
    },
    "windows": {
-    "file": "Hehuan-Sect-CN-r2.zip",
-    "size": 537605134,
-    "sha256": "74a07c501c7ba28d53f7689975210ee2ab6e931b7a4be445b5c6c32db0d6ca7f",
+    "file": "Hehuan-Sect-CN-r3.zip",
+    "size": 537609129,
+    "sha256": "7bac1e13f8bc5e15c0a692f0d37b2d64d89c173c2e78a73701b04279dfbf174c",
     "version": "Ver0.28",
-    "scanned": "2026-12-25"
+    "scanned": ""
    },
    "online": true
   },
@@ -3032,7 +3066,31 @@
     "version": "",
     "scanned": "2026-12-25"
    },
-   "online": true
+   "online": false
+  },
+  {
+   "id": "hushenshudaochang",
+   "name": "护身术道场",
+   "name_hant": "護身術道場",
+   "about": "在道场与海边小镇推进日常训练、小游戏与角色故事",
+   "about_hant": "在道場與海邊小鎮推進日常訓練、小遊戲與角色故事",
+   "original": "護身術道場 秘密のNTRレッスン",
+   "part": "经营养成",
+   "play": [
+    "养成调教"
+   ],
+   "score": 0,
+   "hours": 0,
+   "url": "https://huangyouku.com/g/hushenshudaochang",
+   "android": {
+    "file": "SelfDefenseDojo-v1.9.12-Android.apk",
+    "size": 941597969,
+    "sha256": "ec924a0ea594ae7c43acf7a1ea9429983a986f4acfcd34ea20ab4e83e9ae5e66",
+    "version": "v1.9.12",
+    "scanned": "2026-12-28"
+   },
+   "windows": null,
+   "online": false
   },
   {
    "id": "ikenai-dousei-life",
@@ -3281,6 +3339,32 @@
    "online": true
   },
   {
+   "id": "jinlinchizhongwu",
+   "name": "金鳞岂是池中物",
+   "name_hant": "金鱗豈是池中物",
+   "about": "以现代都市与商界风云为背景的长篇中文视觉小说",
+   "about_hant": "以現代都市與商界風雲為背景的長篇中文視覺小說",
+   "original": "",
+   "part": "剧情冒险",
+   "play": [
+    "视觉小说",
+    "文字冒险多选项"
+   ],
+   "score": 0,
+   "hours": 0,
+   "url": "https://huangyouku.com/g/jinlinchizhongwu",
+   "android": {
+    "file": "JinlinChizhongwu-v0.4-Android.apk",
+    "size": 2254421372,
+    "sha256": "e468a061cc6433d7a51ac2ee7e5db5baa35b6cca4966c155e018ec890527f68c",
+    "version": "v0.4",
+    "scanned": "2026-12-28",
+    "first_run": "第一次打开会释放内置数据，手机先留 5 GB 空间"
+   },
+   "windows": null,
+   "online": true
+  },
+  {
    "id": "jiuguinvshen",
    "name": "酒鬼女神的酒诡",
    "name_hant": "酒鬼女神的酒詭",
@@ -3308,6 +3392,38 @@
     "sha256": "de8ba8659695fa78e197ff5fdb1de9dfefaaa8b3bb5c409dde639437b8b783aa",
     "version": "v1.0.2 官中",
     "scanned": "2026-12-27"
+   },
+   "online": false
+  },
+  {
+   "id": "jiujiezhishang",
+   "name": "九界之上",
+   "name_hant": "九界之上",
+   "about": "扮演散修踏上修仙之路，在九界间历练、历劫并结识伙伴",
+   "about_hant": "扮演散修踏上修仙之路，在九界間歷練、歷劫並結識夥伴",
+   "original": "Above the Immortality Realm",
+   "part": "剧情冒险",
+   "play": [
+    "视觉小说",
+    "文字冒险多选项"
+   ],
+   "score": 0,
+   "hours": 0,
+   "url": "https://huangyouku.com/g/jiujiezhishang",
+   "android": {
+    "file": "AboveTheImmortalityRealm-v0.9.1-p-Android-v56.apk",
+    "size": 2048894859,
+    "sha256": "a6fa3f6c2998bd3d2f7bda715ad1da63a1634499acb87eda94d4dffc788fe62c",
+    "version": "v0.9.1-p",
+    "scanned": "2026-12-28",
+    "first_run": "第一次打开要解压约 2.01 GB 数据，手机先留 10 GB 空间"
+   },
+   "windows": {
+    "file": "AboveTheImmortalityRealm-v0.9.1-CN-PC.zip",
+    "size": 1596400794,
+    "sha256": "bab564fa4f6a308e0b1991209aca658b8a5e1dcd501cd8b0d5709f1e5c2dcf97",
+    "version": "v0.9.1-p",
+    "scanned": "2026-12-28"
    },
    "online": false
   },
@@ -3619,7 +3735,7 @@
     "scanned": "2026-12-16"
    },
    "windows": null,
-   "online": true
+   "online": false
   },
   {
    "id": "karigurashi-renai",
@@ -3669,11 +3785,11 @@
     "scanned": "2026-12-27"
    },
    "windows": {
-    "file": "KarrynsPrison-v1.3.1.69-CN.zip",
-    "size": 2363852990,
-    "sha256": "4a0a3ddc479def133d6510e4919251384fcf6258482c24da22e7c85243cd6934",
+    "file": "KarrynsPrison-v1.3.1.69-CN-r2.zip",
+    "size": 2363815928,
+    "sha256": "8f52cd20916be0bfe74d59fb7b7260b15078b2884825065cdc9b02e3c59af717",
     "version": "v1.3.1.69",
-    "scanned": "2026-12-25"
+    "scanned": ""
    },
    "online": true
   },
@@ -3955,11 +4071,11 @@
     "scanned": "2026-12-27"
    },
    "windows": {
-    "file": "Shackles-of-Kuber-v2.03-CN-r2.zip",
-    "size": 2087117126,
-    "sha256": "5107b338c1c363fc3a3f68d63067e3218187f8955cdfa1e5e36edb3e402cc74e",
+    "file": "Shackles-of-Kuber-v2.03-CN-r3.zip",
+    "size": 2087121121,
+    "sha256": "e0e70d2372aadab937254ea61140e080419c5a5181b8a9275bc7099112cd1f8f",
     "version": "V2.03",
-    "scanned": "2026-12-25"
+    "scanned": ""
    },
    "online": true
   },
@@ -4247,6 +4363,40 @@
     "scanned": "2026-12-01"
    },
    "online": true
+  },
+  {
+   "id": "lonarpg",
+   "name": "洛娜的世界",
+   "name_hant": "洛娜的世界",
+   "about": "像素风暗黑奇幻生存角色扮演，在 215 张地图里探索遗迹、收集装备并活下去",
+   "about_hant": "像素風暗黑奇幻生存角色扮演，在 215 張地圖裡探索遺蹟、收集裝備並活下去",
+   "original": "LonaRPG",
+   "part": "动作和其他",
+   "play": [
+    "动作RPG",
+    "生存建造",
+    "自由日程沙盒",
+    "QTE"
+   ],
+   "score": 0,
+   "hours": 0,
+   "url": "https://huangyouku.com/g/lonarpg",
+   "android": {
+    "file": "LonaRPG-B.0.10.8.22-Android.apk",
+    "size": 1252239243,
+    "sha256": "a7ac7cdf43291f7634adb6a2f891f6eef89943d5a3df7bcf4f611ef77926f06b",
+    "version": "B.0.10.8.22",
+    "scanned": "2026-12-28",
+    "first_run": "第一次打开要解压约 0.78 GB 数据，手机先留 8 GB 空间"
+   },
+   "windows": {
+    "file": "LonaRPG-B.0.10.8.22-CN.zip",
+    "size": 705446240,
+    "sha256": "744625915cd8f290af7effeee4a0b69ee53cf34f49d551e2e1eb9a56d634e488",
+    "version": "B.0.10.8.22",
+    "scanned": "2026-12-27"
+   },
+   "online": false
   },
   {
    "id": "lost-in-paradise",
@@ -4681,12 +4831,12 @@
    "hours": 0,
    "url": "https://huangyouku.com/g/monstergirlquest",
    "android": {
-    "file": "MGQ-Trilogy-Android.apk",
-    "size": 830848983,
-    "sha256": "a470ac000400ea128affded70e28d21915a19099bef5c885ecfd3aec9087a596",
+    "file": "MGQ-Trilogy-Android-r2.apk",
+    "size": 831827845,
+    "sha256": "ae6e008309f04dfbd081779c38e095b8695e277e7ea66c6a582bdfe750d4b702",
     "version": "ADV 三部曲合集",
-    "scanned": "2026-12-27",
-    "first_run": "第一次打开要允许读取存储，才读得到游戏资源"
+    "scanned": "2026-12-28",
+    "first_run": "这个安卓包只有 32 位，只支持 64 位应用的手机装不上；两个平台不是同一部：安卓版是原作 ADV 三部曲合集，电脑版是外传《Paradox RPG 终章》；第一次打开要允许读取存储，才读得到游戏资源"
    },
    "windows": {
     "file": "MGQ-Paradox-Part3-v3.06-CN.zip",
@@ -5003,11 +5153,11 @@
     "scanned": "2026-12-27"
    },
    "windows": {
-    "file": "My-Happy-Life-v1.9.0-CN.zip",
-    "size": 1633758845,
-    "sha256": "f1caf355581ae2e87f5de839c77f614bd624b52ea4cfd7a623b8cc89e3cbe046",
+    "file": "My-Happy-Life-v1.9.0-CN-r2.zip",
+    "size": 1633762249,
+    "sha256": "b3e6e60e40e3ea071ebce4c439585a5620547e9882cf9131c804c93fac746a04",
     "version": "V1.9.0",
-    "scanned": "2026-12-25"
+    "scanned": ""
    },
    "online": true
   },
@@ -5876,11 +6026,11 @@
    "hours": 0,
    "url": "https://huangyouku.com/g/peepingofficeworker",
    "android": {
-    "file": "PeepingOfficeWorker-v1.3.2-Android-r2.apk",
-    "size": 565921604,
-    "sha256": "169ef0b4ce518f39fee45a00a132b6472ef42fdbeebc294a9c4ec52536596951",
+    "file": "PeepingOfficeWorker-v1.3.2-Android-r4.apk",
+    "size": 565925700,
+    "sha256": "a01963dab344a02ce61f6284f7cfff50e73a60b3ac541576964561d5ce043d57",
     "version": "1.3.2",
-    "scanned": "2026-12-27",
+    "scanned": "2026-12-28",
     "first_run": "第一次打开会下载约 2.1 GB 游戏数据，请连 Wi-Fi，手机先留 8 GB 空间"
    },
    "windows": {
@@ -5975,7 +6125,8 @@
     "size": 413442030,
     "sha256": "202c2634159ec37298044e0fe61dfbdaa06264a13814c73bc2a743d934d3669e",
     "version": "1.01",
-    "scanned": "2026-12-12"
+    "scanned": "2026-12-12",
+    "first_run": "这个安卓包只有 32 位，只支持 64 位应用的手机装不上"
    },
    "windows": {
     "file": "pocket-touch-simulation-windows-261210.zip",
@@ -6239,7 +6390,7 @@
     "size": 3915605102,
     "sha256": "8832f61e2b686d0951827948ace8593a6d3b104688505be0db1d572f4a248671",
     "version": "v1.30 官中",
-    "scanned": ""
+    "scanned": "2026-12-28"
    },
    "online": false
   },
@@ -6407,6 +6558,38 @@
    "online": false
   },
   {
+   "id": "renjianmuchang",
+   "name": "人间牧场～实习篇～",
+   "name_hant": "人間牧場～實習篇～",
+   "about": "在牧场牛舍、森林与山间小屋之间自由探索与对话调查，推进多分支流程的短篇探索 RPG",
+   "about_hant": "在牧場牛舍、森林與山間小屋之間自由探索與對話調查，推進多分支流程的短篇探索 RPG",
+   "original": "人間牧場〜実習編〜",
+   "part": "剧情冒险",
+   "play": [
+    "视觉小说",
+    "文字冒险多选项",
+    "点击探索"
+   ],
+   "score": 0,
+   "hours": 0,
+   "url": "https://huangyouku.com/g/renjianmuchang",
+   "android": {
+    "file": "HumanRanch-CN-Android.apk",
+    "size": 485206795,
+    "sha256": "16ca6d8181544d7dce1cc16708e0eebe8a5f72f4f706786c1f8941ecd62522f8",
+    "version": "官中版",
+    "scanned": ""
+   },
+   "windows": {
+    "file": "HumanRanch-CN.zip",
+    "size": 554364950,
+    "sha256": "d1f17b7a7dceb8ee40e6baca4e06fd2f8b46990b1cba1da733d8932e166c38e1",
+    "version": "官中版",
+    "scanned": ""
+   },
+   "online": true
+  },
+  {
    "id": "reverse-system",
    "name": "逆转系统",
    "name_hant": "逆轉系統",
@@ -6441,8 +6624,8 @@
    "id": "riko-no-fushigi-na-otsukai",
    "name": "莉可的不可思议差事",
    "name_hant": "莉可的不可思議差事",
-   "about": "新人女仆莉可在奇幻城镇与多层地下城中实时战斗、收集宝物并完成主人交代的差事。",
-   "about_hant": "新人女僕莉可在奇幻城鎮與多層地下城中即時戰鬥、收集寶物並完成主人交代的差事。",
+   "about": "新人女仆莉可在奇幻城镇与地下城之间跑腿、探索并实时战斗的动作RPG。",
+   "about_hant": "新人女僕莉可在奇幻城鎮與地下城之間跑腿、探索並即時戰鬥的動作RPG。",
    "original": "リコの不思議なお使い",
    "part": "动作和其他",
    "play": [
@@ -7007,6 +7190,71 @@
    "online": true
   },
   {
+   "id": "shengqishilika",
+   "name": "圣骑士莉卡物语 白翼与淫翼姐妹",
+   "name_hant": "聖騎士莉卡物語 白翼與淫翼姐妹",
+   "about": "圣骑士莉卡挥剑讨伐魔物、连招破防的 3D 横版动作冒险",
+   "about_hant": "聖騎士莉卡揮劍討伐魔物、連招破防的 3D 橫向捲軸動作冒險",
+   "original": "聖騎士リッカの物語 白翼と淫翼の姉妹",
+   "part": "动作和其他",
+   "play": [
+    "横版动作",
+    "3D动作"
+   ],
+   "score": 0,
+   "hours": 0,
+   "url": "https://huangyouku.com/g/shengqishilika",
+   "android": {
+    "file": "HolyKnightRicca-v1.3.2-Android-v55.apk",
+    "size": 565929796,
+    "sha256": "f8313c5c6d33f6e0b757cd83ab1d15e246a4485a5aadd97a16b8ca951188f856",
+    "version": "v1.3.2",
+    "scanned": "2026-12-28",
+    "first_run": "第一次打开会下载约 3.78 GB 游戏数据并解压，请连 Wi-Fi，手机先留 12 GB 空间"
+   },
+   "windows": {
+    "file": "HolyKnightRicca-v1.4.1-CN-PC.zip",
+    "size": 4026001868,
+    "sha256": "c97bb4c4ea5bce799f0c6481968b22c8a87ca3a9dd9c5ea63767ec8b79049310",
+    "version": "v1.4.1",
+    "scanned": ""
+   },
+   "online": false
+  },
+  {
+   "id": "shezhijiaoxiangqu",
+   "name": "蛇之交响曲 Symphony of the Serpent",
+   "name_hant": "蛇之交響曲 Symphony of the Serpent",
+   "about": "与伙伴结伴深入神秘地域，在探索、解谜与多线剧情中揭开真相",
+   "about_hant": "與夥伴結伴深入神秘地域，在探索、解謎與多線劇情中揭開真相",
+   "original": "Symphony of the Serpent",
+   "part": "自由日程沙盒",
+   "play": [
+    "自由日程沙盒",
+    "恋爱模拟",
+    "回合制RPG",
+    "小游戏合集"
+   ],
+   "score": 0,
+   "hours": 0,
+   "url": "https://huangyouku.com/g/shezhijiaoxiangqu",
+   "android": {
+    "file": "SymphonyOfTheSerpent-v71071-Android.apk",
+    "size": 1723460516,
+    "sha256": "8d35f758dd5f87e02819393b84c42cbba0579e8a9a922704832a20bfcc5e9c67",
+    "version": "v.71071",
+    "scanned": "2026-12-28"
+   },
+   "windows": {
+    "file": "SymphonyOfTheSerpent-v77102-CN-PC.zip",
+    "size": 6945813968,
+    "sha256": "dd31cb24d2a0c21253dc53547bfd5e8f3d8d0dcb4cb99144ac9ab0a089f7e86d",
+    "version": "v.77102",
+    "scanned": ""
+   },
+   "online": true
+  },
+  {
    "id": "shikan",
    "name": "死馆 濒死轮回的卿于馆中萌生的憎恶",
    "name_hant": "死館 瀕死輪迴的卿於館中萌生的憎惡",
@@ -7081,7 +7329,8 @@
     "size": 114484648,
     "sha256": "e17bf89c85f859567a5cba2456857aaf84af3bdedd478e319d1ee15b30427c6f",
     "version": "",
-    "scanned": "2026-12-12"
+    "scanned": "2026-12-12",
+    "first_run": "这个安卓包只有 32 位，只支持 64 位应用的手机装不上"
    },
    "windows": {
     "file": "shirokishi-choukyou-windows-260314.zip",
@@ -7169,7 +7418,7 @@
     "size": 2590187769,
     "sha256": "3500702c2b9dd53d678b2a815e2c650745019eb0f0f7d7be26ad475bca6ecd8c",
     "version": "1.3.1",
-    "scanned": ""
+    "scanned": "2026-12-28"
    },
    "online": false
   },
@@ -8248,11 +8497,11 @@
     "scanned": "2026-12-27"
    },
    "windows": {
-    "file": "TowerOfTrample-v1.3.1-CN.zip",
-    "size": 3217644338,
-    "sha256": "a53ebb4788b84d5a101cd738180d1d0ccb7346f0560407500458a7bf6d6488ab",
+    "file": "TowerOfTrample-v1.3.1-CN-r2.zip",
+    "size": 3217646156,
+    "sha256": "8c8e7682e093451650d586059e7af418c62b31130a3dec5211c595c3da38e2f7",
     "version": "v1.3.1",
-    "scanned": ""
+    "scanned": "2026-12-28"
    },
    "online": false
   },
@@ -8775,7 +9024,7 @@
     "size": 2805674350,
     "sha256": "bb31f30c2af74116e9545e09ee39c093e6078e764f276280b4dd6d1506bef490",
     "version": "Season 3 (100% 完结版)",
-    "scanned": ""
+    "scanned": "2026-12-28"
    },
    "online": true
   },
@@ -8863,7 +9112,7 @@
     "size": 3737688854,
     "sha256": "e9499ae10724fd31d7aedf5738f41903120f429bbe891ffa20f3d77225a88015",
     "version": "v1.3.3",
-    "scanned": ""
+    "scanned": "2026-12-28"
    },
    "windows": {
     "file": "Fallen-Priestess-v1.3.2-CN.zip",
@@ -8947,13 +9196,46 @@
     "scanned": "2026-12-27"
    },
    "windows": {
-    "file": "Melancholianna-CN.zip",
-    "size": 700088843,
-    "sha256": "cbdf2c339f7f0862457036b32f4cf1fe33643cd0abde788b26006481377e38c7",
+    "file": "Melancholianna-CN-r2.zip",
+    "size": 700092246,
+    "sha256": "977aa0b4415b0baa76177834ca3777c1bd34e6f768b01fe66c0676f7cf901a39",
     "version": "汉化版",
-    "scanned": "2026-12-27"
+    "scanned": ""
    },
    "online": true
+  },
+  {
+   "id": "yuduguer",
+   "name": "欲都孤儿",
+   "name_hant": "欲都孤兒",
+   "about": "以孤儿院学生视角在小镇打工、上学并管理日常状态的开源 HTML 文字生存游戏",
+   "about_hant": "以孤兒院學生視角在小鎮打工、上學並管理日常狀態的開源 HTML 文字生存遊戲",
+   "original": "Degrees of Lewdity",
+   "part": "自由日程沙盒",
+   "play": [
+    "自由日程沙盒",
+    "文字冒险多选项",
+    "时间管理",
+    "换装"
+   ],
+   "score": 0,
+   "hours": 0,
+   "url": "https://huangyouku.com/g/yuduguer",
+   "android": {
+    "file": "DegreesOfLewdity-v0.5.12.13-CN-Android.apk",
+    "size": 52065796,
+    "sha256": "ab2198ce7fab9497813ec02c69277ebb29fe7e1b4908836e7f20853dd2662724",
+    "version": "v0.5.12.13",
+    "scanned": "2026-12-28"
+   },
+   "windows": {
+    "file": "DegreesOfLewdity-v0.5.12.13-CN-PC.zip",
+    "size": 45097306,
+    "sha256": "6531453189ff907f8a45dad76ed85bc0472525f19baaae9acbebcf637b5f566d",
+    "version": "v0.5.12.13",
+    "scanned": "2026-12-28"
+   },
+   "online": false
   },
   {
    "id": "yukemuri-hitozuma-bojou-tabi",
@@ -9037,5 +9319,139 @@
    "online": true
   }
  ],
- "changes": []
+ "changes": [
+  [
+   "2026-12-29",
+   "hushenshudaochang",
+   "护身术道场",
+   "護身術道場",
+   "新增"
+  ],
+  [
+   "2026-12-29",
+   "myhappylife",
+   "我的幸福人生",
+   "我的幸福人生",
+   "换了电脑版"
+  ],
+  [
+   "2026-12-29",
+   "karrynsprison",
+   "卡琳的监狱",
+   "卡琳的監獄",
+   "换了电脑版"
+  ],
+  [
+   "2026-12-29",
+   "shezhijiaoxiangqu",
+   "蛇之交响曲 Symphony of the Serpent",
+   "蛇之交響曲 Symphony of the Serpent",
+   "新增"
+  ],
+  [
+   "2026-12-29",
+   "cursedarmor2",
+   "诅咒铠甲2：灵魔女传奇",
+   "詛咒鎧甲2：靈魔女傳奇",
+   "换了电脑版"
+  ],
+  [
+   "2026-12-29",
+   "dushenshengnv",
+   "渎神圣女",
+   "瀆神聖女",
+   "换了电脑版"
+  ],
+  [
+   "2026-12-29",
+   "lonarpg",
+   "洛娜的世界",
+   "洛娜的世界",
+   "新增"
+  ],
+  [
+   "2026-12-29",
+   "shengqishilika",
+   "圣骑士莉卡物语 白翼与淫翼姐妹",
+   "聖騎士莉卡物語 白翼與淫翼姐妹",
+   "新增"
+  ],
+  [
+   "2026-12-29",
+   "monstergirlquest",
+   "勇者大战魔物娘",
+   "勇者大戰魔物娘",
+   "换了安卓包"
+  ],
+  [
+   "2026-12-29",
+   "peepingofficeworker",
+   "办公室的窥视",
+   "辦公室的窺視",
+   "换了安卓包"
+  ],
+  [
+   "2026-12-29",
+   "blacksouls2",
+   "黑之魂2 BLACK SOULS II",
+   "黑之魂2 BLACK SOULS II",
+   "新增"
+  ],
+  [
+   "2026-12-29",
+   "jiujiezhishang",
+   "九界之上",
+   "九界之上",
+   "新增"
+  ],
+  [
+   "2026-12-29",
+   "renjianmuchang",
+   "人间牧场～实习篇～",
+   "人間牧場～實習篇～",
+   "新增"
+  ],
+  [
+   "2026-12-29",
+   "kubeierdejiasuo",
+   "库贝尔的枷锁",
+   "庫貝爾的枷鎖",
+   "换了电脑版"
+  ],
+  [
+   "2026-12-29",
+   "hehuanzongnvxiuchuan",
+   "合欢宗女修传",
+   "合歡宗女修傳",
+   "换了电脑版"
+  ],
+  [
+   "2026-12-29",
+   "toweroftrample",
+   "践踏之塔",
+   "踐踏之塔",
+   "换了电脑版"
+  ],
+  [
+   "2026-12-29",
+   "yuduguer",
+   "欲都孤儿",
+   "欲都孤兒",
+   "新增"
+  ],
+  [
+   "2026-12-29",
+   "youyudeanna",
+   "忧郁的安娜",
+   "憂鬱的安娜",
+   "换了电脑版"
+  ],
+  [
+   "2026-12-29",
+   "jinlinchizhongwu",
+   "金鳞岂是池中物",
+   "金鱗豈是池中物",
+   "新增"
+  ]
+ ]
 }

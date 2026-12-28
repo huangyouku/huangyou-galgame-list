@@ -1,6 +1,8 @@
-# 免費黃油資源下載清單：304 款中文 Galgame 和成人遊戲
+# 免費黃油網站「黃油庫」：313 款黃遊和中文 Galgame 下載清單
 
-Android 直裝 **304** 款，電腦版 **218** 款，蘋果手機能線上玩 **165** 款。不用註冊，不走雲端硬碟，沒有解壓縮密碼。
+Android 直裝 **313** 款，電腦版 **225** 款，蘋果手機能線上玩 **164** 款。不用註冊，不走雲端硬碟，沒有解壓縮密碼。
+
+想找黃油網站、黃遊網站的話，這一頁不是網址導航，是能直接下載的黃油資源清單，成人遊戲（Hgame）的大小和掃毒日期都寫在表裡。
 
 在這一頁按 Ctrl+F 搜名字，中文名和原名都搜得到。點名字進下載頁，按鈕在第一屏。覺得有用點一下右上角的 Star，下次好找。
 
@@ -10,11 +12,28 @@ Android 直裝 **304** 款，電腦版 **218** 款，蘋果手機能線上玩 **
 
 - [熱門 20 款](#熱門-20-款)
 - [Galgame 和視覺小說（92）](#galgame-和視覺小說92)
-- [劇情冒險（42）](#劇情冒險42)
-- [自由日程沙盒（51）](#自由日程沙盒51)
-- [角色扮演 RPG（50）](#角色扮演-rpg50)
-- [經營養成（37）](#經營養成37)
-- [動作和其他（32）](#動作和其他32)
+- [劇情冒險（45）](#劇情冒險45)
+- [自由日程沙盒（53）](#自由日程沙盒53)
+- [角色扮演 RPG（51）](#角色扮演-rpg51)
+- [經營養成（38）](#經營養成38)
+- [動作和其他（34）](#動作和其他34)
+
+## 最近更新
+
+| 日⁠期 | 遊⁠戲 | 變⁠動 |
+|---|---|---|
+| 2026-12-29 | [護身術道場](https://huangyouku.com/zh-hant/g/hushenshudaochang) | 新增 |
+| 2026-12-29 | [我的幸福人生](https://huangyouku.com/zh-hant/g/myhappylife) | 換了電腦版 |
+| 2026-12-29 | [卡琳的監獄](https://huangyouku.com/zh-hant/g/karrynsprison) | 換了電腦版 |
+| 2026-12-29 | [蛇之交響曲 Symphony of the Serpent](https://huangyouku.com/zh-hant/g/shezhijiaoxiangqu) | 新增 |
+| 2026-12-29 | [詛咒鎧甲2：靈魔女傳奇](https://huangyouku.com/zh-hant/g/cursedarmor2) | 換了電腦版 |
+| 2026-12-29 | [瀆神聖女](https://huangyouku.com/zh-hant/g/dushenshengnv) | 換了電腦版 |
+| 2026-12-29 | [洛娜的世界](https://huangyouku.com/zh-hant/g/lonarpg) | 新增 |
+| 2026-12-29 | [聖騎士莉卡物語 白翼與淫翼姐妹](https://huangyouku.com/zh-hant/g/shengqishilika) | 新增 |
+| 2026-12-29 | [勇者大戰魔物娘](https://huangyouku.com/zh-hant/g/monstergirlquest) | 換了 Android 包 |
+| 2026-12-29 | [辦公室的窺視](https://huangyouku.com/zh-hant/g/peepingofficeworker) | 換了 Android 包 |
+| 2026-12-29 | [黑之魂2 BLACK SOULS II](https://huangyouku.com/zh-hant/g/blacksouls2) | 新增 |
+| 2026-12-29 | [九界之上](https://huangyouku.com/zh-hant/g/jiujiezhishang) | 新增 |
 
 ## 熱門 20 款
 
@@ -24,6 +43,7 @@ Android 直裝 **304** 款，電腦版 **218** 款，蘋果手機能線上玩 **
 | [緋月仙行錄](https://huangyouku.com/zh-hant/g/feiyuexianxinglu) | 亡國公主從頭修仙，一路打回去 | 2.07 GB | 3.74 GB | ✓ |
 | [永恆世界](https://huangyouku.com/zh-hant/g/eternumplay) | 連上虛擬世界的高中生活，在魔法學院、西部小鎮和霓虹街區之間來回跑 | 4.09 GB | 11.99 GB | ✓ |
 | [社群審查DX](https://huangyouku.com/zh-hant/g/thecensordx) | 扮演社群平台內容審查員，白天審核帖子，下班走訪公寓居民推進多線劇情 | 1.45 GB \* | 915 MB | — |
+| [護身術道場](https://huangyouku.com/zh-hant/g/hushenshudaochang) | 在道場與海邊小鎮推進日常訓練、小遊戲與角色故事 | 942 MB | — | — |
 | [我的幸福人生](https://huangyouku.com/zh-hant/g/myhappylife) | 車禍後在陌生的城市醒來，107 個任務 | 992 MB | 1.63 GB | ✓ |
 | [棘罪修女 ThornSin](https://huangyouku.com/zh-hant/g/jizuixiunv) | 修女闖地牢，邊走邊收集聖遺物的橫向捲軸動作 | 1.3 GB \* | 870 MB | — |
 | [殭屍生活](https://huangyouku.com/zh-hant/g/zombiesretreat) | 末日佐米營地的像素生存角色扮演，白天搜尋物資、整修據點並推進故事 | 1.94 GB | 1.99 GB | ✓ |
@@ -39,7 +59,6 @@ Android 直裝 **304** 款，電腦版 **218** 款，蘋果手機能線上玩 **
 | [沙漠追獵者](https://huangyouku.com/zh-hant/g/desertstalker) | 穿越荒漠與遺蹟據點的 3D 冒險視覺小說，在旅途中結識夥伴並推進多線劇情 | 3.28 GB | 7.92 GB | ✓ |
 | [後宮酒店](https://huangyouku.com/zh-hant/g/harem-hotel) | 繼承異國酒店，通過經營設施、安排時段和培養角色數值來推進多角色故事線的3DCG沙盒養成遊戲。 | 1.87 GB | 14.09 GB | — |
 | [夏日狂歡](https://huangyouku.com/zh-hant/g/samabake-scramble) | 在海邊小鎮的暑假裡觀察並介入居民們自主生活的 3D 社群觀察模擬遊戲。 | 566 MB \* | 10.27 GB | — |
-| [哥特少女勇闖惡魔城2](https://huangyouku.com/zh-hant/g/sinisistar) | 像素畫的末日世界，修女對上巨大的怪物 | 566 MB \* | 2.59 GB | — |
 
 ## Galgame 和視覺小說（92）
 
@@ -140,7 +159,7 @@ Android 直裝 **304** 款，電腦版 **218** 款，蘋果手機能線上玩 **
 | [箱庭的學園](https://huangyouku.com/zh-hant/g/hakoniwa-no-gakuen) | 箱庭の学園 | 5.78 | 7 小時 | 237 MB | — | 2026-12-16 |
 | [妻色少女](https://huangyouku.com/zh-hant/g/tsumairo-shoujo) | 妻色少女 ～ふうふせいかつ、始めます～ | 5.71 | 2 小時 | 415 MB | — | 2026-12-17 |
 
-## 劇情冒險（42）
+## 劇情冒險（45）
 
 | 遊⁠戲 | 原⁠名 | 玩⁠法 | A⁠n⁠d⁠r⁠o⁠i⁠d | 電⁠腦 | 線⁠上⁠玩 | 掃⁠毒 |
 |---|---|---|---|---|---|---|
@@ -159,6 +178,8 @@ Android 直裝 **304** 款，電腦版 **218** 款，蘋果手機能線上玩 **
 | [跨界](https://huangyouku.com/zh-hant/g/cross-realms) | Cross Realms | 視覺小說、文字冒險多選項 | 3.52 GB | 5.34 GB | — | 2026-12-10 |
 | [繼母和我做色情片](https://huangyouku.com/zh-hant/g/stepmom-porn) | 淫乱ドＭ豊満ママ | 視覺小說、文字冒險多選項 | 821 MB | 4.38 GB | — | 2026-12-11 |
 | [罪惡的快感](https://huangyouku.com/zh-hant/g/guilty-pleasure) | Guilty Pleasure | 視覺小說、文字冒險多選項 | 4.12 GB | 4.18 GB | ✓ | 2026-12-24 |
+| [九界之上](https://huangyouku.com/zh-hant/g/jiujiezhishang) | Above the Immortality Realm | 視覺小說、文字冒險多選項 | 2.05 GB \* | 1.6 GB | — | 2026-12-28 |
+| [人間牧場～實習篇～](https://huangyouku.com/zh-hant/g/renjianmuchang) | 人間牧場〜実習編〜 | 視覺小說、文字冒險多選項 | 485 MB | 554 MB | ✓ | — |
 | [遠離家園](https://huangyouku.com/zh-hant/g/away-from-home) | Away from Home | 視覺小說、文字冒險多選項 | 4.04 GB | 3.97 GB | ✓ | 2026-12-01 |
 | [社團夥伴](https://huangyouku.com/zh-hant/g/circlemate) | CIRCLEMATE サークルメイト | 視覺小說 | 566 MB \* | 1.79 GB | — | 2026-12-25 |
 | [NL四重奏](https://huangyouku.com/zh-hant/g/divagate) | Divagate | 解謎逃脫、點擊探索 | 612 MB | 644 MB | ✓ | 2026-12-01 |
@@ -180,6 +201,7 @@ Android 直裝 **304** 款，電腦版 **218** 款，蘋果手機能線上玩 **
 | [咖啡時間：神秘誘惑](https://huangyouku.com/zh-hant/g/coffee-break) | Coffee Break | 視覺小說、文字冒險多選項 | 1.78 GB | 1.73 GB | ✓ | 2026-12-01 |
 | [淫婦](https://huangyouku.com/zh-hant/g/jezebel) | Jezebel | 視覺小說、文字冒險多選項 | 2.01 GB | 2.01 GB | ✓ | 2026-12-01 |
 | [跨界沉淪：性愛摔跤秀](https://huangyouku.com/zh-hant/g/going-over) | Going Over | 視覺小說、文字冒險多選項 | 2.95 GB | 2.92 GB | ✓ | 2026-12-01 |
+| [金鱗豈是池中物](https://huangyouku.com/zh-hant/g/jinlinchizhongwu) |  | 視覺小說、文字冒險多選項 | 2.25 GB \* | — | ✓ | 2026-12-28 |
 | [兩極分化：全動態後宮懸疑](https://huangyouku.com/zh-hant/g/polarity) | Polarity | 視覺小說、文字冒險多選項 | 2.12 GB | 2.09 GB | ✓ | 2026-12-01 |
 | [斬男無數：快感與生存](https://huangyouku.com/zh-hant/g/bodycount) | Bodycount | 視覺小說、文字冒險多選項 | 1.9 GB | 1.89 GB | ✓ | 2026-12-01 |
 | [血親：末日家族的交配](https://huangyouku.com/zh-hant/g/kindread-the-redburns) | Kindread: The Redburns | 視覺小說、文字冒險多選項 | 643 MB | 619 MB | ✓ | 2026-12-01 |
@@ -187,17 +209,17 @@ Android 直裝 **304** 款，電腦版 **218** 款，蘋果手機能線上玩 **
 | [診療室誘惑：心理醫生與女病人的越界肉慾](https://huangyouku.com/zh-hant/g/the-session) | The Session | 視覺小說 | 561 MB | 585 MB | ✓ | 2026-12-25 |
 | [蜂后：墮落與崛起](https://huangyouku.com/zh-hant/g/quean-bee) | Quean Bee | 視覺小說、文字冒險多選項 | 629 MB | 636 MB | ✓ | 2026-12-01 |
 
-## 自由日程沙盒（51）
+## 自由日程沙盒（53）
 
 | 遊⁠戲 | 原⁠名 | 玩⁠法 | A⁠n⁠d⁠r⁠o⁠i⁠d | 電⁠腦 | 線⁠上⁠玩 | 掃⁠毒 |
 |---|---|---|---|---|---|---|
 | [社群審查DX](https://huangyouku.com/zh-hant/g/thecensordx) | The Censor | 點擊探索 | 1.45 GB \* | 915 MB | — | 2026-12-25 |
-| [我的幸福人生](https://huangyouku.com/zh-hant/g/myhappylife) | My Happy Life | 回合制RPG | 992 MB | 1.63 GB | ✓ | 2026-12-25 |
+| [我的幸福人生](https://huangyouku.com/zh-hant/g/myhappylife) | My Happy Life | 回合制RPG | 992 MB | 1.63 GB | ✓ | — |
 | [極品採花郎](https://huangyouku.com/zh-hant/g/romanticescapades) | Romantic Escapades | 養成調教、戀愛模擬 | 566 MB \* | 8.05 GB | — | — |
-| [愛慾之都 City Lights Love Bites](https://huangyouku.com/zh-hant/g/aiyuzhidu) | City Lights Love Bites | 戀愛模擬、視覺小說 | 2.5 GB | 34.82 GB | ✓ | — |
+| [愛慾之都 City Lights Love Bites](https://huangyouku.com/zh-hant/g/aiyuzhidu) | City Lights Love Bites | 戀愛模擬、視覺小說 | 2.5 GB | 34.82 GB | ✓ | 2026-12-25 |
 | [沙漠追獵者](https://huangyouku.com/zh-hant/g/desertstalker) | Desert Stalker | 視覺小說、點擊探索 | 3.28 GB | 7.92 GB | ✓ | — |
 | [夏日狂歡](https://huangyouku.com/zh-hant/g/samabake-scramble) | サマバケ！すくらんぶる | 戀愛模擬、換裝 | 566 MB \* | 10.27 GB | — | 2026-12-07 |
-| [新生也瘋狂 第3季](https://huangyouku.com/zh-hant/g/xinshengyefengkuang) | FreshWomen - Season 3 | 視覺小說、時間管理 | 2.29 GB \* | 2.81 GB | ✓ | — |
+| [新生也瘋狂 第3季](https://huangyouku.com/zh-hant/g/xinshengyefengkuang) | FreshWomen - Season 3 | 視覺小說、時間管理 | 2.29 GB \* | 2.81 GB | ✓ | 2026-12-27 |
 | [我的可愛室友2](https://huangyouku.com/zh-hant/g/my-cute-roommate-2) | My Cute Roommate 2 | 小遊戲合集、點擊探索 | 1.28 GB | 4.78 GB | — | 2026-12-16 |
 | [幸福島幻想](https://huangyouku.com/zh-hant/g/happyislandfantasy) | Happy Island Fantasy | 小遊戲合集 | 566 MB \* | 7.45 GB | — | — |
 | [我的真實慾望](https://huangyouku.com/zh-hant/g/my-real-desire) | My Real Desire | 戀愛模擬、點擊探索 | 1.75 GB | 5.91 GB | ✓ | 2026-12-15 |
@@ -205,6 +227,7 @@ Android 直裝 **304** 款，電腦版 **218** 款，蘋果手機能線上玩 **
 | [異世界覺醒](https://huangyouku.com/zh-hant/g/isekai-awakening) | Isekai Awakening | 養成調教、點擊探索 | 338 MB | 437 MB | ✓ | 2026-12-22 |
 | [我的世界H版](https://huangyouku.com/zh-hant/g/hornycraft) | Hornycraft | 點擊探索、小遊戲合集 | 3.13 GB | 3.89 GB | ✓ | 2026-12-26 |
 | [康乃馨俱樂部](https://huangyouku.com/zh-hant/g/kangnaixinjulebu) | Pale Carnations | 視覺小說、時間管理 | 4.04 GB | 13.8 GB | ✓ | — |
+| [蛇之交響曲 Symphony of the Serpent](https://huangyouku.com/zh-hant/g/shezhijiaoxiangqu) | Symphony of the Serpent | 戀愛模擬、回合制RPG | 1.72 GB | 6.95 GB | ✓ | — |
 | [在末日中墮落的女友](https://huangyouku.com/zh-hant/g/matsujitsu-no-kanojo) | 末日の中で彼女が堕落した2.0 | 回合制RPG、時間管理 | 1.02 GB | 1.07 GB | ✓ | 2026-12-12 |
 | [逃出哥布林洞穴](https://huangyouku.com/zh-hant/g/goblin-cave-escape) | ゴブリン洞窟からの脱出～スカーレットの受難～ | 解謎逃脫、時間管理 | 407 MB | 473 MB | ✓ | 2026-12-11 |
 | [淫慾之罪](https://huangyouku.com/zh-hant/g/lustful-sin) | Lustful Sin | 養成調教、視覺小說 | 2.96 GB | 3.03 GB | ✓ | 2026-12-25 |
@@ -236,21 +259,22 @@ Android 直裝 **304** 款，電腦版 **218** 款，蘋果手機能線上玩 **
 | [星夢](https://huangyouku.com/zh-hant/g/stellar-dream) | Stellar Dream | 視覺小說、回合制RPG | 941 MB | 940 MB | ✓ | 2026-12-01 |
 | [淫蕩之家](https://huangyouku.com/zh-hant/g/the-lewdest-house) | The Lewdest House | 視覺小說、小遊戲合集 | 754 MB | 749 MB | ✓ | 2026-12-03 |
 | [色情傳送門](https://huangyouku.com/zh-hant/g/porntals) | Por(n)tals | 視覺小說、戀愛模擬 | 3.96 GB | 5.61 GB | ✓ | 2026-12-21 |
-| [走出青春期](https://huangyouku.com/zh-hant/g/out-of-puberty) | Out of Puberty: Reimagined | 視覺小說、點擊探索 | 3.89 GB | 4.55 GB | ✓ | 2026-12-17 |
 | [侵蝕的人偶](https://huangyouku.com/zh-hant/g/damon) | Damon | 點擊探索 | 2.66 GB | 2.72 GB | ✓ | 2026-12-16 |
+| [走出青春期](https://huangyouku.com/zh-hant/g/out-of-puberty) | Out of Puberty: Reimagined | 視覺小說、點擊探索 | 3.89 GB | 4.55 GB | ✓ | 2026-12-17 |
+| [欲都孤兒](https://huangyouku.com/zh-hant/g/yuduguer) | Degrees of Lewdity | 文字冒險多選項、時間管理 | 52 MB | 45 MB | — | 2026-12-28 |
 | [H與女僕與無人島](https://huangyouku.com/zh-hant/g/h-maid-mujintou) |  | 換裝 | 1.17 GB | 1.2 GB | ✓ | 2026-12-11 |
 | [小杯咖啡](https://huangyouku.com/zh-hant/g/small-coffee) | Small Coffee | 戀愛模擬、點擊探索 | 2.51 GB | 2.52 GB | — | 2026-12-01 |
 | [被奪走的夏天](https://huangyouku.com/zh-hant/g/summer-stolen-paradise) | Summer Stolen Paradise | 時間管理、小遊戲合集 | 925 MB | 4.18 GB | ✓ | 2026-12-14 |
 | [炮友關係：肉體之交](https://huangyouku.com/zh-hant/g/friendship-with-benefits) | Friendship with Benefits | 視覺小說、文字冒險多選項 | 838 MB | 865 MB | ✓ | 2026-12-01 |
 
-## 角色扮演 RPG（50）
+## 角色扮演 RPG（51）
 
 | 遊⁠戲 | 原⁠名 | 玩⁠法 | A⁠n⁠d⁠r⁠o⁠i⁠d | 電⁠腦 | 線⁠上⁠玩 | 掃⁠毒 |
 |---|---|---|---|---|---|---|
 | [緋月仙行錄](https://huangyouku.com/zh-hant/g/feiyuexianxinglu) | 緋月仙行錄 | 回合制RPG | 2.07 GB | 3.74 GB | ✓ | 2026-12-25 |
-| [卡琳的監獄](https://huangyouku.com/zh-hant/g/karrynsprison) | Karryn's Prison | 回合制RPG、時間管理 | 2.25 GB | 2.36 GB | ✓ | 2026-12-25 |
+| [卡琳的監獄](https://huangyouku.com/zh-hant/g/karrynsprison) | Karryn's Prison | 回合制RPG、時間管理 | 2.25 GB | 2.36 GB | ✓ | — |
 | [奇異聖地](https://huangyouku.com/zh-hant/g/bizzare-holyland) | BizzareHolyLand | 回合制RPG、地牢探索 | 2.72 GB | 5.24 GB | ✓ | 2026-12-16 |
-| [影色漸染 ～阿斯林頓的妹神官～](https://huangyouku.com/zh-hant/g/yingsejianran) | 影に染まりゆく~アスリントの妹神官~「DLC Appended」 | 回合制RPG、地牢探索 | 3.74 GB | 3.94 GB | ✓ | — |
+| [影色漸染 ～阿斯林頓的妹神官～](https://huangyouku.com/zh-hant/g/yingsejianran) | 影に染まりゆく~アスリントの妹神官~「DLC Appended」 | 回合制RPG、地牢探索 | 3.74 GB | 3.94 GB | ✓ | 2026-12-25 |
 | [公主協同效應](https://huangyouku.com/zh-hant/g/princesssynergy) | プリンセスシナジー | 卡牌構築DBG、回合制RPG | 1.98 GB | 2 GB | ✓ | 2026-12-27 |
 | [騎士情慾](https://huangyouku.com/zh-hant/g/knightly-passions) | Knightly Passions | 回合制RPG、卡牌構築DBG | 1.57 GB | 515 MB | — | 2026-12-20 |
 | [降臨戰紀](https://huangyouku.com/zh-hant/g/befall-saga) | Befall Saga | 回合制RPG | 5 MB \* | 11.25 GB | ✓ | 2026-12-23 |
@@ -264,19 +288,20 @@ Android 直裝 **304** 款，電腦版 **218** 款，蘋果手機能線上玩 **
 | [淫慾地牢](https://huangyouku.com/zh-hant/g/ero-dungeons) | Ero Dungeons | 回合制RPG、地牢探索 | 142 MB | 133 MB | — | 2026-12-10 |
 | [觸手監獄](https://huangyouku.com/zh-hant/g/tentacle-prison) | テンタクル・プリズン | 回合制RPG、地牢探索 | 587 MB | 534 MB | ✓ | 2026-12-01 |
 | [女忍者花梨](https://huangyouku.com/zh-hant/g/kunoichi-karin) | くノ一花梨 | 回合制RPG | 1.88 GB | 1.96 GB | — | 2026-12-18 |
-| [勇者大戰魔物娘](https://huangyouku.com/zh-hant/g/monstergirlquest) | もんむす・くえすと! ぱらどっくすRPG終章 | 回合制RPG | 831 MB \* | 8.26 GB | — | 2026-12-25 |
+| [勇者大戰魔物娘](https://huangyouku.com/zh-hant/g/monstergirlquest) | もんむす・くえすと! ぱらどっくすRPG終章 | 回合制RPG | 832 MB \* | 8.26 GB | — | 2026-12-25 |
 | [乳膠地牢](https://huangyouku.com/zh-hant/g/latex-dungeon) | Latex Dungeon | 回合制RPG、地牢探索 | 964 MB | 834 MB | — | 2026-12-22 |
+| [黑之魂2 BLACK SOULS II](https://huangyouku.com/zh-hant/g/blacksouls2) | BLACKSOULSII ~愛しき貴方へ贈る不思議の国~ | 回合制RPG、地牢探索 | 1.92 GB \* | 1.85 GB | — | — |
 | [播種狂魔](https://huangyouku.com/zh-hant/g/tanetsuke-presser) | 種付けプレッサー | 回合制RPG、養成調教 | 1.38 GB | 4.08 GB | ✓ | 2026-12-08 |
 | [詛咒鎧甲](https://huangyouku.com/zh-hant/g/cursedarmor) | Cursed Armor | 回合制RPG、地牢探索 | 543 MB | 610 MB | ✓ | 2026-12-25 |
-| [庫貝爾的枷鎖](https://huangyouku.com/zh-hant/g/kubeierdejiasuo) | The Curse of Kubel ver.1.0 | 地牢探索 | 2.07 GB | 2.09 GB | ✓ | 2026-12-25 |
+| [庫貝爾的枷鎖](https://huangyouku.com/zh-hant/g/kubeierdejiasuo) | The Curse of Kubel ver.1.0 | 地牢探索 | 2.07 GB | 2.09 GB | ✓ | — |
 | [死命必守！](https://huangyouku.com/zh-hant/g/inochi-ni-kaetemo) | 命に代えてもお守りします! | 回合制RPG | 1.97 GB | 1.68 GB | ✓ | 2026-12-15 |
 | [重生之島](https://huangyouku.com/zh-hant/g/island-of-rebirth) | リボーン・アイランド ～寝取らせプレイと愛のカタチ～ | 回合制RPG | 2.32 GB | 2.39 GB | ✓ | 2026-12-18 |
 | [爆乳研究員的異常探索性質](https://huangyouku.com/zh-hant/g/bakunyuu-kenkyuuin) | Ｈ？英知？爆乳研究員の異常な探求性質！ | 動作RPG、文字冒險多選項 | 1.12 GB | 1.72 GB | ✓ | 2026-12-20 |
 | [流浪狗未婚夫](https://huangyouku.com/zh-hant/g/stray-dog-fiance) | Stray Dog Fiance | 回合制RPG、換裝 | 2.69 GB | 2.83 GB | ✓ | 2026-12-15 |
-| [合歡宗女修傳](https://huangyouku.com/zh-hant/g/hehuanzongnvxiuchuan) |  | 回合制RPG | 893 MB | 538 MB | ✓ | 2026-12-25 |
+| [合歡宗女修傳](https://huangyouku.com/zh-hant/g/hehuanzongnvxiuchuan) |  | 回合制RPG、養成調教 | 893 MB | 538 MB | ✓ | — |
 | [巨龍征服者](https://huangyouku.com/zh-hant/g/dragon-conquista) | ドラゴンコンキスタ | 回合制RPG | 2.7 GB | 2.8 GB | ✓ | 2026-12-15 |
 | [獸耳少女才不會背叛呢](https://huangyouku.com/zh-hant/g/kemomimi-otome) | 獣耳乙女は裏切らない | 回合制RPG | 1.24 GB | 2.42 GB | ✓ | 2026-12-20 |
-| [踐踏之塔](https://huangyouku.com/zh-hant/g/toweroftrample) | Tower of Trample | 回合制RPG、QTE | 295 MB | 3.22 GB | — | — |
+| [踐踏之塔](https://huangyouku.com/zh-hant/g/toweroftrample) | Tower of Trample | 回合制RPG、QTE | 295 MB | 3.22 GB | — | 2026-12-27 |
 | [星天之魔女](https://huangyouku.com/zh-hant/g/star-witch) | 星天の魔女 | 回合制RPG、動作RPG | 2.11 GB | 2.18 GB | ✓ | 2026-12-20 |
 | [混沌之魂](https://huangyouku.com/zh-hant/g/chaos-souls) | Chaos Souls | — | 2.44 GB | 2.48 GB | — | 2026-12-14 |
 | [斷角魔王艾莉絲的重生譚](https://huangyouku.com/zh-hant/g/kakuore-maou-eris) | 角折魔王エリスの再生譚 | 回合制RPG、地牢探索 | 1.37 GB | 1.47 GB | ✓ | 2026-12-11 |
@@ -291,18 +316,19 @@ Android 直裝 **304** 款，電腦版 **218** 款，蘋果手機能線上玩 **
 | [阿麗娜與淫魔的詛咒](https://huangyouku.com/zh-hant/g/arina-inma-no-noroi) | アリナと淫魔の呪い | 回合制RPG、地牢探索 | 762 MB | 755 MB | ✓ | 2026-12-11 |
 | [星騎士奧拉](https://huangyouku.com/zh-hant/g/star-knightess-aura) | Star Knightess Aura | 回合制RPG、養成調教 | 661 MB | 740 MB | ✓ | 2026-12-09 |
 | [阿魯米歐西昂的醫術師](https://huangyouku.com/zh-hant/g/almiosion-no-ijutsushi) | アルミオシオンの医術師 | 回合制RPG、戀愛模擬 | 904 MB | 1.08 GB | ✓ | 2026-12-20 |
-| [芙蕾雅的藥水屋](https://huangyouku.com/zh-hant/g/freya-no-potion-ya) | フレイヤのポーション屋 | 回合制RPG、經營店鋪城鎮 | 2.81 GB | 2.87 GB | ✓ | 2026-12-23 |
+| [芙蕾雅的藥水屋](https://huangyouku.com/zh-hant/g/freya-no-potion-ya) | フレイヤのポーション屋 | 回合制RPG、經營店鋪城鎮 | 2.81 GB | 2.87 GB | — | 2026-12-23 |
 | [花葬巫女咲夜](https://huangyouku.com/zh-hant/g/kasou-miko-sakuya) | 花葬巫女サクヤ | 回合制RPG、養成調教 | 422 MB | 483 MB | ✓ | 2026-12-01 |
 | [克萊爾·斯特拉格爾](https://huangyouku.com/zh-hant/g/claire-struggle) | クレア・ストラグル | 動作 RPG | 1.38 GB \* | 878 MB | — | 2026-12-25 |
 | [Adulttale](https://huangyouku.com/zh-hant/g/adulttale) | Adulttale | 回合制RPG | 433 MB | 355 MB | — | 2026-12-27 |
-| [混沌之子](https://huangyouku.com/zh-hant/g/hundun-zhizi) | カオスのおとしご | 回合制RPG | 868 MB | 905 MB | ✓ | 2026-12-21 |
+| [混沌之子](https://huangyouku.com/zh-hant/g/hundun-zhizi) | カオスのおとしご | 回合制RPG | 868 MB | 905 MB | — | 2026-12-21 |
 | [天使石](https://huangyouku.com/zh-hant/g/angelite) | Angelite-エンゼライト- | 回合制RPG、地牢探索 | 200 MB | 260 MB | ✓ | 2026-12-21 |
 
-## 經營養成（37）
+## 經營養成（38）
 
 | 遊⁠戲 | 原⁠名 | 玩⁠法 | A⁠n⁠d⁠r⁠o⁠i⁠d | 電⁠腦 | 線⁠上⁠玩 | 掃⁠毒 |
 |---|---|---|---|---|---|---|
 | [亞洲之子](https://huangyouku.com/zh-hant/g/son-of-asia) | Son of Asia | 時間管理、點擊探索 | 419 MB \* | 81.64 GB | ✓ | 2026-12-23 |
+| [護身術道場](https://huangyouku.com/zh-hant/g/hushenshudaochang) | 護身術道場 秘密のNTRレッスン | 養成調教 | 942 MB | — | — | 2026-12-28 |
 | [異族崛起](https://huangyouku.com/zh-hant/g/jikage-rising) | Jikage Rising | 經營店鋪城鎮、養成調教 | 1.67 GB | 1.74 GB | ✓ | 2026-12-24 |
 | [NTR狂熱](https://huangyouku.com/zh-hant/g/ntraholic) | Ntraholic | 養成調教、時間管理 | 1.16 GB \* | 661 MB | — | 2026-12-25 |
 | [哥布林巢穴 統一版](https://huangyouku.com/zh-hant/g/gebulinchaoxue) | ゴブリンの巣穴 | 時間管理、戰棋SRPG | 3.61 GB \* | 3.61 GB | — | 2026-12-25 |
@@ -326,7 +352,7 @@ Android 直裝 **304** 款，電腦版 **218** 款，蘋果手機能線上玩 **
 | [大俠狂想曲](https://huangyouku.com/zh-hant/g/daxiakuangxiangqu) |  | 經營店鋪城鎮、時間管理 | 1.78 GB \* | 1.81 GB | — | 2026-12-25 |
 | [母上攻略](https://huangyouku.com/zh-hant/g/mushanggonglue) |  | — | 3.37 GB | 3.52 GB | — | 2026-12-25 |
 | [墮落的聖痕：夜行傳令](https://huangyouku.com/zh-hant/g/ochita-seikon) | 堕ちた聖痕:夜行伝令 | 時間管理、自由日程沙盒 | 2.47 GB | 2.52 GB | ✓ | 2026-12-12 |
-| [轉生酒館](https://huangyouku.com/zh-hant/g/rebirthpub) | Rebirth Pub | 經營店鋪城鎮、地牢探索 | 566 MB \* | 3.92 GB | — | — |
+| [轉生酒館](https://huangyouku.com/zh-hant/g/rebirthpub) | Rebirth Pub | 經營店鋪城鎮、地牢探索 | 566 MB \* | 3.92 GB | — | 2026-12-27 |
 | [墮落：嶄新世界](https://huangyouku.com/zh-hant/g/fallen-brand-new-world) | Fallen / Brand New World | 經營店鋪城鎮、換裝 | 1.86 GB \* | 1.32 GB | — | 2026-12-25 |
 | [我的男娘室友](https://huangyouku.com/zh-hant/g/my-femboy-roommate) | My Femboy Roommate | 戀愛模擬、時間管理 | 2.04 GB | 2.13 GB | ✓ | 2026-12-10 |
 | [怪物黑市](https://huangyouku.com/zh-hant/g/monster-black-market) | モンスターブラックマーケット完全版 | 經營店鋪城鎮、養成調教 | 1.05 GB \* | 527 MB | — | 2026-12-23 |
@@ -334,27 +360,29 @@ Android 直裝 **304** 款，電腦版 **218** 款，蘋果手機能線上玩 **
 | [調教女鬼～淨化巨乳地縛靈～](https://huangyouku.com/zh-hant/g/taming-the-busty-wraith) | How to Train Your Spirit: The Exorcism of a Busty Ghost | 養成調教、時間管理 | 1.47 GB \* | 937 MB | — | 2026-12-24 |
 | [愛情酒店](https://huangyouku.com/zh-hant/g/love-hotel) | LoveHotel | 經營店鋪城鎮、時間管理 | 298 MB | 356 MB | ✓ | 2026-12-23 |
 | [幸福的二人房](https://huangyouku.com/zh-hant/g/happiness-double-room) | Happiness Double Room | 時間管理、視覺小說 | 566 MB \* | 2.14 GB | — | 2026-12-26 |
-| [白騎士調教](https://huangyouku.com/zh-hant/g/shirokishi-choukyou) | 白騎士調教 | 養成調教 | 114 MB | 100 MB | — | 2026-12-12 |
+| [白騎士調教](https://huangyouku.com/zh-hant/g/shirokishi-choukyou) | 白騎士調教 | 養成調教 | 114 MB \* | 100 MB | — | 2026-12-12 |
 | [不可以！同居生活](https://huangyouku.com/zh-hant/g/ikenai-dousei-life) | イケない！ 同棲らいふ | 養成調教、時間管理 | 1.07 GB | 1.21 GB | — | 2026-12-25 |
 | [我所不知的女師傅的情事](https://huangyouku.com/zh-hant/g/onna-shishou) | 僕ノ知ラナイ女師匠ノ情事 | 地牢探索、經營店鋪城鎮 | 386 MB | 477 MB | ✓ | 2026-12-18 |
 | [沙漠之雪](https://huangyouku.com/zh-hant/g/sabaku-no-yuki) | 砂漠の雪 | 時間管理、經營店鋪城鎮 | 563 MB | 656 MB | ✓ | 2026-12-20 |
 | [高塔公主](https://huangyouku.com/zh-hant/g/princess-in-the-tower) | Princess in the Tower | 養成調教、時間管理 | 2.33 GB | 2.46 GB | ✓ | 2026-12-26 |
 
-## 動作和其他（32）
+## 動作和其他（34）
 
 | 遊⁠戲 | 原⁠名 | 玩⁠法 | A⁠n⁠d⁠r⁠o⁠i⁠d | 電⁠腦 | 線⁠上⁠玩 | 掃⁠毒 |
 |---|---|---|---|---|---|---|
 | [棘罪修女 ThornSin](https://huangyouku.com/zh-hant/g/jizuixiunv) | ThornSin | 橫向捲軸動作、地牢探索 | 1.3 GB \* | 870 MB | — | 2026-12-25 |
 | [殭屍生活](https://huangyouku.com/zh-hant/g/zombiesretreat) | Zombie's Retreat 2: Gridlocked | 生存建造、自由日程沙盒 | 1.94 GB | 1.99 GB | ✓ | 2026-12-27 |
 | [瘋狂島 Mad Island](https://huangyouku.com/zh-hant/g/madisland) | Mad Island | 生存建造、養成調教 | 566 MB \* | 1.76 GB | — | 2026-12-27 |
-| [哥特少女勇闖惡魔城2](https://huangyouku.com/zh-hant/g/sinisistar) | SiNiSistar 2 | 橫向捲軸動作、動作RPG | 566 MB \* | 2.59 GB | — | — |
+| [哥特少女勇闖惡魔城2](https://huangyouku.com/zh-hant/g/sinisistar) | SiNiSistar 2 | 橫向捲軸動作、動作RPG | 566 MB \* | 2.59 GB | — | 2026-12-25 |
 | [夜幕之花](https://huangyouku.com/zh-hant/g/yemuzhihuagame) | Night Bloom | 動作RPG | 1.54 GB | 1.62 GB | ✓ | 2026-12-25 |
 | [驅動妖精](https://huangyouku.com/zh-hant/g/ai-deal-rays) | 駆動妖精アイディールレイズ | 3D動作 | 566 MB \* | 8.86 GB | — | 2026-12-24 |
 | [隱秘露出 真菜香的禁忌快感](https://huangyouku.com/zh-hant/g/saileika2) | 秘密のエクスポーズ バレないように露出するマナカさん | 3D動作、換裝 | 566 MB \* | 2.37 GB | — | 2026-12-27 |
 | [青之腦 CYAN BRAIN](https://huangyouku.com/zh-hant/g/cyanbrain) | Cyan Brain | 橫向捲軸動作 | 987 MB \* | 496 MB | — | 2026-12-25 |
-| [詛咒鎧甲2：靈魔女傳奇](https://huangyouku.com/zh-hant/g/cursedarmor2) | Cursed Armor II | 動作RPG、地牢探索 | 1.82 GB | 3.93 GB | ✓ | 2026-12-25 |
-| [口袋觸摸模擬](https://huangyouku.com/zh-hant/g/pocket-touch-simulation) | ポケットおさわりシミュレーション! | 觸摸互動 | 413 MB | 176 MB | — | 2026-12-10 |
+| [詛咒鎧甲2：靈魔女傳奇](https://huangyouku.com/zh-hant/g/cursedarmor2) | Cursed Armor II | 動作RPG、地牢探索 | 1.82 GB | 3.93 GB | ✓ | — |
+| [口袋觸摸模擬](https://huangyouku.com/zh-hant/g/pocket-touch-simulation) | ポケットおさわりシミュレーション! | 觸摸互動 | 413 MB \* | 176 MB | — | 2026-12-10 |
 | [咕咚咕咚痴漢電車](https://huangyouku.com/zh-hant/g/guruguru-chikan-densha) | ぐるぐる痴○電車 | 觸摸互動 | 1.34 GB | 695 MB | ✓ | 2026-12-15 |
+| [洛娜的世界](https://huangyouku.com/zh-hant/g/lonarpg) | LonaRPG | 動作RPG、生存建造 | 1.25 GB \* | 705 MB | — | 2026-12-27 |
+| [聖騎士莉卡物語 白翼與淫翼姐妹](https://huangyouku.com/zh-hant/g/shengqishilika) | 聖騎士リッカの物語 白翼と淫翼の姉妹 | 橫向捲軸動作、3D動作 | 566 MB \* | 4.03 GB | — | — |
 | [半妖忍少女](https://huangyouku.com/zh-hant/g/banyaorenshaonv) | Half-Demon Shinobi | 卡牌構築DBG、回合制RPG | 2.17 GB | 3.92 GB | ✓ | 2026-12-25 |
 | [透明人間](https://huangyouku.com/zh-hant/g/toumei-ningen) | 透明人間 | 觸摸互動 | 594 MB | 656 MB | — | 2026-12-15 |
 | [莉可的不可思議差事](https://huangyouku.com/zh-hant/g/riko-no-fushigi-na-otsukai) | リコの不思議なお使い | 動作RPG、地牢探索 | 1.66 GB | 2.4 GB | ✓ | 2026-12-19 |
@@ -371,11 +399,11 @@ Android 直裝 **304** 款，電腦版 **218** 款，蘋果手機能線上玩 **
 | [魅魔繼承者](https://huangyouku.com/zh-hant/g/succubussuccessor) | Succubus Successor: Delilah's Juicy Journey | 銀河惡魔城、橫向捲軸動作 | 933 MB \* | 453 MB | — | 2026-12-25 |
 | [無出口公寓](https://huangyouku.com/zh-hant/g/no-exit-mansion) | 無出口マンション | 橫向捲軸動作、解謎逃脫 | 630 MB \* | 68 MB | — | 2026-12-25 |
 | [漢堡店的四個夜晚 Four Nights at the Burger Shop](https://huangyouku.com/zh-hant/g/fournightsburgershop) | Four Nights at the Burger Shop ～ハンバーガー食べながら食べられるミニゲーム～ | 小遊戲合集、QTE | 151 MB | 116 MB | — | 2026-12-25 |
-| [Violated Princess](https://huangyouku.com/zh-hant/g/violated-princess) | Violated Princess | 動作RPG、地牢探索 | 685 MB | 698 MB | ✓ | 2026-12-07 |
 | [酒鬼女神的酒詭](https://huangyouku.com/zh-hant/g/jiuguinvshen) | PUKEY GODDESS SHOT TRICK | 卡牌對戰 | 1.59 GB \* | 1.06 GB | — | 2026-12-27 |
+| [Violated Princess](https://huangyouku.com/zh-hant/g/violated-princess) | Violated Princess | 動作RPG、地牢探索 | 685 MB | 698 MB | ✓ | 2026-12-07 |
 | [高風險生意](https://huangyouku.com/zh-hant/g/risky-business) | Risky Business | 觸摸互動 | 942 MB | 960 MB | ✓ | 2026-12-18 |
 | [精靈守望](https://huangyouku.com/zh-hant/g/elven-watcher) | Elven Watcher | 塔防、地牢探索 | 1.71 GB \* | 1.17 GB | — | 2026-12-24 |
-| [憂鬱的安娜](https://huangyouku.com/zh-hant/g/youyudeanna) |  | 橫向捲軸動作、解謎逃脫 | 673 MB | 700 MB | ✓ | 2026-12-27 |
+| [憂鬱的安娜](https://huangyouku.com/zh-hant/g/youyudeanna) |  | 橫向捲軸動作、解謎逃脫 | 673 MB | 700 MB | ✓ | — |
 
 ## 說明
 
