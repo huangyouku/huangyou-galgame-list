@@ -265,18 +265,18 @@
    "hours": 0,
    "url": "https://huangyouku.com/g/aiyuzhidu",
    "android": {
-    "file": "CityLightsLoveBites-v1.1.9-Android.apk",
-    "size": 2499580117,
-    "sha256": "90c05a32a7b558d230a0116f1c47cef55f03166840e72d806127d50a99c67485",
+    "file": "CityLightsLoveBites-v1.1.9-Android-r2.apk",
+    "size": 2240164053,
+    "sha256": "242ae48575b4961994c134a95af7c45d0838f1cd5d4a41259d44757101606561",
     "version": "v1.1.9.0",
-    "scanned": "2026-12-28"
+    "scanned": ""
    },
    "windows": {
-    "file": "CityLightsLoveBites-v1.1.9-CN.zip",
-    "size": 34820828565,
-    "sha256": "cdd58426037bd2e5911c79050b6a78a98a652af8b03e5da66a8dbd6ea8956a71",
+    "file": "CityLightsLoveBites-v1.1.9-CN-r2.zip",
+    "size": 34820832238,
+    "sha256": "7551ad1645797d1c27c77f8a17ef58b3956ac54d981a0a9e0e483c49da981c5d",
     "version": "v1.1.9.0",
-    "scanned": "2026-12-25"
+    "scanned": ""
    },
    "online": true
   },
@@ -509,11 +509,11 @@
     "scanned": "2026-12-20"
    },
    "windows": {
-    "file": "away-from-home-windows-261015.zip",
-    "size": 3972481297,
-    "sha256": "0be87e4788badd4e33aba853da06df819ba0d4901441c4405e7e660259a0b169",
-    "version": "Final",
-    "scanned": "2026-12-01"
+    "file": "away-from-home-windows-261229.zip",
+    "size": 3972582901,
+    "sha256": "da8e711563bf7b2c1557d57ec6c3e487978b1528bd5d82e1663515368e3fc3ec",
+    "version": "Xmas Special 2026",
+    "scanned": "2026-12-29"
    },
    "online": true
   },
@@ -817,7 +817,7 @@
     "size": 1854468200,
     "sha256": "c102455ae1f0e7d9fb07f57365bba0594091fade08112ef35a7ecb7b652a53a5",
     "version": "v4.4",
-    "scanned": ""
+    "scanned": "2026-12-29"
    },
    "online": false
   },
@@ -950,11 +950,11 @@
    "hours": 0,
    "url": "https://huangyouku.com/g/cangsezhiguang",
    "android": {
-    "file": "Blue-Light-Magic-Sword-v1.12-Android.apk",
-    "size": 3117640637,
-    "sha256": "aaa82d010d6df1bdb8938f62b6b3ea0a1bad79aed92797d5a86fc1b8fdd6a764",
+    "file": "Blue-Light-Magic-Sword-v1.12-Android-r2.apk",
+    "size": 1740938173,
+    "sha256": "9f4e54125f62fcc21be13be7ebe3c3ed0e6dd0e471e19cf31da84a03b669b3f3",
     "version": "v1.12",
-    "scanned": "2026-12-25"
+    "scanned": "2026-12-29"
    },
    "windows": {
     "file": "Blue-Light-Magic-Sword-v1.12-CN-r2.zip",
@@ -1231,8 +1231,8 @@
    "id": "coffee-break",
    "name": "咖啡时间：神秘诱惑",
    "name_hant": "咖啡時間：神秘誘惑",
-   "about": "在现代办公室里喝咖啡、带新人、应付同事的 3DCG 视觉小说，对话选项累积好感并分叉后续剧情。",
-   "about_hant": "在現代辦公室裡喝咖啡、帶新人、應付同事的 3DCG 視覺小說，對話選項累積好感並分叉後續劇情。",
+   "about": "以现代办公室与夜店为舞台的 3D 成人视觉小说，靠逐日推进的对话选项决定剧情走向与结局。",
+   "about_hant": "以現代辦公室與夜店為舞台的 3D 成人視覺小說，靠逐日推進的對話選項決定劇情走向與結局。",
    "original": "Coffee Break",
    "part": "剧情冒险",
    "play": [
@@ -1521,16 +1521,16 @@
    "hours": 0,
    "url": "https://huangyouku.com/g/desertstalker",
    "android": {
-    "file": "DesertStalker-v0.22.4-Android.apk",
-    "size": 3281094604,
-    "sha256": "a9e7a037fbed5c95eeacb7b9a8f6d22915c09f06f490029074a0c45a180e47bb",
+    "file": "DesertStalker-v0.22.4-Android-r2.apk",
+    "size": 2449094556,
+    "sha256": "74926e86d6f689cffe144f7f8ca0746fa5455cd091f3a73507ed7cf1a6981fe1",
     "version": "v0.22.4",
-    "scanned": "2026-12-28"
+    "scanned": ""
    },
    "windows": {
-    "file": "DesertStalker-v0.22.4-CN-r2.zip",
-    "size": 7916670023,
-    "sha256": "7c30b14669e696f7c99440eb04e6d8e1cbb1f3729c275398f76b02deeb023c4e",
+    "file": "DesertStalker-v0.22.4-CN-r3.zip",
+    "size": 7916673692,
+    "sha256": "3c12dcdd6f6c0acbc924158b32b16b72acf08c99ae039b35c68ab30dc1d39aa9",
     "version": "v0.22.4",
     "scanned": ""
    },
@@ -1710,11 +1710,11 @@
    "hours": 0,
    "url": "https://huangyouku.com/g/dushenshengnv",
    "android": {
-    "file": "Unholy-Maiden-v1.0.10-Android-r2.apk",
-    "size": 2919566995,
-    "sha256": "f8d38d180099513125b970aec99166b9dd55e2c9e7cb64ccb99a12f34d00e284",
+    "file": "Unholy-Maiden-v1.0.10-Android-r3.apk",
+    "size": 1057947283,
+    "sha256": "6384e99a5f609dc7363da877ea51b51217cdaf3e3e875e4553b84677775dd2ff",
     "version": "v1.0.10",
-    "scanned": "2026-12-28"
+    "scanned": "2026-12-29"
    },
    "windows": {
     "file": "Unholy-Maiden-v1.0.10-CN-r3.zip",
@@ -1872,16 +1872,16 @@
    "hours": 0,
    "url": "https://huangyouku.com/g/eternumplay",
    "android": {
-    "file": "Eternum-v0.9.5-Android.apk",
-    "size": 4092235681,
-    "sha256": "023bc2f9418670dc4dda5b2f2a20e47c4bdc5ffdb38ba1ab58c76639252948a7",
+    "file": "Eternum-v0.9.5-Android-r2.apk",
+    "size": 2818244513,
+    "sha256": "17790e79c29c11f0f1ea5849b8f88b2b2195c3a1757bc7240e4164277f25e6ac",
     "version": "v0.9.5",
     "scanned": ""
    },
    "windows": {
-    "file": "Eternum-v0.9.5-CN-r2.zip",
-    "size": 11986700476,
-    "sha256": "8a1d4b156f139a4f52f36b1a4a8e86a3b467a4e7c917ee97c70822cbb5d7f4d1",
+    "file": "Eternum-v0.9.5-CN-r3.zip",
+    "size": 11986704142,
+    "sha256": "1831a63291066f1cf3c7500a38490c63a534437ef79ad378c5eeebceb58e3bd4",
     "version": "v0.9.5",
     "scanned": ""
    },
@@ -2029,11 +2029,11 @@
    "hours": 0,
    "url": "https://huangyouku.com/g/feiyuexianxinglu",
    "android": {
-    "file": "Feiyue-Xianxinglu-v1.31-Android.apk",
-    "size": 2071967232,
-    "sha256": "516d074c0bd583754c3abe70b1788b48a1dbcd328a8846b4b93d463ebabc110b",
+    "file": "Feiyue-Xianxinglu-v1.31-Android-r2.apk",
+    "size": 2072065536,
+    "sha256": "438330f662ac9fe9ac93b1fdae78b7f60bf0e9d951dd9bd74219f4c42a5913f4",
     "version": "1.31",
-    "scanned": "2026-12-25"
+    "scanned": ""
    },
    "windows": {
     "file": "Feiyue-Xianxinglu-v1.31-CN-r2.zip",
@@ -2067,11 +2067,11 @@
     "scanned": "2026-12-27"
    },
    "windows": {
-    "file": "FourNightsBurgerShop-CN.zip",
-    "size": 116437544,
-    "sha256": "91ba9e8961076e5eb451185fecc84dd04d913b5b3e62856ad07e02f191c0c15f",
-    "version": "正式版",
-    "scanned": "2026-12-25"
+    "file": "FourNightsBurgerShop-v1.2-CN.zip",
+    "size": 120218359,
+    "sha256": "2c75a30387ea55e063704812b79fb1a308ac589512198230668b97fdd4d48fb8",
+    "version": "v1.2",
+    "scanned": "2026-12-29"
    },
    "online": false
   },
@@ -2297,14 +2297,13 @@
    "id": "going-over",
    "name": "跨界沉沦：性爱摔跤秀",
    "name_hant": "跨界沉淪：性愛摔跤秀",
-   "about": "身败名裂的女摔跤手进入摔跤与现场表演结合的新行业，在分支剧情中周旋于赛事、对手与社交场合。",
-   "about_hant": "身敗名裂的女摔跤手進入摔跤與現場表演結合的新行業，在分支劇情中周旋於賽事、對手與社交場合。",
+   "about": "一位身败名裂的职业摔跤手进入摔跤与现场表演结合的地下赛事，在分支剧情中周旋于对手、金主与同行之间。",
+   "about_hant": "一位身敗名裂的職業摔跤手進入摔跤與現場表演結合的地下賽事，在分支劇情中周旋於對手、金主與同行之間。",
    "original": "Going Over",
    "part": "剧情冒险",
    "play": [
     "视觉小说",
-    "文字冒险多选项",
-    "恋爱模拟"
+    "文字冒险多选项"
    ],
    "score": 0,
    "hours": 0,
@@ -2865,7 +2864,7 @@
     "size": 537609129,
     "sha256": "7bac1e13f8bc5e15c0a692f0d37b2d64d89c173c2e78a73701b04279dfbf174c",
     "version": "Ver0.28",
-    "scanned": ""
+    "scanned": "2026-12-29"
    },
    "online": true
   },
@@ -3354,12 +3353,12 @@
    "hours": 0,
    "url": "https://huangyouku.com/g/jinlinchizhongwu",
    "android": {
-    "file": "JinlinChizhongwu-v0.4-Android.apk",
-    "size": 2254421372,
-    "sha256": "e468a061cc6433d7a51ac2ee7e5db5baa35b6cca4966c155e018ec890527f68c",
+    "file": "JinlinChizhongwu-v0.4-Android-r2.apk",
+    "size": 452418940,
+    "sha256": "f4ef953a034815eb55a41580a43c271c7b2d668973faf7930bef0831b2e58353",
     "version": "v0.4",
-    "scanned": "2026-12-28",
-    "first_run": "第一次打开会释放内置数据，手机先留 5 GB 空间"
+    "scanned": "",
+    "first_run": "第一次打开会释放约 410 MB 内置数据，手机先留 1.5 GB 空间"
    },
    "windows": null,
    "online": true
@@ -3485,6 +3484,37 @@
    "online": true
   },
   {
+   "id": "kaiju-princess-super-survivor-showdown",
+   "name": "怪兽公主：集结！超超超生存大战略",
+   "name_hant": "怪獸公主：集結！超超超生存大戰略",
+   "about": "操控三位怪兽公主在被封锁的幻境里一边清怪一边构筑装备，撑过一波波敌群并寻找出口的 Roguelike 生存动作游戏。",
+   "about_hant": "操控三位怪獸公主在被封鎖的幻境裡一邊清怪一邊構築裝備，撐過一波波敵群並尋找出口的 Roguelike 生存動作遊戲。",
+   "original": "Kaiju Princess: Super Survivor Showdown",
+   "part": "动作和其他",
+   "play": [
+    "清版割草"
+   ],
+   "score": 0,
+   "hours": 0,
+   "url": "https://huangyouku.com/g/kaiju-princess-super-survivor-showdown",
+   "android": {
+    "file": "kaiju-princess-super-survivor-showdown-android-261230.apk",
+    "size": 565942084,
+    "sha256": "9dcb63503b2245c87ec0298bb154c5f1575f01c9d0e2e4c26eb6496028f7c868",
+    "version": "1.0.0.318",
+    "scanned": "2026-12-30",
+    "first_run": "第一次打开要在应用里再下 2.3 GB，请连 Wi-Fi，手机先留 9 GB 空间"
+   },
+   "windows": {
+    "file": "kaiju-princess-super-survivor-showdown-windows-261229.zip",
+    "size": 2340387005,
+    "sha256": "e71b76d99ebca1cbf1d542192173734b71de5fe3f633dbdd7274c09ee17d7744",
+    "version": "1.0.0.318",
+    "scanned": "2026-12-29"
+   },
+   "online": false
+  },
+  {
    "id": "kakuore-maou-eris",
    "name": "断角魔王艾莉丝的重生谭",
    "name_hant": "斷角魔王艾莉絲的重生譚",
@@ -3566,9 +3596,9 @@
     "scanned": ""
    },
    "windows": {
-    "file": "PaleCarnations-Ch4Up6-CN-r2.zip",
-    "size": 13798966343,
-    "sha256": "2c2eeaf43a93f50e73bc1c7866149be0d893d45ec572a5816abd595b46132055",
+    "file": "PaleCarnations-Ch4Up6-CN-r3.zip",
+    "size": 13798970011,
+    "sha256": "69908ccc4497edc5e1d51d07f6de8f5803b6ebc94c5c84350918ef95b06a22f9",
     "version": "Ch.4 Up.6",
     "scanned": ""
    },
@@ -3778,11 +3808,11 @@
    "hours": 0,
    "url": "https://huangyouku.com/g/karrynsprison",
    "android": {
-    "file": "KarrynsPrison-v1.3.1.69-Android.apk",
-    "size": 2254576439,
-    "sha256": "1e8ebfb42b9e0ab60fd71f2775285faaa95868501a055d78185e20b868a349e8",
+    "file": "KarrynsPrison-v1.3.1.69-Android-mv.apk",
+    "size": 2267788793,
+    "sha256": "7771aabe233d06aaf9aab1eda307285ec6156a8e7ea859665453e2e680fd273e",
     "version": "v1.3.1.69",
-    "scanned": "2026-12-27"
+    "scanned": ""
    },
    "windows": {
     "file": "KarrynsPrison-v1.3.1.69-CN-r2.zip",
@@ -3797,14 +3827,12 @@
    "id": "kasou-miko-sakuya",
    "name": "花葬巫女咲夜",
    "name_hant": "花葬巫女咲夜",
-   "about": "魔界小国乌尔利卡的新人花葬巫女咲耶，为调查逆镜异变并寻找失踪的姐姐红而踏上旅程的回合制奇幻RPG。",
-   "about_hant": "魔界小國烏爾利卡的新人花葬巫女咲耶，為調查逆鏡異變並尋找失蹤的姐姐紅而踏上旅程的回合制奇幻RPG。",
+   "about": "狐耳新人巫女在魔界诸国间执行任务、探索迷宫并进行回合制战斗的奇幻RPG。",
+   "about_hant": "狐耳新人巫女在魔界諸國間執行任務、探索迷宮並進行回合制戰鬥的奇幻RPG。",
    "original": "花葬巫女サクヤ",
    "part": "角色扮演 RPG",
    "play": [
-    "回合制RPG",
-    "养成调教",
-    "地牢探索"
+    "回合制RPG"
    ],
    "score": 0,
    "hours": 0,
@@ -4064,11 +4092,11 @@
    "hours": 0,
    "url": "https://huangyouku.com/g/kubeierdejiasuo",
    "android": {
-    "file": "Shackles-of-Kuber-v2.03-Android-r2.apk",
-    "size": 2069928997,
-    "sha256": "56894100175d800c6187612e66127d2e7113ec11a4eab5c92fbe68b1bc179784",
+    "file": "Shackles-of-Kuber-v2.03-Android-r3.apk",
+    "size": 596835365,
+    "sha256": "96f62f7e34885d885b28778e3227249e5a8128e08bab540d45f0670a3d2531f3",
     "version": "V2.03",
-    "scanned": "2026-12-27"
+    "scanned": "2026-12-29"
    },
    "windows": {
     "file": "Shackles-of-Kuber-v2.03-CN-r3.zip",
@@ -4382,11 +4410,11 @@
    "hours": 0,
    "url": "https://huangyouku.com/g/lonarpg",
    "android": {
-    "file": "LonaRPG-B.0.10.8.22-Android.apk",
-    "size": 1252239243,
-    "sha256": "a7ac7cdf43291f7634adb6a2f891f6eef89943d5a3df7bcf4f611ef77926f06b",
+    "file": "LonaRPG-B.0.10.8.22-Android-v3.apk",
+    "size": 1261356963,
+    "sha256": "6a3f5104fd7e5ec09c13ee0abdf13fb7f954c93630d3e58fd82a3a4fe6d2fc60",
     "version": "B.0.10.8.22",
-    "scanned": "2026-12-28",
+    "scanned": "2026-12-29",
     "first_run": "第一次打开要解压约 0.78 GB 数据，手机先留 8 GB 空间"
    },
    "windows": {
@@ -4923,11 +4951,11 @@
    "hours": 0,
    "url": "https://huangyouku.com/g/mushanggonglue",
    "android": {
-    "file": "MushangGonglue-v3.0-Android-r2.apk",
-    "size": 3372101591,
-    "sha256": "3657f0e235cf035e32a7a9a61182d3679f370e2f785cb3859c3d1cd58d6207bb",
+    "file": "MushangGonglue-v3.0-Android-r3.apk",
+    "size": 634421207,
+    "sha256": "b240cce6a6731c13155b08ec2c1bfef61b16854f91a3c0eebcb13a4024ce59d7",
     "version": "v3.0",
-    "scanned": "2026-12-25"
+    "scanned": "2026-12-29"
    },
    "windows": {
     "file": "MushangGonglue-v3.0-CN-r2.zip",
@@ -5157,7 +5185,7 @@
     "size": 1633762249,
     "sha256": "b3e6e60e40e3ea071ebce4c439585a5620547e9882cf9131c804c93fac746a04",
     "version": "V1.9.0",
-    "scanned": ""
+    "scanned": "2026-12-29"
    },
    "online": true
   },
@@ -6026,11 +6054,11 @@
    "hours": 0,
    "url": "https://huangyouku.com/g/peepingofficeworker",
    "android": {
-    "file": "PeepingOfficeWorker-v1.3.2-Android-r4.apk",
-    "size": 565925700,
-    "sha256": "a01963dab344a02ce61f6284f7cfff50e73a60b3ac541576964561d5ce043d57",
+    "file": "PeepingOfficeWorker-v1.3.2-Android-r5.apk",
+    "size": 565942084,
+    "sha256": "b1a2cd6249ffb86707c08aeceb0015316cdd7301c166bdc3c1fb99779941598e",
     "version": "1.3.2",
-    "scanned": "2026-12-28",
+    "scanned": "2026-12-29",
     "first_run": "第一次打开会下载约 2.1 GB 游戏数据，请连 Wi-Fi，手机先留 8 GB 空间"
    },
    "windows": {
@@ -6046,14 +6074,15 @@
    "id": "pill-king",
    "name": "药丸之王",
    "name_hant": "藥丸之王",
-   "about": "在合租房与制药公司之间按小时安排行程、维持身体数值并推进多位角色事件线的 3DCG 沙盒 SLG。",
-   "about_hant": "在合租房與製藥公司之間按小時安排行程、維持身體數值並推進多位角色事件線的 3DCG 沙盒 SLG。",
+   "about": "在现代都市的住宅与制药公司之间按时间行动，管理状态、金钱与角色数值，推进各角色事件线的 3DCG 沙盒养成游戏。",
+   "about_hant": "在現代都市的住宅與製藥公司之間按時間行動，管理狀態、金錢與角色數值，推進各角色事件線的 3DCG 沙盒養成遊戲。",
    "original": "Pill King",
    "part": "自由日程沙盒",
    "play": [
     "自由日程沙盒",
     "时间管理",
-    "视觉小说"
+    "视觉小说",
+    "点击探索"
    ],
    "score": 0,
    "hours": 0,
@@ -6251,18 +6280,18 @@
    "hours": 0,
    "url": "https://huangyouku.com/g/princesssynergy",
    "android": {
-    "file": "PrincessSynergy-v1.0.28-Android.apk",
-    "size": 1975700337,
-    "sha256": "028b74aaae0ea6cd98bc563c71433e38f17494222cc5174b57686c9c5a5f7e37",
-    "version": "v1.0.28",
-    "scanned": "2026-12-27"
+    "file": "PrincessSynergy-v1.0.33-Android.apk",
+    "size": 1951614896,
+    "sha256": "7b511f6c5cc6d8d05042a6fe29192c89d41b5e0bebd5cd342edda3943e7d64eb",
+    "version": "v1.0.33",
+    "scanned": ""
    },
    "windows": {
-    "file": "PrincessSynergy-v1.0.28-CN.zip",
-    "size": 1996970091,
-    "sha256": "a401550e3167f2b9df426e87a352c0fd1e67e9afe899e3e6a191b50f2f5d87fc",
-    "version": "v1.0.28",
-    "scanned": "2026-12-27"
+    "file": "PrincessSynergy-v1.0.33-CN.zip",
+    "size": 1986371596,
+    "sha256": "8398b3dbebea3cda6804ebd0204ae77b9658aaa4ce5a42639e455dc8e69ea117",
+    "version": "v1.0.33",
+    "scanned": ""
    },
    "online": true
   },
@@ -6578,14 +6607,14 @@
     "size": 485206795,
     "sha256": "16ca6d8181544d7dce1cc16708e0eebe8a5f72f4f706786c1f8941ecd62522f8",
     "version": "官中版",
-    "scanned": ""
+    "scanned": "2026-12-29"
    },
    "windows": {
     "file": "HumanRanch-CN.zip",
     "size": 554364950,
     "sha256": "d1f17b7a7dceb8ee40e6baca4e06fd2f8b46990b1cba1da733d8932e166c38e1",
     "version": "官中版",
-    "scanned": ""
+    "scanned": "2026-12-29"
    },
    "online": true
   },
@@ -6895,14 +6924,13 @@
    "id": "sakura-gozen",
    "name": "樱御前",
    "name_hant": "櫻御前",
-   "about": "和风武士与爱徒挑战御前试合，在城下町与花街间奔走、战斗并完成委托的RPG。",
-   "about_hant": "和風武士與愛徒挑戰御前試合，在城下町與花街間奔走、戰鬥並完成委託的RPG。",
+   "about": "女武士与弟子接任务、战斗并挑战御前比武的和风RPG。",
+   "about_hant": "女武士與弟子接任務、戰鬥並挑戰御前比武的和風RPG。",
    "original": "桜御前",
    "part": "角色扮演 RPG",
    "play": [
     "回合制RPG",
-    "地牢探索",
-    "换装"
+    "地牢探索"
    ],
    "score": 0,
    "hours": 0,
@@ -7213,10 +7241,42 @@
     "first_run": "第一次打开会下载约 3.78 GB 游戏数据并解压，请连 Wi-Fi，手机先留 12 GB 空间"
    },
    "windows": {
-    "file": "HolyKnightRicca-v1.4.1-CN-PC.zip",
-    "size": 4026001868,
-    "sha256": "c97bb4c4ea5bce799f0c6481968b22c8a87ca3a9dd9c5ea63767ec8b79049310",
+    "file": "HolyKnightRicca-v1.4.1-CN-PC-r2.zip",
+    "size": 4026015499,
+    "sha256": "4e94d5d322be80e7a7483520fe211b20df4bcb8703234abcbaa2df2c0c2d7eb8",
     "version": "v1.4.1",
+    "scanned": ""
+   },
+   "online": false
+  },
+  {
+   "id": "shetuanxuejie",
+   "name": "社团学姐",
+   "name_hant": "社團學姐",
+   "about": "大学社团里与多位学姐和伙伴相处推进多线故事的校园视觉小说",
+   "about_hant": "大學社團裡與多位學姐和夥伴相處推進多線故事的校園視覺小說",
+   "original": "Drama Queens",
+   "part": "自由日程沙盒",
+   "play": [
+    "自由日程沙盒",
+    "恋爱模拟"
+   ],
+   "score": 0,
+   "hours": 0,
+   "url": "https://huangyouku.com/g/shetuanxuejie",
+   "android": {
+    "file": "Drama-Queens-CN-Android.apk",
+    "size": 565937988,
+    "sha256": "27e2f82165f43e342b28725a12ec011715e2f137f17371816e5208e270394cf5",
+    "version": "Steam 完整版",
+    "scanned": "",
+    "first_run": "第一次打开会下载约 3.68 GB 游戏数据，请连 Wi-Fi，手机先留 17 GB 空间"
+   },
+   "windows": {
+    "file": "Drama-Queens-CN.zip",
+    "size": 4249470545,
+    "sha256": "9d69349a772af18f5f4265261cf380d9393c23d73d40a4da6ec99dcf389974cf",
+    "version": "Steam 完整版",
     "scanned": ""
    },
    "online": false
@@ -7890,6 +7950,38 @@
    "online": false
   },
   {
+   "id": "taffytales",
+   "name": "太妃物语",
+   "name_hant": "太妃物語",
+   "about": "扮演归乡青年在小镇各处探索、打工并触发多线分支故事的重制版视觉小说",
+   "about_hant": "扮演歸鄉青年在小鎮各處探索、打工並觸發多線分支故事的重製版視覺小說",
+   "original": "Taffy Tales",
+   "part": "自由日程沙盒",
+   "play": [
+    "自由日程沙盒",
+    "点击探索",
+    "文字冒险多选项"
+   ],
+   "score": 0,
+   "hours": 0,
+   "url": "https://huangyouku.com/g/taffytales",
+   "android": {
+    "file": "Taffy-Tales-S1-Redux-Android.apk",
+    "size": 1577836293,
+    "sha256": "64e06708658b35cb0bdd82a5bdef61e8f128e5058cd9fe3b27c010b9444357a3",
+    "version": "S1 Redux",
+    "scanned": ""
+   },
+   "windows": {
+    "file": "Taffy-Tales-S1-Redux-CN.zip",
+    "size": 1601479188,
+    "sha256": "8158eabe09cfc902befdf4b52b5c1efd80ccc023377fb2a50361f998ae0b6032",
+    "version": "S1 Redux",
+    "scanned": ""
+   },
+   "online": false
+  },
+  {
    "id": "tailofdesire",
    "name": "欲望之尾",
    "name_hant": "慾望之尾",
@@ -7905,11 +7997,11 @@
    "hours": 0,
    "url": "https://huangyouku.com/g/tailofdesire",
    "android": {
-    "file": "Tail-of-Desire-Remastered-v1.0.8-Android.apk",
-    "size": 2974382418,
-    "sha256": "25282c127f6576b0454f3488749b8444f8ef7ac904528c63325f25036e902281",
+    "file": "Tail-of-Desire-Remastered-v1.0.8-Android-r2.apk",
+    "size": 2974484818,
+    "sha256": "d05c52902277875189e22619bc241ca202ac06ae6b9fab1bd3d85d2f478aadcb",
     "version": "1.0.8",
-    "scanned": "2026-12-25"
+    "scanned": ""
    },
    "windows": {
     "file": "Tail-of-Desire-Remastered-v1.0.8-CN-r2.zip",
@@ -8228,14 +8320,13 @@
    "id": "the-prison-guard",
    "name": "女子监狱看守",
    "name_hant": "女子監獄看守",
-   "about": "扮演36岁的女狱警艾米，在现代监狱中通过对话选择推进剧情，管理支配与服从数值，解锁3DCG动态场景。",
-   "about_hant": "扮演36歲的女獄警艾米，在現代監獄中通過對話選擇推進劇情，管理支配與服從數值，解鎖3DCG動態場景。",
+   "about": "扮演36岁监狱看守艾米，在3D渲染的视觉小说中通过对话选项与数值取舍推进数天剧情。",
+   "about_hant": "扮演36歲監獄看守艾米，在3D渲染的視覺小說中通過對話選項與數值取捨推進數天劇情。",
    "original": "The Prison Guard",
    "part": "剧情冒险",
    "play": [
     "视觉小说",
-    "文字冒险多选项",
-    "QTE"
+    "文字冒险多选项"
    ],
    "score": 0,
    "hours": 0,
@@ -8490,11 +8581,12 @@
    "hours": 0,
    "url": "https://huangyouku.com/g/toweroftrample",
    "android": {
-    "file": "TowerOfTrample-v1.16.22-Android-r2.apk",
-    "size": 294821860,
-    "sha256": "b91d84c7b7b06f0828214b439035be1a80219194f421ec265ed037af2668706d",
-    "version": "v1.16.22",
-    "scanned": "2026-12-27"
+    "file": "TowerOfTrample-v1.3.1-Android.apk",
+    "size": 565942084,
+    "sha256": "78236888c311eb1063c7819c271db7824e057233a686b09e0377a7c524c51fc3",
+    "version": "v1.3.1",
+    "scanned": "2026-12-29",
+    "first_run": "第一次打开要在应用里再下 3.0 GB，请连 Wi-Fi，手机先留 10 GB 空间"
    },
    "windows": {
     "file": "TowerOfTrample-v1.3.1-CN-r2.zip",
@@ -8913,11 +9005,11 @@
    "hours": 0,
    "url": "https://huangyouku.com/g/xianyaoshengcan",
    "android": {
-    "file": "Ambrosia-v1.03-Android.apk",
-    "size": 2549157488,
-    "sha256": "e9c3389fbade72556d7d1d3e90ef897ea7fdb73cacd4ee6460d02642db57e70a",
+    "file": "Ambrosia-v1.03-Android-r2.apk",
+    "size": 2549255792,
+    "sha256": "7e2ec28a1a953665b9ca5e90161fcbfed46a5d91e524c8f5fbf6a613060391b6",
     "version": "V1.03",
-    "scanned": "2026-12-25"
+    "scanned": ""
    },
    "windows": {
     "file": "Ambrosia-v1.03-CN-r2.zip",
@@ -8953,11 +9045,11 @@
     "scanned": "2026-12-27"
    },
    "windows": {
-    "file": "SummertimeSaga-v21.0-CN-r2.zip",
-    "size": 1508939736,
-    "sha256": "f0dce777ff6d44cf8acfb6296d1a87bb0e91bead61d58e3aa5a8b71cfacaa005",
+    "file": "SummertimeSaga-v21.0-CN-r3.zip",
+    "size": 1508943404,
+    "sha256": "f8b6df35b7c0c7d9622c6527bcb99b23cd446cdc93e77d6d9aabbc105f923cf4",
     "version": "v21.0.0 wip.8642",
-    "scanned": "2026-12-27"
+    "scanned": "2026-12-29"
    },
    "online": true
   },
@@ -9020,11 +9112,11 @@
     "first_run": "第一次打开要允许访问存档目录，手机先留 5 GB 空间"
    },
    "windows": {
-    "file": "FreshWomen-S3-100-CN-r2.zip",
-    "size": 2805674350,
-    "sha256": "bb31f30c2af74116e9545e09ee39c093e6078e764f276280b4dd6d1506bef490",
+    "file": "FreshWomen-S3-100-CN-r3.zip",
+    "size": 2805678018,
+    "sha256": "fdf864334b04f24a51a8f06e4002ea2ea47de9fbee7a887c088d15661635688e",
     "version": "Season 3 (100% 完结版)",
-    "scanned": "2026-12-28"
+    "scanned": ""
    },
    "online": true
   },
@@ -9108,11 +9200,11 @@
    "hours": 0,
    "url": "https://huangyouku.com/g/yingsejianran",
    "android": {
-    "file": "Fallen-Priestess-v1.3.3-Android.apk",
-    "size": 3737688854,
-    "sha256": "e9499ae10724fd31d7aedf5738f41903120f429bbe891ffa20f3d77225a88015",
+    "file": "Fallen-Priestess-v1.3.3-Android-r2.apk",
+    "size": 1050785231,
+    "sha256": "74059a96ef2e6008e2aac6021e024554dc8059b1e742925193c6797c60c92606",
     "version": "v1.3.3",
-    "scanned": "2026-12-28"
+    "scanned": "2026-12-29"
    },
    "windows": {
     "file": "Fallen-Priestess-v1.3.2-CN.zip",
@@ -9200,7 +9292,7 @@
     "size": 700092246,
     "sha256": "977aa0b4415b0baa76177834ca3777c1bd34e6f768b01fe66c0676f7cf901a39",
     "version": "汉化版",
-    "scanned": ""
+    "scanned": "2026-12-29"
    },
    "online": true
   },
@@ -9303,23 +9395,247 @@
    "hours": 0,
    "url": "https://huangyouku.com/g/zombiesretreat",
    "android": {
-    "file": "ZombiesRetreat2-v1.0.2-Android.apk",
-    "size": 1936972839,
-    "sha256": "c8b45bfa2111ef48028f20a5f373532a88129b55aa5cca7de9b5e58c05e683fb",
-    "version": "v1.0.2",
-    "scanned": "2026-12-27"
+    "file": "ZombiesRetreat2-v1.1.5.1-Android.apk",
+    "size": 1888336507,
+    "sha256": "ccf2d316114db54eedfa3090be26d143436d83a8aebd21de27eaca71e720957f",
+    "version": "v1.1.5.1",
+    "scanned": ""
    },
    "windows": {
-    "file": "ZombiesRetreat2-v1.0.2-CN.zip",
-    "size": 1986392034,
-    "sha256": "d35485a63312ae87cf5d37dfbeb44bdbd6aba36de765016fa2e301679dd05aea",
-    "version": "v1.0.2",
-    "scanned": "2026-12-27"
+    "file": "ZombiesRetreat2-v1.1.5.1-CN.zip",
+    "size": 1939147301,
+    "sha256": "2444ac36091ead5db1b4e3d0480be71865161bb0a0557f172f414abb1931d5a5",
+    "version": "v1.1.5.1",
+    "scanned": ""
    },
    "online": true
   }
  ],
  "changes": [
+  [
+   "2026-12-30",
+   "feiyuexianxinglu",
+   "绯月仙行录",
+   "緋月仙行錄",
+   "换了安卓包"
+  ],
+  [
+   "2026-12-30",
+   "eternumplay",
+   "永恒世界",
+   "永恆世界",
+   "换了安卓包"
+  ],
+  [
+   "2026-12-30",
+   "eternumplay",
+   "永恒世界",
+   "永恆世界",
+   "换了电脑版"
+  ],
+  [
+   "2026-12-30",
+   "zombiesretreat",
+   "僵尸生活",
+   "殭屍生活",
+   "换了安卓包，v1.0.2 → v1.1.5.1"
+  ],
+  [
+   "2026-12-30",
+   "zombiesretreat",
+   "僵尸生活",
+   "殭屍生活",
+   "换了电脑版，v1.0.2 → v1.1.5.1"
+  ],
+  [
+   "2026-12-30",
+   "karrynsprison",
+   "卡琳的监狱",
+   "卡琳的監獄",
+   "换了安卓包"
+  ],
+  [
+   "2026-12-30",
+   "aiyuzhidu",
+   "爱欲之都 City Lights Love Bites",
+   "愛慾之都 City Lights Love Bites",
+   "换了安卓包"
+  ],
+  [
+   "2026-12-30",
+   "aiyuzhidu",
+   "爱欲之都 City Lights Love Bites",
+   "愛慾之都 City Lights Love Bites",
+   "换了电脑版"
+  ],
+  [
+   "2026-12-30",
+   "desertstalker",
+   "沙漠追猎者",
+   "沙漠追獵者",
+   "换了安卓包"
+  ],
+  [
+   "2026-12-30",
+   "desertstalker",
+   "沙漠追猎者",
+   "沙漠追獵者",
+   "换了电脑版"
+  ],
+  [
+   "2026-12-30",
+   "xinshengyefengkuang",
+   "新生也疯狂 第3季",
+   "新生也瘋狂 第3季",
+   "换了电脑版"
+  ],
+  [
+   "2026-12-30",
+   "yingsejianran",
+   "影色渐染 ～阿斯林顿的妹神官～",
+   "影色漸染 ～阿斯林頓的妹神官～",
+   "换了安卓包"
+  ],
+  [
+   "2026-12-30",
+   "taffytales",
+   "太妃物语",
+   "太妃物語",
+   "新增"
+  ],
+  [
+   "2026-12-30",
+   "princesssynergy",
+   "公主协同效应",
+   "公主協同效應",
+   "换了安卓包，v1.0.28 → v1.0.33"
+  ],
+  [
+   "2026-12-30",
+   "princesssynergy",
+   "公主协同效应",
+   "公主協同效應",
+   "换了电脑版，v1.0.28 → v1.0.33"
+  ],
+  [
+   "2026-12-30",
+   "kangnaixinjulebu",
+   "康乃馨俱乐部",
+   "康乃馨俱樂部",
+   "换了电脑版"
+  ],
+  [
+   "2026-12-30",
+   "tailofdesire",
+   "欲望之尾",
+   "慾望之尾",
+   "换了安卓包"
+  ],
+  [
+   "2026-12-30",
+   "dushenshengnv",
+   "渎神圣女",
+   "瀆神聖女",
+   "换了安卓包"
+  ],
+  [
+   "2026-12-30",
+   "lonarpg",
+   "洛娜的世界",
+   "洛娜的世界",
+   "换了安卓包"
+  ],
+  [
+   "2026-12-30",
+   "shengqishilika",
+   "圣骑士莉卡物语 白翼与淫翼姐妹",
+   "聖騎士莉卡物語 白翼與淫翼姐妹",
+   "换了电脑版"
+  ],
+  [
+   "2026-12-30",
+   "xiarichuanshuo",
+   "夏日传说",
+   "夏日傳說",
+   "换了电脑版"
+  ],
+  [
+   "2026-12-30",
+   "xianyaoshengcan",
+   "仙肴圣餐",
+   "仙餚聖餐",
+   "换了安卓包"
+  ],
+  [
+   "2026-12-30",
+   "peepingofficeworker",
+   "办公室的窥视",
+   "辦公室的窺視",
+   "换了安卓包"
+  ],
+  [
+   "2026-12-30",
+   "shetuanxuejie",
+   "社团学姐",
+   "社團學姐",
+   "新增"
+  ],
+  [
+   "2026-12-30",
+   "kubeierdejiasuo",
+   "库贝尔的枷锁",
+   "庫貝爾的枷鎖",
+   "换了安卓包"
+  ],
+  [
+   "2026-12-30",
+   "away-from-home",
+   "远离家园",
+   "遠離家園",
+   "换了电脑版，Final → Xmas Special 2026"
+  ],
+  [
+   "2026-12-30",
+   "mushanggonglue",
+   "母上攻略",
+   "母上攻略",
+   "换了安卓包"
+  ],
+  [
+   "2026-12-30",
+   "toweroftrample",
+   "践踏之塔",
+   "踐踏之塔",
+   "换了安卓包，v1.16.22 → v1.3.1"
+  ],
+  [
+   "2026-12-30",
+   "cangsezhiguang",
+   "苍色之光与魔剑锻造师",
+   "蒼色之光與魔劍鍛造師",
+   "换了安卓包"
+  ],
+  [
+   "2026-12-30",
+   "fournightsburgershop",
+   "汉堡店的四个夜晚 Four Nights at the Burger Shop",
+   "漢堡店的四個夜晚 Four Nights at the Burger Shop",
+   "换了电脑版，正式版 → v1.2"
+  ],
+  [
+   "2026-12-30",
+   "kaiju-princess-super-survivor-showdown",
+   "怪兽公主：集结！超超超生存大战略",
+   "怪獸公主：集結！超超超生存大戰略",
+   "新增"
+  ],
+  [
+   "2026-12-30",
+   "jinlinchizhongwu",
+   "金鳞岂是池中物",
+   "金鱗豈是池中物",
+   "换了安卓包"
+  ],
   [
    "2026-12-29",
    "hushenshudaochang",
@@ -9374,83 +9690,6 @@
    "shengqishilika",
    "圣骑士莉卡物语 白翼与淫翼姐妹",
    "聖騎士莉卡物語 白翼與淫翼姐妹",
-   "新增"
-  ],
-  [
-   "2026-12-29",
-   "monstergirlquest",
-   "勇者大战魔物娘",
-   "勇者大戰魔物娘",
-   "换了安卓包"
-  ],
-  [
-   "2026-12-29",
-   "peepingofficeworker",
-   "办公室的窥视",
-   "辦公室的窺視",
-   "换了安卓包"
-  ],
-  [
-   "2026-12-29",
-   "blacksouls2",
-   "黑之魂2 BLACK SOULS II",
-   "黑之魂2 BLACK SOULS II",
-   "新增"
-  ],
-  [
-   "2026-12-29",
-   "jiujiezhishang",
-   "九界之上",
-   "九界之上",
-   "新增"
-  ],
-  [
-   "2026-12-29",
-   "renjianmuchang",
-   "人间牧场～实习篇～",
-   "人間牧場～實習篇～",
-   "新增"
-  ],
-  [
-   "2026-12-29",
-   "kubeierdejiasuo",
-   "库贝尔的枷锁",
-   "庫貝爾的枷鎖",
-   "换了电脑版"
-  ],
-  [
-   "2026-12-29",
-   "hehuanzongnvxiuchuan",
-   "合欢宗女修传",
-   "合歡宗女修傳",
-   "换了电脑版"
-  ],
-  [
-   "2026-12-29",
-   "toweroftrample",
-   "践踏之塔",
-   "踐踏之塔",
-   "换了电脑版"
-  ],
-  [
-   "2026-12-29",
-   "yuduguer",
-   "欲都孤儿",
-   "欲都孤兒",
-   "新增"
-  ],
-  [
-   "2026-12-29",
-   "youyudeanna",
-   "忧郁的安娜",
-   "憂鬱的安娜",
-   "换了电脑版"
-  ],
-  [
-   "2026-12-29",
-   "jinlinchizhongwu",
-   "金鳞岂是池中物",
-   "金鱗豈是池中物",
    "新增"
   ]
  ]

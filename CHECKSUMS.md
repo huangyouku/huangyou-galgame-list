@@ -17,8 +17,8 @@
 | 驱动妖精 | Windows | ai-deal-rays-windows-261224.zip | 8855222678 | 2026-12-24 | `148395007026a0002bb9c95be07006b4fa52d385051e6e35dc9d32feec950458` |
 | 爱妻日记 | 安卓 | aisai-nikki-android-261224.apk | 575554936 | 2026-12-24 | `76ffeedb120b6c883a96e0a1270d7971b2429ee070bff50143d5e9caca3cdbc6` |
 | 爱妻日记 | Windows | aisai-nikki-windows-250701.zip | 479855327 | 2026-12-01 | `8b6e3e65310a79b8ecbd4ceac518fc71a54542c734d226e6f68fb172eb7e5dcc` |
-| 爱欲之都 City Lights Love Bites | 安卓 | CityLightsLoveBites-v1.1.9-Android.apk | 2499580117 | 2026-12-28 | `90c05a32a7b558d230a0116f1c47cef55f03166840e72d806127d50a99c67485` |
-| 爱欲之都 City Lights Love Bites | Windows | CityLightsLoveBites-v1.1.9-CN.zip | 34820828565 | 2026-12-25 | `cdd58426037bd2e5911c79050b6a78a98a652af8b03e5da66a8dbd6ea8956a71` |
+| 爱欲之都 City Lights Love Bites | 安卓 | CityLightsLoveBites-v1.1.9-Android-r2.apk | 2240164053 | — | `242ae48575b4961994c134a95af7c45d0838f1cd5d4a41259d44757101606561` |
+| 爱欲之都 City Lights Love Bites | Windows | CityLightsLoveBites-v1.1.9-CN-r2.zip | 34820832238 | — | `7551ad1645797d1c27c77f8a17ef58b3956ac54d981a0a9e0e483c49da981c5d` |
 | 阿鲁米欧西昂的医术师 | 安卓 | almiosion-no-ijutsushi-android-261220.apk | 903523029 | 2026-12-20 | `05c8d20658a21e72fd9810fba3d321811e215955b747017c41fe269f33e8af0e` |
 | 阿鲁米欧西昂的医术师 | Windows | almiosion-no-ijutsushi-windows-261222.zip | 1084528370 | 2026-12-22 | `3a0e3085bcb8a13e53c0f3de851b0a32edef03b12092e24e9a5c9d866c89284e` |
 | 天色幻想岛 | 安卓 | amairo-islenauts-android-261216.apk | 1345930300 | 2026-12-16 | `2b10557b5d7c69489b5e4334f872002057603392661ba069470545aa5841a99a` |
@@ -32,7 +32,7 @@
 | 星体欲望 | 安卓 | astral-lust-android-250701.apk | 1887311699 | 2026-12-17 | `c905b6c16335b9a57f5baafadfe596433195191148d4424d2d1199a11d8ea8b7` |
 | 星体欲望 | Windows | astral-lust-windows-260905.zip | 2970463337 | 2026-12-24 | `3d99785d7159baee8c21199be561ec0508d2deb238d8ed168587d1907f7995cf` |
 | 远离家园 | 安卓 | away-from-home-android-261006.apk | 4041391362 | 2026-12-20 | `f189c85323b3cb2e06aab42a27d30a499448bfaf18e52537b9dee79ad1caf0d2` |
-| 远离家园 | Windows | away-from-home-windows-261015.zip | 3972481297 | 2026-12-01 | `0be87e4788badd4e33aba853da06df819ba0d4901441c4405e7e660259a0b169` |
+| 远离家园 | Windows | away-from-home-windows-261229.zip | 3972582901 | 2026-12-29 | `da8e711563bf7b2c1557d57ec6c3e487978b1528bd5d82e1663515368e3fc3ec` |
 | 幕末尽忠报国烈士传 MIBURO | 安卓 | bakumatsu-miburo-android-261224.apk | 1963335680 | 2026-12-24 | `7a327b7671d7f84fb54a053f09a841dab51f6551b2719a8d1c9a095981346267` |
 | 爆乳研究员的异常探索性质 | 安卓 | bakunyuu-kenkyuuin-android-261220.apk | 1121287175 | 2026-12-20 | `9cc38c29d6c5b17b689f858f56255ae847331775fcf037ecb590582815fdb324` |
 | 爆乳研究员的异常探索性质 | Windows | bakunyuu-kenkyuuin-windows-260121.zip | 1723114684 | 2026-12-21 | `9de762678b5a90311b1af909e3230e83e3befc14fe6cc046ff48c2da2811952a` |
@@ -50,14 +50,14 @@
 | 奇异圣地 | 安卓 | bizzare-holyland-android-251217.apk | 2716211342 | 2026-12-16 | `47ec31e2c5bbf0919bf6b5ad80c3db4a53f6f8cbcb198399e9d3f3b117b36361` |
 | 奇异圣地 | Windows | bizzare-holyland-windows-260904.zip | 5237274302 | 2026-12-24 | `ca709844f96acca4f4d8f5e7579c5eb094cb426d93b3b9c7e865c9fd9ba6e1b9` |
 | 黑之魂2 BLACK SOULS II | 安卓 | BlackSouls2-v4.4-Android.apk | 1922055190 | — | `950f196e53da2caafd2892828b4a0521993b5b813b647cb2bb9b5d3fb490d5d0` |
-| 黑之魂2 BLACK SOULS II | Windows | BlackSouls2-v4.4-CN.zip | 1854468200 | — | `c102455ae1f0e7d9fb07f57365bba0594091fade08112ef35a7ecb7b652a53a5` |
+| 黑之魂2 BLACK SOULS II | Windows | BlackSouls2-v4.4-CN.zip | 1854468200 | 2026-12-29 | `c102455ae1f0e7d9fb07f57365bba0594091fade08112ef35a7ecb7b652a53a5` |
 | 斩男无数：快感与生存 | 安卓 | bodycount-android-261108.apk | 1896748239 | 2026-12-01 | `ff1c4cb246177c31aac060b391f00f93efbcae9e9a4139609ac66c278cd8865f` |
 | 斩男无数：快感与生存 | Windows | bodycount-windows-260904.zip | 1887372874 | 2026-12-25 | `29515e7c0652c05f4dcdcfc259f033e374827dc3ebdf40d30e331239a948f7dc` |
 | 光明之主 | 安卓 | bright-lord-android-260621.apk | 4206977254 | 2026-12-17 | `e30dedab948617eeaf1d40351d87bd5f0d07a41c2079d1ea3900c3788aa23622` |
 | 光明之主 | Windows | bright-lord-windows-261105.zip | 4139132050 | 2026-12-24 | `d9f5eaf67d5e25ef9079b6af5d963703990d1ec31d73b8a37f9670e6796533fb` |
 | 豚姬样 | 安卓 | buta-hime-sama-android-261223.apk | 584240320 | 2026-12-23 | `0af9b3aa13e879c7ca51581b664d8a617967906f7bc8e5670e13dfba1b87e555` |
 | 星光咖啡馆与死神之蝶 | 安卓 | cafe-stella-android-261223.apk | 1852050468 | 2026-12-23 | `738851a4854b3ff9921ff00b6281be7a4aab6bda5b22b428d0746b06db3441ef` |
-| 苍色之光与魔剑锻造师 | 安卓 | Blue-Light-Magic-Sword-v1.12-Android.apk | 3117640637 | 2026-12-25 | `aaa82d010d6df1bdb8938f62b6b3ea0a1bad79aed92797d5a86fc1b8fdd6a764` |
+| 苍色之光与魔剑锻造师 | 安卓 | Blue-Light-Magic-Sword-v1.12-Android-r2.apk | 1740938173 | 2026-12-29 | `9f4e54125f62fcc21be13be7ebe3c3ed0e6dd0e471e19cf31da84a03b669b3f3` |
 | 苍色之光与魔剑锻造师 | Windows | Blue-Light-Magic-Sword-v1.12-CN-r2.zip | 3203712518 | 2026-12-25 | `48b0e7311947fcd56a819510e254e51dbc0e9ed188c05790003a4999a9efa9ec` |
 | 曹操的人妻野望 | 安卓 | caocaos-ambition-android-261227.apk | 565921604 | 2026-12-27 | `2767c3b9dea1bb470fccc6b3bfae626fbe773af09ca1245c81dcd785aa55504e` |
 | 曹操的人妻野望 | Windows | caocaos-ambition-windows-261224.zip | 4688485907 | 2026-12-24 | `2cc45a91db3397e971250c586ce5a2fb7d88be38ea06fca11d2bd56c5f47432b` |
@@ -91,8 +91,8 @@
 | 大侠狂想曲 | 安卓 | DaXiaKuangXiangQu-v26.10.19-Android.apk | 1784280971 | 2026-12-25 | `25f4f00dc07c19e4da60a5723e9d95c2537e6285e9d3bfb702ea06f50f405a8c` |
 | 大侠狂想曲 | Windows | DaXiaKuangXiangQu-v26.12.15-CN.zip | 1814588382 | 2026-12-25 | `20ff46934e985b7a6a3c7e298eb0143a9da5173acf3eddae047ad087c830fc50` |
 | 若能与你再次相见 | 安卓 | dekinai-watashi-ga-kurikaesu-android-261217.apk | 738026048 | 2026-12-17 | `5917d6c01096d0bedc20c44e26cbe972d1d71bc19dccc7c549c6066f7db13b08` |
-| 沙漠追猎者 | 安卓 | DesertStalker-v0.22.4-Android.apk | 3281094604 | 2026-12-28 | `a9e7a037fbed5c95eeacb7b9a8f6d22915c09f06f490029074a0c45a180e47bb` |
-| 沙漠追猎者 | Windows | DesertStalker-v0.22.4-CN-r2.zip | 7916670023 | — | `7c30b14669e696f7c99440eb04e6d8e1cbb1f3729c275398f76b02deeb023c4e` |
+| 沙漠追猎者 | 安卓 | DesertStalker-v0.22.4-Android-r2.apk | 2449094556 | — | `74926e86d6f689cffe144f7f8ca0746fa5455cd091f3a73507ed7cf1a6981fe1` |
+| 沙漠追猎者 | Windows | DesertStalker-v0.22.4-CN-r3.zip | 7916673692 | — | `3c12dcdd6f6c0acbc924158b32b16b72acf08c99ae039b35c68ab30dc1d39aa9` |
 | 忠诚的妻子 | 安卓 | devoted-wife-android-261123.apk | 882769505 | 2026-12-06 | `f7c4a6e38424e29f7e94a15b4c33db9b3125edf4fde81ffb7db74c9dbd193a5f` |
 | 忠诚的妻子 | Windows | devoted-wife-windows-260820.zip | 876801624 | 2026-12-01 | `9a82326024effd34fb3528ba28e01d425b16004eea9e8f5af0d420f6f0feb149` |
 | NL四重奏 | 安卓 | divagate-android-250701.apk | 612269672 | 2026-12-20 | `29ae8a5d061ce9248b92a68b004b6b5bb373866c94abde75cf09f97366a1eb22` |
@@ -103,7 +103,7 @@
 | 梦想人生 | Windows | dreamer-life-windows-261130.zip | 4927910996 | 2026-12-24 | `1c1e26bcb1b20b0d0537595983900dfd336387bdd059be8dc187311dab3dff9e` |
 | 堕落精灵·芙蕾雅 | 安卓 | FallenElfFreya-v1.10-Android.apk | 520768343 | 2026-12-27 | `ac06af0634d66e90259278786085d210c3140942d295d9d195633ab104b6fe75` |
 | 堕落精灵·芙蕾雅 | Windows | FallenElfFreya-v1.4.2-CN-r4.zip | 1203995065 | 2026-12-27 | `76712523cfd419875b6294e717c1aa5dec6b3c00ac23ff89db3f4d9a0715b402` |
-| 渎神圣女 | 安卓 | Unholy-Maiden-v1.0.10-Android-r2.apk | 2919566995 | 2026-12-28 | `f8d38d180099513125b970aec99166b9dd55e2c9e7cb64ccb99a12f34d00e284` |
+| 渎神圣女 | 安卓 | Unholy-Maiden-v1.0.10-Android-r3.apk | 1057947283 | 2026-12-29 | `6384e99a5f609dc7363da877ea51b51217cdaf3e3e875e4553b84677775dd2ff` |
 | 渎神圣女 | Windows | Unholy-Maiden-v1.0.10-CN-r3.zip | 2997918713 | — | `bb09844edab314eea545043b660914ac5d49beb1495899457fe43127f5b47881` |
 | 蛋少女 | 安卓 | egg-maiden-android-261016.apk | 3016071922 | 2026-12-12 | `087f3a915b556b0fb03c013a765705de2d5e2d449dfec7dc305092dc4e6f24fc` |
 | 蛋少女 | Windows | egg-maiden-windows-261224.zip | 3439654991 | 2026-12-24 | `db61b9afde0574483f55814c7873860ddc23455462381537b5eb864ff3da6985` |
@@ -113,8 +113,8 @@
 | 精灵守望 | Windows | elven-watcher-windows-261225.zip | 1173254056 | 2026-12-25 | `33b664542431b55462ff0a657fc719706af8904dce88f6d6526fafdf8cdd83e7` |
 | 淫欲地牢 | 安卓 | ero-dungeons-android-261223.apk | 142434747 | 2026-12-23 | `068eb0a9e2b6468938b5f8b31595fed3cfe80cbb6d9c3fece6dfa61795faa4b6` |
 | 淫欲地牢 | Windows | ero-dungeons-windows-261127.zip | 132841445 | 2026-12-10 | `a78337daa077c90634881f4c28cba725adf1ce91d8c71e8c529a9b300a57726f` |
-| 永恒世界 | 安卓 | Eternum-v0.9.5-Android.apk | 4092235681 | — | `023bc2f9418670dc4dda5b2f2a20e47c4bdc5ffdb38ba1ab58c76639252948a7` |
-| 永恒世界 | Windows | Eternum-v0.9.5-CN-r2.zip | 11986700476 | — | `8a1d4b156f139a4f52f36b1a4a8e86a3b467a4e7c917ee97c70822cbb5d7f4d1` |
+| 永恒世界 | 安卓 | Eternum-v0.9.5-Android-r2.apk | 2818244513 | — | `17790e79c29c11f0f1ea5849b8f88b2b2195c3a1757bc7240e4164277f25e6ac` |
+| 永恒世界 | Windows | Eternum-v0.9.5-CN-r3.zip | 11986704142 | — | `1831a63291066f1cf3c7500a38490c63a534437ef79ad378c5eeebceb58e3bd4` |
 | 邪恶人生 | 安卓 | evil-life-android-261208.apk | 652669645 | 2026-12-08 | `3a69049e4d0e822842e52b3e68b6baa60fef9de39987d0b59d3a258f4a900b49` |
 | 邪恶人生 | Windows | evil-life-windows-260904.zip | 907816677 | 2026-12-01 | `61b42cdd5f0ada7be28411b65057eeef10afaa473a9e5c2f9b621ede67bc0ead` |
 | 色欲出口 | 安卓 | exit-lust-android-261226.apk | 1397860235 | 2026-12-26 | `4c629393ab4706ffaca05c4c47c595c9162e8fd73dad166154e54ac23db5587e` |
@@ -123,10 +123,10 @@
 | 堕落：崭新世界 | Windows | fallen-brand-new-world-windows-261226.zip | 1323980935 | 2026-12-26 | `2a121a003e461ae4acbefa327f5d5f0fc0acaaf28a369bb54f6b48115c614fcb` |
 | 绯色修仙录 | 安卓 | Feise-Xiuxianlu-v0.4995-Android-r2.apk | 1350130245 | 2026-12-27 | `c44315544d102137d8af816b11df99c7f9a9f71c42298e0c25d12eafdcacbeb1` |
 | 绯色修仙录 | Windows | Feise-Xiuxianlu-v0.4995-CN-r2.zip | 1436603297 | 2026-12-25 | `621e2d28786bd5e570e37f1a66267c284e9adfb8962ada2edf3805de38837d9c` |
-| 绯月仙行录 | 安卓 | Feiyue-Xianxinglu-v1.31-Android.apk | 2071967232 | 2026-12-25 | `516d074c0bd583754c3abe70b1788b48a1dbcd328a8846b4b93d463ebabc110b` |
+| 绯月仙行录 | 安卓 | Feiyue-Xianxinglu-v1.31-Android-r2.apk | 2072065536 | — | `438330f662ac9fe9ac93b1fdae78b7f60bf0e9d951dd9bd74219f4c42a5913f4` |
 | 绯月仙行录 | Windows | Feiyue-Xianxinglu-v1.31-CN-r2.zip | 3736549039 | 2026-12-25 | `a0e294e3d7aaf6c768fa05dbccb9284e8fcbdc99f371a49cc887fb8e15711a34` |
 | 汉堡店的四个夜晚 Four Nights at the Burger Shop | 安卓 | FourNightsBurgerShop-v1.2-Android.apk | 150502459 | 2026-12-27 | `ccc4fb34866a4052d2e064d9d1638bec4f88670bdde99a86ef0bea2751ce6753` |
-| 汉堡店的四个夜晚 Four Nights at the Burger Shop | Windows | FourNightsBurgerShop-CN.zip | 116437544 | 2026-12-25 | `91ba9e8961076e5eb451185fecc84dd04d913b5b3e62856ad07e02f191c0c15f` |
+| 汉堡店的四个夜晚 Four Nights at the Burger Shop | Windows | FourNightsBurgerShop-v1.2-CN.zip | 120218359 | 2026-12-29 | `2c75a30387ea55e063704812b79fb1a308ac589512198230668b97fdd4d48fb8` |
 | 芙蕾雅的药水屋 | 安卓 | freya-no-potion-ya-android-261223.apk | 2810881722 | 2026-12-23 | `063dbf00ca62217266db4ac55c5ec18de9e26af04b345b597fc794f42f38fd25` |
 | 芙蕾雅的药水屋 | Windows | freya-no-potion-ya-windows-261224.zip | 2868117782 | 2026-12-24 | `bd70b3e5e9b24eefb691107a7a4d3a4e6798e9b7c3daf56e49c3739261ac2430` |
 | 炮友关系：肉体之交 | 安卓 | friendship-with-benefits-android-261108.apk | 838427259 | 2026-12-01 | `c15128f03e55940e40c331621c492145a3fb74a9a8deaf5be2db66e4ba0297bd` |
@@ -173,7 +173,7 @@
 | 心动问题 | 安卓 | heart-problems-android-250809.apk | 1540516105 | 2026-12-20 | `a18c3d470c78f93e8d9ab023a192689bafb4690891499ef962ef1bc4e823a338` |
 | 心动问题 | Windows | heart-problems-windows-250701.zip | 3480847042 | 2026-12-20 | `58bc1682d19625c7c6a2978d70b7be4a354c871c668b501d1dbd5a350ecbbb7d` |
 | 合欢宗女修传 | 安卓 | Hehuan-Sect-CN-Android.apk | 893407211 | 2026-12-25 | `74e5e48be83c8f6f744ee6b0e5b4482d2d36fd74ad8e69e232bcb0dbdd944e3a` |
-| 合欢宗女修传 | Windows | Hehuan-Sect-CN-r3.zip | 537609129 | — | `7bac1e13f8bc5e15c0a692f0d37b2d64d89c173c2e78a73701b04279dfbf174c` |
+| 合欢宗女修传 | Windows | Hehuan-Sect-CN-r3.zip | 537609129 | 2026-12-29 | `7bac1e13f8bc5e15c0a692f0d37b2d64d89c173c2e78a73701b04279dfbf174c` |
 | 曦升之城 | 安卓 | heliorise-android-251206.apk | 2178241236 | 2026-12-16 | `7188f6f0430ac4779e721bed19ce8f1971c93f898280d621d9bc46e6ff43fe4b` |
 | 曦升之城 | Windows | heliorise-windows-260906.zip | 2983519932 | 2026-12-01 | `ef61609d4ccd68549ff38be1e2d86241013aac8908f7a0699ab3b17331b49259` |
 | 淑女同萌！ | 安卓 | hello-lady-android-261216.apk | 800445052 | 2026-12-16 | `1af7d15aea19ce93b1d10874a9be336669c01fdd73911445d481385a12b71076` |
@@ -201,7 +201,7 @@
 | 极道无赖EX：女警鲇川光 | Windows | Yakuza-Rogue-EX-v1.3.1-CN-r4.zip | 1064479817 | 2026-12-27 | `0219a95a678a563b174aeb04ac60c15cf50119b09fb892a6ec2bdf9423537f86` |
 | 异族崛起 | 安卓 | jikage-rising-android-261208.apk | 1671912720 | 2026-12-25 | `11151168b1f82b12522309852bcea03ed7f1ef0f1ee21867af7e1e11755b93cb` |
 | 异族崛起 | Windows | jikage-rising-windows-261208.zip | 1738346165 | 2026-12-24 | `d39cf2c315b1325a8fbd9220ab3516f03215316ca60a03673717db0b84aa3b89` |
-| 金鳞岂是池中物 | 安卓 | JinlinChizhongwu-v0.4-Android.apk | 2254421372 | 2026-12-28 | `e468a061cc6433d7a51ac2ee7e5db5baa35b6cca4966c155e018ec890527f68c` |
+| 金鳞岂是池中物 | 安卓 | JinlinChizhongwu-v0.4-Android-r2.apk | 452418940 | — | `f4ef953a034815eb55a41580a43c271c7b2d668973faf7930bef0831b2e58353` |
 | 酒鬼女神的酒诡 | 安卓 | PukeyGoddessShotTrick-v1.0.2-Android.apk | 1587922827 | 2026-12-27 | `716becf3bbc7c04a3d62b491d0f6019f7fb8b8562596e873d6326f2248335056` |
 | 酒鬼女神的酒诡 | Windows | PukeyGoddessShotTrick-v1.0.2-CN.zip | 1059632242 | 2026-12-27 | `de8ba8659695fa78e197ff5fdb1de9dfefaaa8b3bb5c409dde639437b8b783aa` |
 | 九界之上 | 安卓 | AboveTheImmortalityRealm-v0.9.1-p-Android-v56.apk | 2048894859 | 2026-12-28 | `a6fa3f6c2998bd3d2f7bda715ad1da63a1634499acb87eda94d4dffc788fe62c` |
@@ -209,11 +209,13 @@
 | 棘罪修女 ThornSin | 安卓 | ThornSin-v0.7.5-Android.apk | 1304459147 | 2026-12-25 | `6deb7422141a67393f09d741b3323566944345951b97f91a0086fe1ddbf9d082` |
 | 棘罪修女 ThornSin | Windows | ThornSin-v0.7.5-CN-r4.zip | 869809143 | 2026-12-27 | `c67f09d4ca0c80826730f5d15a559b6fadbbf26c4df30a87d1169a534ae74d61` |
 | 被寝取熟母夏子 | 安卓 | jukubo-natsuko-android-261223.apk | 740391872 | 2026-12-23 | `75551d53340e17262dca0c8d68fe6ba9874e11aa859ef460a70733a768c87db2` |
+| 怪兽公主：集结！超超超生存大战略 | 安卓 | kaiju-princess-super-survivor-showdown-android-261230.apk | 565942084 | 2026-12-30 | `9dcb63503b2245c87ec0298bb154c5f1575f01c9d0e2e4c26eb6496028f7c868` |
+| 怪兽公主：集结！超超超生存大战略 | Windows | kaiju-princess-super-survivor-showdown-windows-261229.zip | 2340387005 | 2026-12-29 | `e71b76d99ebca1cbf1d542192173734b71de5fe3f633dbdd7274c09ee17d7744` |
 | 断角魔王艾莉丝的重生谭 | 安卓 | kakuore-maou-eris-android-261021.apk | 1370656880 | 2026-12-11 | `26990373f6af634e56add5f586dbce587cfc833a637ba6a4b9fca6ecb7ef7b97` |
 | 断角魔王艾莉丝的重生谭 | Windows | kakuore-maou-eris-windows-261026.zip | 1465052131 | 2026-12-15 | `46677522adf9999806d6d4b3417d63d6976ba33b5263e6cc5b07fa055cba2df1` |
 | 太依赖咒术的我未来堪忧 | 安卓 | kamidanomi-android-261224.apk | 2813848835 | 2026-12-24 | `ab68e22d3d393a707648dc03b2afd2fa4a67c9802a57b0cc0471a25a26174cc1` |
 | 康乃馨俱乐部 | 安卓 | PaleCarnations-Ch4Up7-Android.apk | 4037103020 | — | `3270fc75dc2a296e518f1aadb7578d0b229bf9abca794f96b74bfc483a5b427b` |
-| 康乃馨俱乐部 | Windows | PaleCarnations-Ch4Up6-CN-r2.zip | 13798966343 | — | `2c2eeaf43a93f50e73bc1c7866149be0d893d45ec572a5816abd595b46132055` |
+| 康乃馨俱乐部 | Windows | PaleCarnations-Ch4Up6-CN-r3.zip | 13798970011 | — | `69908ccc4497edc5e1d51d07f6de8f5803b6ebc94c5c84350918ef95b06a22f9` |
 | 监狱战舰2 | 安卓 | kangoku-senkan-2-android-261223.apk | 1493277973 | 2026-12-23 | `d062bf1448d0680c9a95a191113ed6befffac424cf726eb583ccba78241b8e55` |
 | 监狱战舰2 | Windows | kangoku-senkan-2-windows-250701.zip | 1306207533 | 2026-12-01 | `ba1378ec992dcd1f6f2f32c01dc188ff706099e8664a153c8285396da31dda00` |
 | 监狱战舰3 | 安卓 | kangoku-senkan-3-android-261223.apk | 1484008447 | 2026-12-23 | `eb3aa8e85eaa254969c21eeb6b2d09436fb2735f70846dc1c8d6faf32b74c8e1` |
@@ -223,7 +225,7 @@
 | 我的女友不可能是超H班主任 | 安卓 | kanosen-android-261223.apk | 920064722 | 2026-12-23 | `b0378e8dba373745c14254b421b1da58ebfa7edfe603f95260f4dd3c6ceffdd5` |
 | 壳之少女 | 安卓 | kara-no-shojo-android-261216.apk | 336591996 | 2026-12-16 | `f7b21411a858b638af7542da6e46defb5b78b04268a477cf2a8b50928c17af65` |
 | 寄宿之恋 | 安卓 | karigurashi-renai-android-261216.apk | 530171840 | 2026-12-16 | `a8ff27d0e527873da6386cceefdf4b3f2a307f8696468d63ee6550960bd6b6fc` |
-| 卡琳的监狱 | 安卓 | KarrynsPrison-v1.3.1.69-Android.apk | 2254576439 | 2026-12-27 | `1e8ebfb42b9e0ab60fd71f2775285faaa95868501a055d78185e20b868a349e8` |
+| 卡琳的监狱 | 安卓 | KarrynsPrison-v1.3.1.69-Android-mv.apk | 2267788793 | — | `7771aabe233d06aaf9aab1eda307285ec6156a8e7ea859665453e2e680fd273e` |
 | 卡琳的监狱 | Windows | KarrynsPrison-v1.3.1.69-CN-r2.zip | 2363815928 | — | `8f52cd20916be0bfe74d59fb7b7260b15078b2884825065cdc9b02e3c59af717` |
 | 花葬巫女咲夜 | 安卓 | kasou-miko-sakuya-android-261224.apk | 422039984 | 2026-12-24 | `b98421998df7d3dfea11f729225d587e82440abe52c29fb5add1c6f5956e9461` |
 | 花葬巫女咲夜 | Windows | kasou-miko-sakuya-windows-261118.zip | 482512840 | 2026-12-01 | `8b0fcfe11eaf43fb8c001cb05fe1dc923da39378df47a4092e350b2f2bab2f43` |
@@ -239,7 +241,7 @@
 | 恋骑士 Purely☆Kiss | 安卓 | koikishi-purely-kiss-android-261216.apk | 3825382011 | 2026-12-16 | `7a766cd2956dc10f20ba88aaa625f9bcd526d815ea2d37cec3260e2435bb40d5` |
 | 钢铁魔女安妮罗丝 | 安卓 | koutetsu-no-majo-annerose-android-261223.apk | 949701951 | 2026-12-23 | `196098580f7800860c8375b45dca657ec4cd226f1032a021fd7adee9fdedb8dd` |
 | 钢铁魔女安妮罗丝 | Windows | koutetsu-no-majo-annerose-windows-261112.zip | 748073891 | 2026-12-01 | `38361144c55ef70bd83696a47fdaa66ebada052230b09e1d2adbf553a22b41e0` |
-| 库贝尔的枷锁 | 安卓 | Shackles-of-Kuber-v2.03-Android-r2.apk | 2069928997 | 2026-12-27 | `56894100175d800c6187612e66127d2e7113ec11a4eab5c92fbe68b1bc179784` |
+| 库贝尔的枷锁 | 安卓 | Shackles-of-Kuber-v2.03-Android-r3.apk | 596835365 | 2026-12-29 | `96f62f7e34885d885b28778e3227249e5a8128e08bab540d45f0670a3d2531f3` |
 | 库贝尔的枷锁 | Windows | Shackles-of-Kuber-v2.03-CN-r3.zip | 2087121121 | — | `e0e70d2372aadab937254ea61140e080419c5a5181b8a9275bc7099112cd1f8f` |
 | 女忍者花梨 | 安卓 | kunoichi-karin-android-250701.apk | 1875965605 | 2026-12-18 | `b6b8cf18b4439d235676c17f68099fbb68f044e67f1f2eb25b265f7bf9835a85` |
 | 女忍者花梨 | Windows | kunoichi-karin-windows-261112.zip | 1959611655 | 2026-12-18 | `6009f68fb04add832700657edbd79a724bc9181601b6d5c26d589f6eb6529da9` |
@@ -259,7 +261,7 @@
 | 与纲手同居 | Windows | living-with-tsunade-windows-260220.zip | 2497559044 | 2026-12-14 | `e243395a7ecd55d30f1523364ae01ed4c85788f2851e90ad71bf218521d13121` |
 | 贞操锁缚 | 安卓 | locked-in-chastity-android-261224.apk | 2580270928 | 2026-12-24 | `e21e65bdb55b6ed7e80c9c2a33d66f3557723a97c5ef1ca28fe8c2985c80405a` |
 | 贞操锁缚 | Windows | locked-in-chastity-windows-261126.zip | 1848932492 | 2026-12-01 | `536fa9959d9885ff9640430cfb1d3107b32bbb68b3d65c7ae419bd29fec1757c` |
-| 洛娜的世界 | 安卓 | LonaRPG-B.0.10.8.22-Android.apk | 1252239243 | 2026-12-28 | `a7ac7cdf43291f7634adb6a2f891f6eef89943d5a3df7bcf4f611ef77926f06b` |
+| 洛娜的世界 | 安卓 | LonaRPG-B.0.10.8.22-Android-v3.apk | 1261356963 | 2026-12-29 | `6a3f5104fd7e5ec09c13ee0abdf13fb7f954c93630d3e58fd82a3a4fe6d2fc60` |
 | 洛娜的世界 | Windows | LonaRPG-B.0.10.8.22-CN.zip | 705446240 | 2026-12-27 | `744625915cd8f290af7effeee4a0b69ee53cf34f49d551e2e1eb9a56d634e488` |
 | 迷失天堂 | 安卓 | lost-in-paradise-android-260726.apk | 1320978738 | 2026-12-05 | `cc4e8382bcb71d34599df8ef61568233b5ec4ec563fd465d48d9d098d2e4cbbc` |
 | 迷失天堂 | Windows | lost-in-paradise-windows-260905.zip | 1332270577 | 2026-12-01 | `574db22552b678209f627278ab26b892144bf44f07a63b6e844cefc1fc0d5486` |
@@ -291,7 +293,7 @@
 | 母爱 | Windows | mu-ai-windows-250701.zip | 387694710 | 2026-12-22 | `cfc1dd89fb74519c33643369089c9d44cafdd3cb84b9dd1a3256c930eac3bbbd` |
 | 活下去！无人岛生存性活 | 安卓 | mujintou-survival-android-260930.apk | 342302280 | 2026-12-08 | `c6c8cb35c243dce258d05ec73d34a3983d6b396c80076bc88e5405b64519439d` |
 | 活下去！无人岛生存性活 | Windows | mujintou-survival-windows-261011.zip | 480332639 | 2026-12-21 | `e415434366dd35522ec1f5a40b7d0d1405200ee5c183f54e4e52176488ce8692` |
-| 母上攻略 | 安卓 | MushangGonglue-v3.0-Android-r2.apk | 3372101591 | 2026-12-25 | `3657f0e235cf035e32a7a9a61182d3679f370e2f785cb3859c3d1cd58d6207bb` |
+| 母上攻略 | 安卓 | MushangGonglue-v3.0-Android-r3.apk | 634421207 | 2026-12-29 | `b240cce6a6731c13155b08ec2c1bfef61b16854f91a3c0eebcb13a4024ce59d7` |
 | 母上攻略 | Windows | MushangGonglue-v3.0-CN-r2.zip | 3516905309 | 2026-12-25 | `0c5f08a62b7a492e16da6d5316ffd128f6600f28639b844659bd48240a41366f` |
 | 我的女友是恶霸 | 安卓 | my-bully-is-my-lover-android-261226.apk | 2696361159 | 2026-12-26 | `eb2a99b94114a54d4b89d082fc3c8a95e23628eb48edbf6573590d0654fa8e5a` |
 | 我的女友是恶霸 | Windows | my-bully-is-my-lover-windows-261226.zip | 13693809434 | 2026-12-26 | `0453023173c783848784a2fccbc7fba3b28f6a319763780f1721d62a4baa988a` |
@@ -306,7 +308,7 @@
 | 我与妹妹 | 安卓 | my-sister-and-i-android-261206b.apk | 3477519873 | 2026-12-26 | `83cb1d50a43502cdee1fbb66aad960ad890440b52ffd19974a9ec61418e37c8d` |
 | 我与妹妹 | Windows | my-sister-and-i-windows-261225.zip | 3845957076 | 2026-12-25 | `a515b375d9af5415c79a2cdeae9af47fee577785fd995aa2445bc167d41f5ebf` |
 | 我的幸福人生 | 安卓 | My-Happy-Life-v1.9.0-Android.apk | 991885559 | 2026-12-27 | `8763e6410da1515f6d330a1ed06771359cb441259f5832dc7ea161b71c4b1616` |
-| 我的幸福人生 | Windows | My-Happy-Life-v1.9.0-CN-r2.zip | 1633762249 | — | `b3e6e60e40e3ea071ebce4c439585a5620547e9882cf9131c804c93fac746a04` |
+| 我的幸福人生 | Windows | My-Happy-Life-v1.9.0-CN-r2.zip | 1633762249 | 2026-12-29 | `b3e6e60e40e3ea071ebce4c439585a5620547e9882cf9131c804c93fac746a04` |
 | 纳迪亚之宝 | 安卓 | TreasureOfNadia-v11136-Android.apk | 1931856603 | 2026-12-27 | `1b6e5eafb82c9f756e363dc4912aa68047a115cababfffb75360ddfa34c62d53` |
 | 纳迪亚之宝 | Windows | TreasureOfNadia-v11136-CN.zip | 8091858627 | — | `488b57b84b6c9631398fd01b330ebd095d653604dff63e9097ec16c64ebd7b1e` |
 | 夏空彼方 | 安卓 | natsuzora-kanata-android-261216.apk | 521139516 | 2026-12-16 | `066ad12acc01f16b0573cc15381c5283a458b4f59cff200e25029c198dcd7fb4` |
@@ -352,7 +354,7 @@
 | 打工妻子的情事 | 安卓 | part-tsuma-no-jouji-android-261224.apk | 604693184 | 2026-12-24 | `9441ae5cdd1c9327f19ce6fdabdd002424dcf70765d96ba3562727d87fb16784` |
 | 管理员的窥视 | 安卓 | Peeping-Dorm-Manager-v1.2.0-Android-v55-r2.apk | 1562834827 | 2026-12-27 | `a1bc67a75c87d09b4018eba8d1f93d5a5a8c8aa2ea473c3a8b35a178ae9d6144` |
 | 管理员的窥视 | Windows | Peeping-Dorm-Manager-v1.2.0-CN.zip | 1244705611 | 2026-12-27 | `69f9ee0de20ec43b9ebffc3796851462cf0dad5edad44aecc3f99bf02e9e5a41` |
-| 办公室的窥视 | 安卓 | PeepingOfficeWorker-v1.3.2-Android-r4.apk | 565925700 | 2026-12-28 | `a01963dab344a02ce61f6284f7cfff50e73a60b3ac541576964561d5ce043d57` |
+| 办公室的窥视 | 安卓 | PeepingOfficeWorker-v1.3.2-Android-r5.apk | 565942084 | 2026-12-29 | `b1a2cd6249ffb86707c08aeceb0015316cdd7301c166bdc3c1fb99779941598e` |
 | 办公室的窥视 | Windows | PeepingOfficeWorker-v1.3.2-CN.zip | 2223335257 | 2026-12-25 | `48cef9cb574572b0fd15912e1cde6e6387377756050a1be68bdb4dd3ff8d1920` |
 | 药丸之王 | 安卓 | pill-king-android-261215.apk | 3277785134 | 2026-12-24 | `e0bc14a9a72085bbcb2fb29d920127588908d21041d6485508db0abd4c3aa796` |
 | 药丸之王 | Windows | pill-king-windows-260605.zip | 5697699701 | 2026-12-16 | `c350369a9e60d51c625f4c4d1d0a8bd81619bb7a109bf9efadf72987181fc8e0` |
@@ -366,8 +368,8 @@
 | 色情传送门 | Windows | porntals-windows-260905.zip | 5613854017 | 2026-12-24 | `a9bbc4372d2654f17a63c6c865faea7ac43758dd0131caef9790f4f2c7951dfb` |
 | 高塔公主 | 安卓 | princess-in-the-tower-android-261226.apk | 2327488464 | 2026-12-26 | `c8dd6041c0a453e6a658c0ab1667e16e79e7d2ae98bd430286f8a4e2fc483a0a` |
 | 高塔公主 | Windows | princess-in-the-tower-windows-261226.zip | 2457081639 | 2026-12-26 | `ecfdfda3b80f9922c1d73245377d23eb3e0ae99d1c719f6fd7752bacbcb408cc` |
-| 公主协同效应 | 安卓 | PrincessSynergy-v1.0.28-Android.apk | 1975700337 | 2026-12-27 | `028b74aaae0ea6cd98bc563c71433e38f17494222cc5174b57686c9c5a5f7e37` |
-| 公主协同效应 | Windows | PrincessSynergy-v1.0.28-CN.zip | 1996970091 | 2026-12-27 | `a401550e3167f2b9df426e87a352c0fd1e67e9afe899e3e6a191b50f2f5d87fc` |
+| 公主协同效应 | 安卓 | PrincessSynergy-v1.0.33-Android.apk | 1951614896 | — | `7b511f6c5cc6d8d05042a6fe29192c89d41b5e0bebd5cd342edda3943e7d64eb` |
+| 公主协同效应 | Windows | PrincessSynergy-v1.0.33-CN.zip | 1986371596 | — | `8398b3dbebea3cda6804ebd0204ae77b9658aaa4ce5a42639e455dc8e69ea117` |
 | 与你心相连 | 安卓 | pure-connect-android-261224.apk | 324934805 | 2026-12-24 | `bcd74f7647c42813d72d006220846e1ae1557e1f91c15e76ab5355fe8ae7fd70` |
 | 与你心相连 | Windows | pure-connect-windows-261112.zip | 4313072734 | 2026-12-04 | `667a38e109cd369381a43897cc79cf414f6942a77dd54c4097cd28c53569752e` |
 | 红莲四重奏·纯元素 | 安卓 | pure-elements-android-261224.apk | 1872321252 | 2026-12-24 | `85466871d76f5a848de2fa9dc1cfb73d81a43f0e09628c361802f02b8198cf6f` |
@@ -384,8 +386,8 @@
 | 恋爱0公里 | 安卓 | renai-0-kilometer-android-261217.apk | 2674974729 | 2026-12-17 | `2d361e302dc6048b27fc8016e71c6d44d33af16cab75cc157a298effd2822e2f` |
 | 恋爱，我就借走咯 | 安卓 | renai-karichaimashita-android-261224.apk | 267191872 | 2026-12-24 | `a037f80d46b07e26d3f8e42a3d7a86a07b165463bf740df39f485dc22502e8ec` |
 | 恋爱×决胜战 | 安卓 | renai-x-royale-android-261224.apk | 838262101 | 2026-12-24 | `b4a9ed418b7694f3d57dba2a3440b1b2a0b3d55405dbe05fcc056534d3359fd6` |
-| 人间牧场～实习篇～ | 安卓 | HumanRanch-CN-Android.apk | 485206795 | — | `16ca6d8181544d7dce1cc16708e0eebe8a5f72f4f706786c1f8941ecd62522f8` |
-| 人间牧场～实习篇～ | Windows | HumanRanch-CN.zip | 554364950 | — | `d1f17b7a7dceb8ee40e6baca4e06fd2f8b46990b1cba1da733d8932e166c38e1` |
+| 人间牧场～实习篇～ | 安卓 | HumanRanch-CN-Android.apk | 485206795 | 2026-12-29 | `16ca6d8181544d7dce1cc16708e0eebe8a5f72f4f706786c1f8941ecd62522f8` |
+| 人间牧场～实习篇～ | Windows | HumanRanch-CN.zip | 554364950 | 2026-12-29 | `d1f17b7a7dceb8ee40e6baca4e06fd2f8b46990b1cba1da733d8932e166c38e1` |
 | 逆转系统 | 安卓 | reverse-system-android-261223.apk | 994574118 | 2026-12-23 | `ae0b20b11809440ed19f9773cd0b89842fb2ed27eaa464ac33317a7d213a7cd1` |
 | 逆转系统 | Windows | reverse-system-windows-261006.zip | 963899036 | 2026-12-10 | `9d1f591aee7f7f82c29a4b293786eb5680dbf55b61b52f78d383624516a2266d` |
 | 莉可的不可思议差事 | 安卓 | riko-no-fushigi-na-otsukai-android-250927.apk | 1658420205 | 2026-12-19 | `03354944e6b08823e881838a20edb8b76369ba4016382f81879f63e1a2e88ca9` |
@@ -419,7 +421,9 @@
 | 破碎的心灵 | 安卓 | shattered-minds-android-261126.apk | 2755951069 | 2026-12-12 | `a79b0be4bae78681ab17771e114e73e911835f08ef60ad384575344f89abc6fe` |
 | 破碎的心灵 | Windows | shattered-minds-windows-261126.zip | 5905779402 | 2026-12-24 | `a6d45052e9264ab0ee9eb12a2da496a8b79a70ec4ab0901135af57c712947056` |
 | 圣骑士莉卡物语 白翼与淫翼姐妹 | 安卓 | HolyKnightRicca-v1.3.2-Android-v55.apk | 565929796 | 2026-12-28 | `f8313c5c6d33f6e0b757cd83ab1d15e246a4485a5aadd97a16b8ca951188f856` |
-| 圣骑士莉卡物语 白翼与淫翼姐妹 | Windows | HolyKnightRicca-v1.4.1-CN-PC.zip | 4026001868 | — | `c97bb4c4ea5bce799f0c6481968b22c8a87ca3a9dd9c5ea63767ec8b79049310` |
+| 圣骑士莉卡物语 白翼与淫翼姐妹 | Windows | HolyKnightRicca-v1.4.1-CN-PC-r2.zip | 4026015499 | — | `4e94d5d322be80e7a7483520fe211b20df4bcb8703234abcbaa2df2c0c2d7eb8` |
+| 社团学姐 | 安卓 | Drama-Queens-CN-Android.apk | 565937988 | — | `27e2f82165f43e342b28725a12ec011715e2f137f17371816e5208e270394cf5` |
+| 社团学姐 | Windows | Drama-Queens-CN.zip | 4249470545 | — | `9d69349a772af18f5f4265261cf380d9393c23d73d40a4da6ec99dcf389974cf` |
 | 蛇之交响曲 Symphony of the Serpent | 安卓 | SymphonyOfTheSerpent-v71071-Android.apk | 1723460516 | 2026-12-28 | `8d35f758dd5f87e02819393b84c42cbba0579e8a9a922704832a20bfcc5e9c67` |
 | 蛇之交响曲 Symphony of the Serpent | Windows | SymphonyOfTheSerpent-v77102-CN-PC.zip | 6945813968 | — | `dd31cb24d2a0c21253dc53547bfd5e8f3d8d0dcb4cb99144ac9ab0a089f7e86d` |
 | 死馆 濒死轮回的卿于馆中萌生的憎恶 | 安卓 | shikan-android-261223.apk | 563091641 | 2026-12-23 | `c1288e460622bd54ca8d82be764a008b212c3312a66b64c3d128ea4080dc4924` |
@@ -459,7 +463,9 @@
 | 被夺走的夏天 | Windows | summer-stolen-paradise-windows-261214.zip | 4183395891 | 2026-12-14 | `5ab65415110245ace0f6bc37857548abc0501dfdb855f611334de7b1ed8d356f` |
 | 甜蜜魅魔之家 | 安卓 | sweet-succubus-home-android-261226.apk | 565933962 | 2026-12-26 | `04a1f92efbf3a33a8d477a3d4fd9b06ff60edc023ef5dd7c4adc27a736bd9e19` |
 | 甜蜜魅魔之家 | Windows | sweet-succubus-home-windows-261211.zip | 1900306437 | 2026-12-24 | `0d829226b7561e7f145adb41b812fdeb559bce224a1bfd025297ce4af1cbd3fe` |
-| 欲望之尾 | 安卓 | Tail-of-Desire-Remastered-v1.0.8-Android.apk | 2974382418 | 2026-12-25 | `25282c127f6576b0454f3488749b8444f8ef7ac904528c63325f25036e902281` |
+| 太妃物语 | 安卓 | Taffy-Tales-S1-Redux-Android.apk | 1577836293 | — | `64e06708658b35cb0bdd82a5bdef61e8f128e5058cd9fe3b27c010b9444357a3` |
+| 太妃物语 | Windows | Taffy-Tales-S1-Redux-CN.zip | 1601479188 | — | `8158eabe09cfc902befdf4b52b5c1efd80ccc023377fb2a50361f998ae0b6032` |
+| 欲望之尾 | 安卓 | Tail-of-Desire-Remastered-v1.0.8-Android-r2.apk | 2974484818 | — | `d05c52902277875189e22619bc241ca202ac06ae6b9fab1bd3d85d2f478aadcb` |
 | 欲望之尾 | Windows | Tail-of-Desire-Remastered-v1.0.8-CN-r2.zip | 3006680301 | 2026-12-25 | `405b2d54d3c4380af8c45cfe5009c0830c8318e78cc21852b27a26f0e7850b62` |
 | 对魔忍阿莎姬3 | 安卓 | taimanin-asagi-3-android-261223.apk | 2713386047 | 2026-12-24 | `ea5b4dd25c05adb847682c872c3009349eece1614c9ea48451c74ab0a3c2f7a3` |
 | 对魔忍阿莎姬3 | Windows | taimanin-asagi-3-windows-250701.zip | 2487137037 | 2026-12-18 | `9297e4fd9be714d119a17302e01636695a2fe1616b02929bf642e17123aec734` |
@@ -495,7 +501,7 @@
 | 朋友的丰满妈妈全都属于我！ | Windows | tomodachi-no-mama-windows-261218.zip | 1299524044 | 2026-12-18 | `854147b9f47e3fe4f75af9add5bf63027c9ec697717d7edfcfbd4137abcbba33` |
 | 透明人间 | 安卓 | toumei-ningen-android-250701.apk | 594033927 | 2026-12-15 | `865c873243bddd0a125f470ac33f3d2b3f6f6f73f8e8872222a209fe05c8b5f0` |
 | 透明人间 | Windows | toumei-ningen-windows-261116.zip | 656070659 | 2026-12-24 | `4aa8b901e85f7869ba4ff86fba2a9262f369a2341c4bf1de76d2edaab9c3d3cb` |
-| 践踏之塔 | 安卓 | TowerOfTrample-v1.16.22-Android-r2.apk | 294821860 | 2026-12-27 | `b91d84c7b7b06f0828214b439035be1a80219194f421ec265ed037af2668706d` |
+| 践踏之塔 | 安卓 | TowerOfTrample-v1.3.1-Android.apk | 565942084 | 2026-12-29 | `78236888c311eb1063c7819c271db7824e057233a686b09e0377a7c524c51fc3` |
 | 践踏之塔 | Windows | TowerOfTrample-v1.3.1-CN-r2.zip | 3217646156 | 2026-12-28 | `8c8e7682e093451650d586059e7af418c62b31130a3dec5211c595c3da38e2f7` |
 | 调教日：紧致小穴的扩张 | 安卓 | training-day-android-261109.apk | 331621743 | 2026-12-06 | `7c24f6549cedfa3d362831b1dcd39468403f41b169c565deb41a04bea5973648` |
 | 调教日：紧致小穴的扩张 | Windows | training-day-windows-260906.zip | 341860998 | 2026-12-01 | `19a553ae60eb6aeeb28851ace2967ee11abedd1d9ca2c2a78a2864168ea62649` |
@@ -518,27 +524,27 @@
 | 淫秽幻想 | 安卓 | vulgar-reverie-android-261224.apk | 3439691235 | 2026-12-24 | `3913e18f39bca79b16f46d3e02b9329fd50e0ff8d5f49cdaad125f679088ae60` |
 | 淫秽幻想 | Windows | vulgar-reverie-windows-261224.zip | 1972579695 | 2026-12-24 | `ef5de1e6d5515f0a75f7cdf8f1c42c2932e274e060cfec7a9afc297730066351` |
 | 任性High Spec | 安卓 | wagamama-high-spec-android-261216.apk | 1461220476 | 2026-12-16 | `6db1c63ed7c204bed3866695e33dc858203c7edfdba4da4714e74c1fb89f23f2` |
-| 仙肴圣餐 | 安卓 | Ambrosia-v1.03-Android.apk | 2549157488 | 2026-12-25 | `e9c3389fbade72556d7d1d3e90ef897ea7fdb73cacd4ee6460d02642db57e70a` |
+| 仙肴圣餐 | 安卓 | Ambrosia-v1.03-Android-r2.apk | 2549255792 | — | `7e2ec28a1a953665b9ca5e90161fcbfed46a5d91e524c8f5fbf6a613060391b6` |
 | 仙肴圣餐 | Windows | Ambrosia-v1.03-CN-r2.zip | 2608351889 | 2026-12-25 | `71a73e77e1ff875b55ea46448e99d71121a53d94d00ff42c726aed18f2a7de40` |
 | 夏日传说 | 安卓 | SummertimeSaga-v20.16-Android.apk | 1237577470 | 2026-12-27 | `c4ab28d4bd54ec39489a279382cd0d6df46382c272106c675ec8a93ca5119dad` |
-| 夏日传说 | Windows | SummertimeSaga-v21.0-CN-r2.zip | 1508939736 | 2026-12-27 | `f0dce777ff6d44cf8acfb6296d1a87bb0e91bead61d58e3aa5a8b71cfacaa005` |
+| 夏日传说 | Windows | SummertimeSaga-v21.0-CN-r3.zip | 1508943404 | 2026-12-29 | `f8b6df35b7c0c7d9622c6527bcb99b23cd446cdc93e77d6d9aabbc105f923cf4` |
 | 希尔丝大冒险 | 安卓 | The-Adventures-of-HILLS-v1.1.1-Android.apk | 1613096971 | 2026-12-25 | `168e8bd4b722c61b41d4a79a90f05e6e13b756eda836b7eaa5d09777fa7aa4c1` |
 | 希尔丝大冒险 | Windows | The-Adventures-of-HILLS-v1.1.1-CN-r2.zip | 1672605915 | 2026-12-25 | `4aa476fd90540065ca6937007085e82f102b1a6f961d332e255debea9f9eeba0` |
 | 新生也疯狂 第3季 | 安卓 | FreshWomen-S3-100-Android.apk | 2292163125 | 2026-12-27 | `ea6b3cf0634b964494c4307b138610c1d30230275229cdbe105e23a8952c87af` |
-| 新生也疯狂 第3季 | Windows | FreshWomen-S3-100-CN-r2.zip | 2805674350 | 2026-12-28 | `bb31f30c2af74116e9545e09ee39c093e6078e764f276280b4dd6d1506bef490` |
+| 新生也疯狂 第3季 | Windows | FreshWomen-S3-100-CN-r3.zip | 2805678018 | — | `fdf864334b04f24a51a8f06e4002ea2ea47de9fbee7a887c088d15661635688e` |
 | 修干嘛？二手3C店的闇营业 | 安卓 | Secrets-and-Used-Tech-v1.1-Android.apk | 1954912139 | 2026-12-25 | `83c98a19ef0a54ccc0796214b3a7f5f3ff8268c4e450b5e255fece02a50cfd61` |
 | 修干嘛？二手3C店的闇营业 | Windows | Secrets-and-Used-Tech-v1.1-CN-r4.zip | 1441406195 | 2026-12-27 | `1a15c155864c3aefe093534cca4052c208c9da094215e35a15ba9f3218737298` |
 | 夜幕之花 | 安卓 | Night-Bloom-v0.657-Android.apk | 1539429859 | 2026-12-25 | `04c07abbf88ef99dc9edf89ac69f520619573267a9b3965e49705cbf02903146` |
 | 夜幕之花 | Windows | Night-Bloom-v0.657-CN-r2.zip | 1619009412 | 2026-12-25 | `9e452e84af0bfc342fe1322f144dfa0c05d9d67b40988f3a226b96c2d56aa438` |
-| 影色渐染 ～阿斯林顿的妹神官～ | 安卓 | Fallen-Priestess-v1.3.3-Android.apk | 3737688854 | 2026-12-28 | `e9499ae10724fd31d7aedf5738f41903120f429bbe891ffa20f3d77225a88015` |
+| 影色渐染 ～阿斯林顿的妹神官～ | 安卓 | Fallen-Priestess-v1.3.3-Android-r2.apk | 1050785231 | 2026-12-29 | `74059a96ef2e6008e2aac6021e024554dc8059b1e742925193c6797c60c92606` |
 | 影色渐染 ～阿斯林顿的妹神官～ | Windows | Fallen-Priestess-v1.3.2-CN.zip | 3938776147 | 2026-12-25 | `b5c11fbe37dcd7ae774bc46ce6f654fbd2d92c8efc1acd46ebfc77d01706cbd2` |
 | 新娘太好找了我很方！ | 安卓 | yome-sagashi-hakadorisugite-yabai-android-261216.apk | 917500664 | 2026-12-16 | `f642f893eba0f1e1b1bf1db66f0ba91cae97ed8a7ed8eb0dc58acf164b939159` |
 | 神嫁 My Sweet Goddess | 安卓 | yomegami-android-261216.apk | 3905581692 | 2026-12-17 | `8d9b63fba679842943d553f92067f0fcb50e99a71de4735ab285c7a3e0ab95cd` |
 | 忧郁的安娜 | 安卓 | Melancholianna-Android.apk | 673045814 | 2026-12-27 | `ffeee522d28e8fc7c76af3b96ae6af819fcc5e1ab579cd20b2b9d44d969ec21e` |
-| 忧郁的安娜 | Windows | Melancholianna-CN-r2.zip | 700092246 | — | `977aa0b4415b0baa76177834ca3777c1bd34e6f768b01fe66c0676f7cf901a39` |
+| 忧郁的安娜 | Windows | Melancholianna-CN-r2.zip | 700092246 | 2026-12-29 | `977aa0b4415b0baa76177834ca3777c1bd34e6f768b01fe66c0676f7cf901a39` |
 | 欲都孤儿 | 安卓 | DegreesOfLewdity-v0.5.12.13-CN-Android.apk | 52065796 | 2026-12-28 | `ab2198ce7fab9497813ec02c69277ebb29fe7e1b4908836e7f20853dd2662724` |
 | 欲都孤儿 | Windows | DegreesOfLewdity-v0.5.12.13-CN-PC.zip | 45097306 | 2026-12-28 | `6531453189ff907f8a45dad76ed85bc0472525f19baaae9acbebcf637b5f566d` |
 | 汤烟人妻慕情旅 | 安卓 | yukemuri-hitozuma-bojou-tabi-android-261223.apk | 613203519 | 2026-12-23 | `3431a16ad6d82f88ece9ea9e43532238aa9f907c68ec689dc0c2166895300ced` |
 | 由梦想与色彩编织而成 | 安卓 | yume-to-iro-de-dekiteiru-android-261216.apk | 921571904 | 2026-12-16 | `94b394e9359be83a9232d4784f34fe2aae11ee1f6ca9ccb64a453a0f943ed64f` |
-| 僵尸生活 | 安卓 | ZombiesRetreat2-v1.0.2-Android.apk | 1936972839 | 2026-12-27 | `c8b45bfa2111ef48028f20a5f373532a88129b55aa5cca7de9b5e58c05e683fb` |
-| 僵尸生活 | Windows | ZombiesRetreat2-v1.0.2-CN.zip | 1986392034 | 2026-12-27 | `d35485a63312ae87cf5d37dfbeb44bdbd6aba36de765016fa2e301679dd05aea` |
+| 僵尸生活 | 安卓 | ZombiesRetreat2-v1.1.5.1-Android.apk | 1888336507 | — | `ccf2d316114db54eedfa3090be26d143436d83a8aebd21de27eaca71e720957f` |
+| 僵尸生活 | Windows | ZombiesRetreat2-v1.1.5.1-CN.zip | 1939147301 | — | `2444ac36091ead5db1b4e3d0480be71865161bb0a0557f172f414abb1931d5a5` |
