@@ -589,11 +589,11 @@
    "hours": 0,
    "url": "https://huangyouku.com/g/banyaorenshaonv",
    "android": {
-    "file": "Half-Demon-Shinobi-Android.apk",
-    "size": 2170758647,
-    "sha256": "6c88d96788025798a3a44e2da9ab36cc70432a57ccec1f836969273ebe6236b2",
+    "file": "Half-Demon-Shinobi-Android-r2.apk",
+    "size": 2170856951,
+    "sha256": "0a6b4e0d6e34d4cf6accd2577251fdfbb51688d936539e74ed540981d5856f59",
     "version": "Steam 正式版",
-    "scanned": "2026-12-25"
+    "scanned": ""
    },
    "windows": {
     "file": "Half-Demon-Shinobi-CN-r2.zip",
@@ -683,11 +683,11 @@
    "hours": 0,
    "url": "https://huangyouku.com/g/beideyuchang",
    "android": {
-    "file": "Immoral-Bathhouse-Android-v50.apk",
-    "size": 565872452,
-    "sha256": "97ed0ff0b26a034c9ed80a9e40261f04900f3ed394976895e925e04786d550d7",
+    "file": "Immoral-Bathhouse-Android-v59.apk",
+    "size": 565942084,
+    "sha256": "fa564c971515ca055ecd70543ca697ebe752863ff8b93029fbf164c32bbe86ca",
     "version": "v0.0.54",
-    "scanned": "2026-12-25",
+    "scanned": "2026-12-30",
     "first_run": "第一次打开会下载约 1.8 GB 游戏数据，请连 Wi-Fi，手机先留 11 GB 空间"
    },
    "windows": {
@@ -950,11 +950,11 @@
    "hours": 0,
    "url": "https://huangyouku.com/g/cangsezhiguang",
    "android": {
-    "file": "Blue-Light-Magic-Sword-v1.12-Android-r2.apk",
-    "size": 1740938173,
-    "sha256": "9f4e54125f62fcc21be13be7ebe3c3ed0e6dd0e471e19cf31da84a03b669b3f3",
+    "file": "Blue-Light-Magic-Sword-v1.12-Android-r3.apk",
+    "size": 1741040573,
+    "sha256": "42f0513a52e99263d1e6a88bcb95b59daa05e6f06eec47027ff097aa5b3635a8",
     "version": "v1.12",
-    "scanned": "2026-12-29"
+    "scanned": ""
    },
    "windows": {
     "file": "Blue-Light-Magic-Sword-v1.12-CN-r2.zip",
@@ -1399,11 +1399,11 @@
    "hours": 0,
    "url": "https://huangyouku.com/g/cyanbrain",
    "android": {
-    "file": "CyanBrain-v1.1.5-Android.apk",
-    "size": 987297675,
-    "sha256": "0bc3b60408fff4150303e7ceb60fe7bbd7e3a7aa9624a44a5693ae5f02f4f9c3",
+    "file": "CyanBrain-v1.1.5-Android-v59.apk",
+    "size": 987359185,
+    "sha256": "f000dc4defb7491aceb8115f8b05823035dcd4b6ec53efd16c3df043620090fe",
     "version": "v1.1.5",
-    "scanned": "2026-12-25",
+    "scanned": "2026-12-30",
     "first_run": "第一次打开要解压约 1.7 GB 数据，手机先留 8 GB 空间"
    },
    "windows": {
@@ -1447,6 +1447,38 @@
    "online": true
   },
   {
+   "id": "daojianjianghulu",
+   "name": "刀剑江湖路",
+   "name_hant": "刀劍江湖路",
+   "about": "横版像素江湖武侠动作角色扮演，在多派系门派与江湖任务之间自由切磋成长",
+   "about_hant": "橫向捲軸像素江湖武俠動作角色扮演，在多派系門派與江湖任務之間自由切磋成長",
+   "original": "Path of Kung Fu",
+   "part": "动作和其他",
+   "play": [
+    "横版动作",
+    "动作RPG"
+   ],
+   "score": 0,
+   "hours": 0,
+   "url": "https://huangyouku.com/g/daojianjianghulu",
+   "android": {
+    "file": "PathOfKungFu-v1.0.2-Mod-Android.apk",
+    "size": 565954372,
+    "sha256": "048bad15857edbd8049577bbd26ad6bfee94a6b216b40681fdc94ab998d9a0ba",
+    "version": "v1.0.2 官中 MOD 整合版",
+    "scanned": "",
+    "first_run": "第一次打开会下载约 6.6 GB 游戏数据并解压约 11.0 GB，请连 Wi-Fi，手机先留 18 GB 空间"
+   },
+   "windows": {
+    "file": "PathOfKungFu-v1.0.2-Mod-CN.zip",
+    "size": 7820066358,
+    "sha256": "c57ff8ec1c86e429b52e918ef851f0cf59371ff1e78a79adde5b3d28066099c5",
+    "version": "v1.0.2 官中 MOD 整合版",
+    "scanned": ""
+   },
+   "online": false
+  },
+  {
    "id": "daxiakuangxiangqu",
    "name": "大侠狂想曲",
    "name_hant": "大俠狂想曲",
@@ -1463,11 +1495,11 @@
    "hours": 0,
    "url": "https://huangyouku.com/g/daxiakuangxiangqu",
    "android": {
-    "file": "DaXiaKuangXiangQu-v26.10.19-Android.apk",
-    "size": 1784280971,
-    "sha256": "25f4f00dc07c19e4da60a5723e9d95c2537e6285e9d3bfb702ea06f50f405a8c",
+    "file": "DaXiaKuangXiangQu-v26.10.19-Android-v59.apk",
+    "size": 1784338315,
+    "sha256": "062cc5c6075d16feb3dea8819bfd30d07fd55d4c0315332d494010a3dabaf08e",
     "version": "v26.10.19",
-    "scanned": "2026-12-25",
+    "scanned": "",
     "first_run": "第一次打开要解压约 6 GB 数据，手机先留 14 GB 空间"
    },
    "windows": {
@@ -2164,6 +2196,38 @@
    "online": true
   },
   {
+   "id": "gebitaitai2",
+   "name": "隔壁太太今天也独自一人 2",
+   "name_hant": "隔壁太太今天也獨自一人 2",
+   "about": "搬进新公寓后与邻房住户通过日程安排、讯息交流与多分支事件逐步熟络的恋爱模拟游戏",
+   "about_hant": "搬進新公寓後與鄰房住戶通過日程安排、訊息交流與多分支事件逐步熟絡的戀愛模擬遊戲",
+   "original": "おとなりの奥様は今日も独り2 遅咲きの青い春",
+   "part": "经营养成",
+   "play": [
+    "时间管理",
+    "视觉小说",
+    "换装"
+   ],
+   "score": 0,
+   "hours": 0,
+   "url": "https://huangyouku.com/g/gebitaitai2",
+   "android": {
+    "file": "NeighborMadam2-v1.2.3-Android.apk",
+    "size": 761193284,
+    "sha256": "33716fc5c7b5bc672f8b3db6e1b8ac65b9432155dde14a0bbe21fe803b079ed9",
+    "version": "v1.2.3 官中",
+    "scanned": ""
+   },
+   "windows": {
+    "file": "NeighborMadam2-v1.2.3-CN.zip",
+    "size": 812891055,
+    "sha256": "11697069b98e8e9fa3c135144b91c4946c563b45e89b61acb52ecfdc29f431a0",
+    "version": "v1.2.3 官中",
+    "scanned": ""
+   },
+   "online": false
+  },
+  {
    "id": "gebulinchaoxue",
    "name": "哥布林巢穴 统一版",
    "name_hant": "哥布林巢穴 統一版",
@@ -2179,11 +2243,11 @@
    "hours": 0,
    "url": "https://huangyouku.com/g/gebulinchaoxue",
    "android": {
-    "file": "GoblinsBurrow-Ver220322-Android.apk",
-    "size": 3605048888,
-    "sha256": "f8c109c07419c03735237b80346c5559126c3f167402acf05be3d8ac557f27a7",
+    "file": "GoblinsBurrow-Ver220322-Android-r2.apk",
+    "size": 3605089848,
+    "sha256": "4aa6868473fac9afcca2529629c31ef85217918f8e5790468138faa8a868f186",
     "version": "Ver220322",
-    "scanned": "2026-12-25",
+    "scanned": "",
     "first_run": "第一次打开要解压约 3.6 GB 数据，手机先留 8 GB 空间"
    },
    "windows": {
@@ -2609,11 +2673,11 @@
    "hours": 0,
    "url": "https://huangyouku.com/g/happyislandfantasy",
    "android": {
-    "file": "Happy-Island-Fantasy-Android-v50.apk",
-    "size": 565868356,
-    "sha256": "02a881c326a1c3583ffa38a8cf9c8f461d67fa72c3f24d2a2ecc4e40ba898115",
+    "file": "Happy-Island-Fantasy-Android-v59.apk",
+    "size": 565937988,
+    "sha256": "1b7d9088936984451405f9d6ed864022d37d2af5b502f67a521be6f69a149b53",
     "version": "v1.2.0.3",
-    "scanned": "2026-12-25",
+    "scanned": "2026-12-30",
     "first_run": "第一次打开会下载约 7 GB 游戏数据，请连 Wi-Fi，手机先留 16 GB 空间"
    },
    "windows": {
@@ -2853,11 +2917,11 @@
    "hours": 0,
    "url": "https://huangyouku.com/g/hehuanzongnvxiuchuan",
    "android": {
-    "file": "Hehuan-Sect-CN-Android.apk",
-    "size": 893407211,
-    "sha256": "74e5e48be83c8f6f744ee6b0e5b4482d2d36fd74ad8e69e232bcb0dbdd944e3a",
+    "file": "Hehuan-Sect-CN-Android-r2.apk",
+    "size": 893505515,
+    "sha256": "18cf15cc4b471b2678764c81d0b8e02ade71070c1ba7436ba20e5fa949f199ff",
     "version": "Ver0.28",
-    "scanned": "2026-12-25"
+    "scanned": "2026-12-30"
    },
    "windows": {
     "file": "Hehuan-Sect-CN-r3.zip",
@@ -3022,18 +3086,18 @@
    "hours": 0,
    "url": "https://huangyouku.com/g/hornycraft",
    "android": {
-    "file": "hornycraft-android-261226.apk",
-    "size": 3131934397,
-    "sha256": "d6dcc964af1224cd0973f20edf51efad1498a7200c5c2fde30fa3ab90c8e028c",
-    "version": "v0.34",
-    "scanned": "2026-12-26"
+    "file": "hornycraft-android-261230.apk",
+    "size": 3170246853,
+    "sha256": "f52f1ab348a0d82390b799b03a8d4e428ad414a52ee14d546f6653a2c657be14",
+    "version": "v0.35.1",
+    "scanned": "2026-12-30"
    },
    "windows": {
-    "file": "hornycraft-windows-261226.zip",
-    "size": 3894666266,
-    "sha256": "d55043c2b6609050efbe2cafafdf868ee7501f9e6abcc3d913a2320c76fc2750",
-    "version": "v0.34",
-    "scanned": "2026-12-26"
+    "file": "hornycraft-windows-261230.zip",
+    "size": 3953112056,
+    "sha256": "54bdd64e59e6bcc2df48d1f7ceb6a31bfd1427b02b7532ebeea1d02f141ed170",
+    "version": "v0.35.1",
+    "scanned": "2026-12-30"
    },
    "online": true
   },
@@ -3357,7 +3421,7 @@
     "size": 452418940,
     "sha256": "f4ef953a034815eb55a41580a43c271c7b2d668973faf7930bef0831b2e58353",
     "version": "v0.4",
-    "scanned": "",
+    "scanned": "2026-12-30",
     "first_run": "第一次打开会释放约 410 MB 内置数据，手机先留 1.5 GB 空间"
    },
    "windows": null,
@@ -3442,11 +3506,11 @@
    "hours": 0,
    "url": "https://huangyouku.com/g/jizuixiunv",
    "android": {
-    "file": "ThornSin-v0.7.5-Android.apk",
-    "size": 1304459147,
-    "sha256": "6deb7422141a67393f09d741b3323566944345951b97f91a0086fe1ddbf9d082",
+    "file": "ThornSin-v0.7.5-Android-v59.apk",
+    "size": 1299457931,
+    "sha256": "46aff6e7d8dabf111224498fe1a15107891bd3d7356380f6f38fa8bed728fc85",
     "version": "0.7.5",
-    "scanned": "2026-12-25",
+    "scanned": "2026-12-30",
     "first_run": "第一次打开要解压，安装前手机先留 12 GB 空间"
    },
    "windows": {
@@ -3909,6 +3973,38 @@
    "online": false
   },
   {
+   "id": "kimitokanojo",
+   "name": "君与彼女与彼女之恋",
+   "name_hant": "君與彼女與彼女之戀",
+   "about": "围绕青梅竹马曾根美雪与电波少女向日葵展开的校园悬疑恋爱视觉小说",
+   "about_hant": "圍繞青梅竹馬曾根美雪與電波少女向日葵展開的校園懸疑戀愛視覺小說",
+   "original": "君と彼女と彼女の恋。",
+   "part": "剧情冒险",
+   "play": [
+    "视觉小说",
+    "文字冒险多选项"
+   ],
+   "score": 0,
+   "hours": 0,
+   "url": "https://huangyouku.com/g/kimitokanojo",
+   "android": {
+    "file": "Kimi-to-Kanojo-Android-v59.apk",
+    "size": 565942084,
+    "sha256": "20213b4a73e54fe5256bcc5b07d512326e6e4cf6a7781e11323272c8939deeb3",
+    "version": "Steam 官方中文版",
+    "scanned": "2026-12-30",
+    "first_run": "第一次打开要在应用里再下 3.4 GB，请连 Wi-Fi，手机先留 10 GB 空间"
+   },
+   "windows": {
+    "file": "Kimi-to-Kanojo-CN-r2.zip",
+    "size": 3395234165,
+    "sha256": "df6ae6ebfc11a030477bcfcee71d1926b9292fb89fcd333cf1f012ac147a549a",
+    "version": "Steam 官方中文版",
+    "scanned": ""
+   },
+   "online": false
+  },
+  {
    "id": "kindread-the-redburns",
    "name": "血亲：末日家族的交配",
    "name_hant": "血親：末日家族的交配",
@@ -4201,6 +4297,38 @@
    "online": true
   },
   {
+   "id": "laosig",
+   "name": "老司G 不塞车只塞你",
+   "name_hant": "老司G 不塞車只塞你",
+   "about": "以都市网约车司机日常接单为主线的多分支模拟剧情游戏，在昼夜穿梭中触发各类事件",
+   "about_hant": "以都市網約車司機日常接單為主線的多分支模擬劇情遊戲，在晝夜穿梭中觸發各類事件",
+   "original": "Ride Me, Taxi Driver",
+   "part": "自由日程沙盒",
+   "play": [
+    "自由日程沙盒",
+    "视觉小说"
+   ],
+   "score": 0,
+   "hours": 0,
+   "url": "https://huangyouku.com/g/laosig",
+   "android": {
+    "file": "RideMeTaxiDriver-v2.16-Android.apk",
+    "size": 565950276,
+    "sha256": "897126d8c9290156b0b93d1d7948e4467f3590833baa57f05295725f49f47039",
+    "version": "v2.16 官中",
+    "scanned": "",
+    "first_run": "第一次打开会下载约 1.97 GB 游戏数据并解压约 4.06 GB，请连 Wi-Fi，手机先留 10 GB 空间"
+   },
+   "windows": {
+    "file": "RideMeTaxiDriver-v2.16-CN.zip",
+    "size": 1754618827,
+    "sha256": "4b3117dc78c52b633f78a217afe8cc63233d18ed2f190312fb9f5e6b73a782cc",
+    "version": "v2.16 官中",
+    "scanned": ""
+   },
+   "online": false
+  },
+  {
    "id": "last12",
    "name": "Last12 勇者的粉色育儿日记",
    "name_hant": "Last12 勇者的粉色育兒日記",
@@ -4279,11 +4407,11 @@
    "hours": 0,
    "url": "https://huangyouku.com/g/lianghuajiang",
    "android": {
-    "file": "Ryouka-chan-v1.03-Android.apk",
-    "size": 565884740,
-    "sha256": "0f28262b531870fb7d7fa1c9cd0632b46045260d4ec0457eac56a6c08800ac58",
+    "file": "Ryouka-chan-v1.03-Android-v59.apk",
+    "size": 565942084,
+    "sha256": "7d2a47a2f2ddf9ff5bf3aba91c4dbeb52ebd6233f07d1e99ba4ffd7330d5b942",
     "version": "v1.03",
-    "scanned": "2026-12-25",
+    "scanned": "2026-12-30",
     "first_run": "第一次打开要联网下载约 2.2 GB 游戏数据，请连 Wi-Fi，手机先留 11 GB 空间"
    },
    "windows": {
@@ -4418,11 +4546,11 @@
     "first_run": "第一次打开要解压约 0.78 GB 数据，手机先留 8 GB 空间"
    },
    "windows": {
-    "file": "LonaRPG-B.0.10.8.22-CN.zip",
-    "size": 705446240,
-    "sha256": "744625915cd8f290af7effeee4a0b69ee53cf34f49d551e2e1eb9a56d634e488",
+    "file": "LonaRPG-B.0.10.8.22-CN-r2.zip",
+    "size": 705459045,
+    "sha256": "36818c14f9967692c844544c59b3d2aa436854f20b3e6ca70154223c358b88b5",
     "version": "B.0.10.8.22",
-    "scanned": "2026-12-27"
+    "scanned": "2026-12-30"
    },
    "online": false
   },
@@ -4661,6 +4789,37 @@
    "online": true
   },
   {
+   "id": "marriedintohell",
+   "name": "最终魔王是岳母",
+   "name_hant": "最終魔王是岳母",
+   "about": "以新婚家庭日常与多角色关系抉择为主线的多分支视觉小说",
+   "about_hant": "以新婚家庭日常與多角色關係抉擇為主線的多分支視覺小說",
+   "original": "Married Into Hell",
+   "part": "角色扮演 RPG",
+   "play": [
+    "回合制RPG"
+   ],
+   "score": 0,
+   "hours": 0,
+   "url": "https://huangyouku.com/g/marriedintohell",
+   "android": {
+    "file": "MarriedIntoHell-v1.01-Android.apk",
+    "size": 1392555915,
+    "sha256": "bf3966036e6ccf8ab8c3ac621492ea34c37c37677babc2e07683c28520a0fdc0",
+    "version": "v1.01 官中",
+    "scanned": "",
+    "first_run": "第一次打开会解压约 2.21 GB 内置数据，手机先留 9 GB 空间"
+   },
+   "windows": {
+    "file": "MarriedIntoHell-v1.01-CN.zip",
+    "size": 926796751,
+    "sha256": "3b77b0c2b09933919dda6d5076a34fc6447a243562d7505c4a5c454cbc4a24af",
+    "version": "v1.01 官中",
+    "scanned": ""
+   },
+   "online": false
+  },
+  {
    "id": "mastermind",
    "name": "幕后主脑",
    "name_hant": "幕後主腦",
@@ -4867,11 +5026,44 @@
     "first_run": "这个安卓包只有 32 位，只支持 64 位应用的手机装不上；两个平台不是同一部：安卓版是原作 ADV 三部曲合集，电脑版是外传《Paradox RPG 终章》；第一次打开要允许读取存储，才读得到游戏资源"
    },
    "windows": {
-    "file": "MGQ-Paradox-Part3-v3.06-CN.zip",
-    "size": 8262285053,
-    "sha256": "c69e978ff45e7d872cea4fe11912e07860ec59a07d5e133e4972d49a18147f34",
+    "file": "MGQ-Paradox-Part3-v3.06-CN-r2.zip",
+    "size": 8262294418,
+    "sha256": "d9f248f8c6c3f16582683f3f8142368d924d0bbb4ec3150db3fe0fae716e04be",
     "version": "v3.06",
-    "scanned": "2026-12-25"
+    "scanned": ""
+   },
+   "online": false
+  },
+  {
+   "id": "monvshenpan",
+   "name": "魔法少女的魔女审判",
+   "name_hant": "魔法少女的魔女審判",
+   "about": "被困孤岛监牢的十三名少女迎来魔女审判，在辩论与搜证中揭开真相",
+   "about_hant": "被困孤島監牢的十三名少女迎來魔女審判，在辯論與蒐證中揭開真相",
+   "original": "魔法少女ノ魔女裁判",
+   "part": "剧情冒险",
+   "play": [
+    "视觉小说",
+    "文字冒险多选项",
+    "推理审问"
+   ],
+   "score": 0,
+   "hours": 0,
+   "url": "https://huangyouku.com/g/monvshenpan",
+   "android": {
+    "file": "Manosaba-v1.0.8-Android-v59.apk",
+    "size": 565942084,
+    "sha256": "4e7fefd65654318c80a8184855a56239b53741a7b4d2b48dacf129bd6fef0fc4",
+    "version": "v1.0.8",
+    "scanned": "2026-12-30",
+    "first_run": "第一次打开要在应用里再下 6.7 GB，请连 Wi-Fi，手机先留 13 GB 空间"
+   },
+   "windows": {
+    "file": "Manosaba-v1.0.8-CN.zip",
+    "size": 6742268937,
+    "sha256": "62823a3d1858b3bfa2dbd40bb18f1cdc31caeeca654adf40b86cb6868fce56b6",
+    "version": "v1.0.8",
+    "scanned": ""
    },
    "online": false
   },
@@ -5558,11 +5750,11 @@
    "hours": 0,
    "url": "https://huangyouku.com/g/ntraholic",
    "android": {
-    "file": "NTRaholic-v5.1.20-Android.apk",
-    "size": 1159862155,
-    "sha256": "f7b350b6d5ddbd7713b2e93a93c6295de571224470fd1760eb1776650e508538",
+    "file": "NTRaholic-v5.1.20-Android-v59.apk",
+    "size": 1159931787,
+    "sha256": "8103c446b7ec036ab7c4fa33c5dcf2ecda00ef57ed8527f537195f521ea82788",
     "version": "5.1.20",
-    "scanned": "2026-12-25",
+    "scanned": "2026-12-30",
     "first_run": "第一次打开要解压约 5.6 GB 数据，手机先留 12 GB 空间"
    },
    "windows": {
@@ -5591,11 +5783,11 @@
    "hours": 0,
    "url": "https://huangyouku.com/g/ntrlegend",
    "android": {
-    "file": "NTRLegend-v1.0.2-Android.apk",
-    "size": 958326737,
-    "sha256": "a746c8f2e5a27aa28aaf131dc2047b208c95bc0fd5fb496962b7796012036b8d",
+    "file": "NTRLegend-v1.0.2-Android-v59.apk",
+    "size": 958384081,
+    "sha256": "76e70c483e43f688dfd803b7fc68d5caa37270dbdddd68712012f54db055fff9",
     "version": "v1.0.2",
-    "scanned": "2026-12-27",
+    "scanned": "2026-12-30",
     "first_run": "第一次打开要解压运行环境，手机先留 7 GB 空间"
    },
    "windows": {
@@ -6022,11 +6214,11 @@
    "hours": 0,
    "url": "https://huangyouku.com/g/peepingdormmanager",
    "android": {
-    "file": "Peeping-Dorm-Manager-v1.2.0-Android-v55-r2.apk",
-    "size": 1562834827,
-    "sha256": "a1bc67a75c87d09b4018eba8d1f93d5a5a8c8aa2ea473c3a8b35a178ae9d6144",
+    "file": "Peeping-Dorm-Manager-v1.2.0-Android-v59.apk",
+    "size": 1562855307,
+    "sha256": "6e23819883862b9d88fd5c7f59f03676461334196cddf556b9ec7cbb7f82d7d0",
     "version": "1.2.0",
-    "scanned": "2026-12-27",
+    "scanned": "2026-12-30",
     "first_run": "第一次打开要解压，手机先留 12 GB 空间"
    },
    "windows": {
@@ -6728,11 +6920,11 @@
    "hours": 0,
    "url": "https://huangyouku.com/g/romanticescapades",
    "android": {
-    "file": "Romantic-Escapades-v2.1.2-Android.apk",
-    "size": 565868356,
-    "sha256": "e6d3adc295fea27f66d72582a2594a2a89127f5abbc1065af81fa3a3506883ec",
+    "file": "Romantic-Escapades-v2.1.2-Android-v59r2.apk",
+    "size": 565942084,
+    "sha256": "f080cc32bbbc5d580e56650e9863061c161f7f11047f459eaee0b011bbd41053",
     "version": "2.1.2",
-    "scanned": "2026-12-25",
+    "scanned": "2026-12-30",
     "first_run": "第一次打开会下载约 7 GB 游戏数据，请连 Wi-Fi，手机先留 18 GB 空间"
    },
    "windows": {
@@ -6847,11 +7039,11 @@
    "hours": 0,
    "url": "https://huangyouku.com/g/saileika",
    "android": {
-    "file": "Seleka-san-DLsite-Android-v50.apk",
-    "size": 1954150283,
-    "sha256": "2d1c388e87dfdf922efe64f6be92cd753e8cacdbd9cb48408fec6246cc923ad0",
+    "file": "Seleka-san-DLsite-Android-v59.apk",
+    "size": 1954219915,
+    "sha256": "549a2ec2621601147ef9268fb4c33f220d414e234abe687746ae1569b82ef53a",
     "version": "DLsite 版",
-    "scanned": "2026-12-25",
+    "scanned": "",
     "first_run": "第一次打开要解压，手机先留 10 GB 空间"
    },
    "windows": {
@@ -7269,7 +7461,7 @@
     "size": 565937988,
     "sha256": "27e2f82165f43e342b28725a12ec011715e2f137f17371816e5208e270394cf5",
     "version": "Steam 完整版",
-    "scanned": "",
+    "scanned": "2026-12-30",
     "first_run": "第一次打开会下载约 3.68 GB 游戏数据，请连 Wi-Fi，手机先留 17 GB 空间"
    },
    "windows": {
@@ -7466,11 +7658,11 @@
    "hours": 0,
    "url": "https://huangyouku.com/g/sinisistar",
    "android": {
-    "file": "SiNiSistar2-v1.3.1-Android-v50.apk",
-    "size": 565872452,
-    "sha256": "079bc9c9c39d8e014ea0bc0b21287bbfc8eb96f51b76a8d88d150ee2007f50ab",
+    "file": "SiNiSistar2-v1.3.1-Android-v59.apk",
+    "size": 565942084,
+    "sha256": "d05ee3845591128c714696bd507283bffc67892bc4f833a85d5004eb44a1c645",
     "version": "1.3.1",
-    "scanned": "2026-12-25",
+    "scanned": "2026-12-30",
     "first_run": "第一次打开会下载约 2.5 GB 游戏数据，请连 Wi-Fi，手机先留 9 GB 空间"
    },
    "windows": {
@@ -7868,11 +8060,11 @@
    "hours": 0,
    "url": "https://huangyouku.com/g/succubussuccessor",
    "android": {
-    "file": "Succubus-Successor-v1.060-Android.apk",
-    "size": 933103499,
-    "sha256": "72dc11778d916bc713f1a12425e737295b63a6f9f1f0233366c6a46b89ec4a4f",
+    "file": "Succubus-Successor-v1.060-Android-v59.apk",
+    "size": 933173131,
+    "sha256": "5f1d03884503cbb877afc11b3c47111b7a58caaadb3340bdf8b25c1acd6df998",
     "version": "1.0.060",
-    "scanned": "2026-12-25",
+    "scanned": "2026-12-30",
     "first_run": "第一次打开要解压，安装前手机先留 11 GB 空间"
    },
    "windows": {
@@ -7970,14 +8162,14 @@
     "size": 1577836293,
     "sha256": "64e06708658b35cb0bdd82a5bdef61e8f128e5058cd9fe3b27c010b9444357a3",
     "version": "S1 Redux",
-    "scanned": ""
+    "scanned": "2026-12-30"
    },
    "windows": {
     "file": "Taffy-Tales-S1-Redux-CN.zip",
     "size": 1601479188,
     "sha256": "8158eabe09cfc902befdf4b52b5c1efd80ccc023377fb2a50361f998ae0b6032",
     "version": "S1 Redux",
-    "scanned": ""
+    "scanned": "2026-12-30"
    },
    "online": false
   },
@@ -8425,11 +8617,11 @@
    "hours": 0,
    "url": "https://huangyouku.com/g/thecensordx",
    "android": {
-    "file": "TheCensorDX-v5.0.3-Android.apk",
-    "size": 1448912779,
-    "sha256": "b953df04a1c0891bdb65b1ea44b523ebc903bb854770683dcb863024864878c7",
+    "file": "TheCensorDX-v5.0.3-Android-v59.apk",
+    "size": 1448970123,
+    "sha256": "1a95353351c2a5a83bbe414cf293c8c30c450969f932e52279e73be068195775",
     "version": "v5.0.3",
-    "scanned": "2026-12-25",
+    "scanned": "2026-12-30",
     "first_run": "第一次打开要解压约 2.1 GB 数据，手机先留 9 GB 空间"
    },
    "windows": {
@@ -8458,11 +8650,11 @@
    "hours": 0,
    "url": "https://huangyouku.com/g/tiaojiaonvjing",
    "android": {
-    "file": "TheEndlessAbyss-v1.0.8-Android.apk",
-    "size": 565884740,
-    "sha256": "12cfefc23f397ee6496556994bb4e3d2296331839948fd7a73992deb5f90877d",
+    "file": "TheEndlessAbyss-v1.0.8-Android-v59.apk",
+    "size": 565942084,
+    "sha256": "7e1f826feb861c0a8c97099578bf0e12e0170e55e0af0a33b7c8c334d3e3ea2f",
     "version": "v1.0.8",
-    "scanned": "2026-12-25",
+    "scanned": "2026-12-30",
     "first_run": "第一次打开会下载约 9.6 GB 游戏数据，请连 Wi-Fi，手机先留 24 GB 空间"
    },
    "windows": {
@@ -8531,6 +8723,39 @@
     "sha256": "854147b9f47e3fe4f75af9add5bf63027c9ec697717d7edfcfbd4137abcbba33",
     "version": "",
     "scanned": "2026-12-18"
+   },
+   "online": false
+  },
+  {
+   "id": "tongjisheng2",
+   "name": "同级生2 重制版",
+   "name_hant": "同級生2 重製版",
+   "about": "经典恋爱模拟游戏高清重制版，在暑假两周内走遍城镇街区结识多位女主角并触发多线结局",
+   "about_hant": "經典戀愛模擬遊戲高畫質重製版，在暑假兩週內走遍城鎮街區結識多位女主角並觸發多線結局",
+   "original": "",
+   "part": "自由日程沙盒",
+   "play": [
+    "自由日程沙盒",
+    "恋爱模拟",
+    "视觉小说"
+   ],
+   "score": 0,
+   "hours": 0,
+   "url": "https://huangyouku.com/g/tongjisheng2",
+   "android": {
+    "file": "Doukyuusei2Remake-v1.0.1-Android.apk",
+    "size": 565950276,
+    "sha256": "8c0ab9b12f2143edc2f3d4ccf218dd461ecb5bb9b9d1b4af2346600a496ff7b8",
+    "version": "v1.0.1 AI 汉化",
+    "scanned": "",
+    "first_run": "第一次打开会下载约 6.4 GB 游戏数据并解压约 7.7 GB，请连 Wi-Fi，手机先留 17 GB 空间"
+   },
+   "windows": {
+    "file": "Doukyuusei2Remake-v1.0.1-CN.zip",
+    "size": 7369875865,
+    "sha256": "486170b4259123b6ce8435e6204c49d154b96caff2a6a4e9a72ce2595559eead",
+    "version": "v1.0.1 AI 汉化",
+    "scanned": ""
    },
    "online": false
   },
@@ -9070,11 +9295,11 @@
    "hours": 0,
    "url": "https://huangyouku.com/g/xiersidamaoxian",
    "android": {
-    "file": "The-Adventures-of-HILLS-v1.1.1-Android.apk",
-    "size": 1613096971,
-    "sha256": "168e8bd4b722c61b41d4a79a90f05e6e13b756eda836b7eaa5d09777fa7aa4c1",
+    "file": "The-Adventures-of-HILLS-v1.1.1-Android-r2.apk",
+    "size": 1613199371,
+    "sha256": "f23fb18fd26ff0b403dbc8b14a16dc3d7af42b8b5ddbc8ee5fa0f80a3919b550",
     "version": "v1.1.1",
-    "scanned": "2026-12-25"
+    "scanned": "2026-12-30"
    },
    "windows": {
     "file": "The-Adventures-of-HILLS-v1.1.1-CN-r2.zip",
@@ -9136,11 +9361,11 @@
    "hours": 0,
    "url": "https://huangyouku.com/g/xiuganma",
    "android": {
-    "file": "Secrets-and-Used-Tech-v1.1-Android.apk",
-    "size": 1954912139,
-    "sha256": "83c98a19ef0a54ccc0796214b3a7f5f3ff8268c4e450b5e255fece02a50cfd61",
+    "file": "Secrets-and-Used-Tech-v1.1-Android-v59.apk",
+    "size": 1954981771,
+    "sha256": "189301e9990cf7ece05cb7d2e69d9672bcde157a570d4b0bb384c4d6f23a81cd",
     "version": "1.1 正式版",
-    "scanned": "2026-12-25",
+    "scanned": "",
     "first_run": "第一次打开要解压，手机先留 10 GB 空间"
    },
    "windows": {
@@ -9379,6 +9604,38 @@
    "online": false
   },
   {
+   "id": "zhubonvhai",
+   "name": "主播女孩重度依赖",
+   "name_hant": "主播女孩重度依賴",
+   "about": "扮演制作人管理超天酱的日常直播、日程与心理状态，走向多种不同结局",
+   "about_hant": "扮演製作人管理超天醬的日常直播、日程與心理狀態，走向多種不同結局",
+   "original": "NEEDY GIRL OVERDOSEの超絶最かわてんしちゃんから送られて...",
+   "part": "经营养成",
+   "play": [
+    "时间管理",
+    "视觉小说"
+   ],
+   "score": 0,
+   "hours": 0,
+   "url": "https://huangyouku.com/g/zhubonvhai",
+   "android": {
+    "file": "NeedyStreamerOverload-v1.4.0-Android-v59.apk",
+    "size": 565942084,
+    "sha256": "d1f9768e76666ea1037e8e362942bc9007b35ad0c6b751654388fe9b265f3121",
+    "version": "v1.4.0",
+    "scanned": "2026-12-30",
+    "first_run": "第一次打开要在应用里再下 1.6 GB，请连 Wi-Fi，手机先留 8 GB 空间"
+   },
+   "windows": {
+    "file": "NeedyStreamerOverload-v1.4.0-CN.zip",
+    "size": 1651391465,
+    "sha256": "88a37f6c409ac0e66d2d582c4bb96a7f976856a1d492b9576ddbd4dca293637d",
+    "version": "v1.4.0",
+    "scanned": "2026-12-29"
+   },
+   "online": false
+  },
+  {
    "id": "zombiesretreat",
    "name": "僵尸生活",
    "name_hant": "殭屍生活",
@@ -9412,6 +9669,237 @@
   }
  ],
  "changes": [
+  [
+   "2026-12-31",
+   "thecensordx",
+   "社群审查DX",
+   "社群審查DX",
+   "换了安卓包"
+  ],
+  [
+   "2026-12-31",
+   "jizuixiunv",
+   "棘罪修女 ThornSin",
+   "棘罪修女 ThornSin",
+   "换了安卓包"
+  ],
+  [
+   "2026-12-31",
+   "romanticescapades",
+   "极品采花郎",
+   "極品採花郎",
+   "换了安卓包"
+  ],
+  [
+   "2026-12-31",
+   "ntraholic",
+   "NTR狂热",
+   "NTR狂熱",
+   "换了安卓包"
+  ],
+  [
+   "2026-12-31",
+   "gebulinchaoxue",
+   "哥布林巢穴 统一版",
+   "哥布林巢穴 統一版",
+   "换了安卓包"
+  ],
+  [
+   "2026-12-31",
+   "sinisistar",
+   "哥特少女勇闯恶魔城2",
+   "哥特少女勇闖惡魔城2",
+   "换了安卓包"
+  ],
+  [
+   "2026-12-31",
+   "peepingdormmanager",
+   "管理员的窥视",
+   "管理員的窺視",
+   "换了安卓包"
+  ],
+  [
+   "2026-12-31",
+   "xiuganma",
+   "修干嘛？二手3C店的闇营业",
+   "修幹嘛？二手3C店的闇營業",
+   "换了安卓包"
+  ],
+  [
+   "2026-12-31",
+   "happyislandfantasy",
+   "幸福岛幻想",
+   "幸福島幻想",
+   "换了安卓包"
+  ],
+  [
+   "2026-12-31",
+   "ntrlegend",
+   "NTR传说",
+   "NTR傳說",
+   "换了安卓包"
+  ],
+  [
+   "2026-12-31",
+   "hornycraft",
+   "我的世界H版",
+   "我的世界H版",
+   "换了安卓包，v0.34 → v0.35.1"
+  ],
+  [
+   "2026-12-31",
+   "hornycraft",
+   "我的世界H版",
+   "我的世界H版",
+   "换了电脑版，v0.34 → v0.35.1"
+  ],
+  [
+   "2026-12-31",
+   "cyanbrain",
+   "青之脑 CYAN BRAIN",
+   "青之腦 CYAN BRAIN",
+   "换了安卓包"
+  ],
+  [
+   "2026-12-31",
+   "laosig",
+   "老司G 不塞车只塞你",
+   "老司G 不塞車只塞你",
+   "新增"
+  ],
+  [
+   "2026-12-31",
+   "lonarpg",
+   "洛娜的世界",
+   "洛娜的世界",
+   "换了电脑版"
+  ],
+  [
+   "2026-12-31",
+   "banyaorenshaonv",
+   "半妖忍少女",
+   "半妖忍少女",
+   "换了安卓包"
+  ],
+  [
+   "2026-12-31",
+   "daojianjianghulu",
+   "刀剑江湖路",
+   "刀劍江湖路",
+   "新增"
+  ],
+  [
+   "2026-12-31",
+   "saileika",
+   "为了不被发现穿着裸大衣的塞雷卡",
+   "為了不被發現穿著裸大衣的塞雷卡",
+   "换了安卓包"
+  ],
+  [
+   "2026-12-31",
+   "gebitaitai2",
+   "隔壁太太今天也独自一人 2",
+   "隔壁太太今天也獨自一人 2",
+   "新增"
+  ],
+  [
+   "2026-12-31",
+   "lianghuajiang",
+   "凉花酱的烦恼",
+   "涼花醬的煩惱",
+   "换了安卓包"
+  ],
+  [
+   "2026-12-31",
+   "beideyuchang",
+   "背德浴场",
+   "背德浴場",
+   "换了安卓包"
+  ],
+  [
+   "2026-12-31",
+   "monstergirlquest",
+   "勇者大战魔物娘",
+   "勇者大戰魔物娘",
+   "换了电脑版"
+  ],
+  [
+   "2026-12-31",
+   "daxiakuangxiangqu",
+   "大侠狂想曲",
+   "大俠狂想曲",
+   "换了安卓包"
+  ],
+  [
+   "2026-12-31",
+   "hehuanzongnvxiuchuan",
+   "合欢宗女修传",
+   "合歡宗女修傳",
+   "换了安卓包"
+  ],
+  [
+   "2026-12-31",
+   "xiersidamaoxian",
+   "希尔丝大冒险",
+   "希爾絲大冒險",
+   "换了安卓包"
+  ],
+  [
+   "2026-12-31",
+   "cangsezhiguang",
+   "苍色之光与魔剑锻造师",
+   "蒼色之光與魔劍鍛造師",
+   "换了安卓包"
+  ],
+  [
+   "2026-12-31",
+   "marriedintohell",
+   "最终魔王是岳母",
+   "最終魔王是岳母",
+   "新增"
+  ],
+  [
+   "2026-12-31",
+   "succubussuccessor",
+   "魅魔继承者",
+   "魅魔繼承者",
+   "换了安卓包"
+  ],
+  [
+   "2026-12-31",
+   "tiaojiaonvjing",
+   "调教女警 - 无尽堕落的深渊",
+   "調教女警 - 無盡墮落的深淵",
+   "换了安卓包"
+  ],
+  [
+   "2026-12-31",
+   "zhubonvhai",
+   "主播女孩重度依赖",
+   "主播女孩重度依賴",
+   "新增"
+  ],
+  [
+   "2026-12-31",
+   "kimitokanojo",
+   "君与彼女与彼女之恋",
+   "君與彼女與彼女之戀",
+   "新增"
+  ],
+  [
+   "2026-12-31",
+   "monvshenpan",
+   "魔法少女的魔女审判",
+   "魔法少女的魔女審判",
+   "新增"
+  ],
+  [
+   "2026-12-31",
+   "tongjisheng2",
+   "同级生2 重制版",
+   "同級生2 重製版",
+   "新增"
+  ],
   [
    "2026-12-30",
    "feiyuexianxinglu",
@@ -9460,237 +9948,6 @@
    "爱欲之都 City Lights Love Bites",
    "愛慾之都 City Lights Love Bites",
    "换了安卓包"
-  ],
-  [
-   "2026-12-30",
-   "aiyuzhidu",
-   "爱欲之都 City Lights Love Bites",
-   "愛慾之都 City Lights Love Bites",
-   "换了电脑版"
-  ],
-  [
-   "2026-12-30",
-   "desertstalker",
-   "沙漠追猎者",
-   "沙漠追獵者",
-   "换了安卓包"
-  ],
-  [
-   "2026-12-30",
-   "desertstalker",
-   "沙漠追猎者",
-   "沙漠追獵者",
-   "换了电脑版"
-  ],
-  [
-   "2026-12-30",
-   "xinshengyefengkuang",
-   "新生也疯狂 第3季",
-   "新生也瘋狂 第3季",
-   "换了电脑版"
-  ],
-  [
-   "2026-12-30",
-   "yingsejianran",
-   "影色渐染 ～阿斯林顿的妹神官～",
-   "影色漸染 ～阿斯林頓的妹神官～",
-   "换了安卓包"
-  ],
-  [
-   "2026-12-30",
-   "taffytales",
-   "太妃物语",
-   "太妃物語",
-   "新增"
-  ],
-  [
-   "2026-12-30",
-   "princesssynergy",
-   "公主协同效应",
-   "公主協同效應",
-   "换了安卓包，v1.0.28 → v1.0.33"
-  ],
-  [
-   "2026-12-30",
-   "princesssynergy",
-   "公主协同效应",
-   "公主協同效應",
-   "换了电脑版，v1.0.28 → v1.0.33"
-  ],
-  [
-   "2026-12-30",
-   "kangnaixinjulebu",
-   "康乃馨俱乐部",
-   "康乃馨俱樂部",
-   "换了电脑版"
-  ],
-  [
-   "2026-12-30",
-   "tailofdesire",
-   "欲望之尾",
-   "慾望之尾",
-   "换了安卓包"
-  ],
-  [
-   "2026-12-30",
-   "dushenshengnv",
-   "渎神圣女",
-   "瀆神聖女",
-   "换了安卓包"
-  ],
-  [
-   "2026-12-30",
-   "lonarpg",
-   "洛娜的世界",
-   "洛娜的世界",
-   "换了安卓包"
-  ],
-  [
-   "2026-12-30",
-   "shengqishilika",
-   "圣骑士莉卡物语 白翼与淫翼姐妹",
-   "聖騎士莉卡物語 白翼與淫翼姐妹",
-   "换了电脑版"
-  ],
-  [
-   "2026-12-30",
-   "xiarichuanshuo",
-   "夏日传说",
-   "夏日傳說",
-   "换了电脑版"
-  ],
-  [
-   "2026-12-30",
-   "xianyaoshengcan",
-   "仙肴圣餐",
-   "仙餚聖餐",
-   "换了安卓包"
-  ],
-  [
-   "2026-12-30",
-   "peepingofficeworker",
-   "办公室的窥视",
-   "辦公室的窺視",
-   "换了安卓包"
-  ],
-  [
-   "2026-12-30",
-   "shetuanxuejie",
-   "社团学姐",
-   "社團學姐",
-   "新增"
-  ],
-  [
-   "2026-12-30",
-   "kubeierdejiasuo",
-   "库贝尔的枷锁",
-   "庫貝爾的枷鎖",
-   "换了安卓包"
-  ],
-  [
-   "2026-12-30",
-   "away-from-home",
-   "远离家园",
-   "遠離家園",
-   "换了电脑版，Final → Xmas Special 2026"
-  ],
-  [
-   "2026-12-30",
-   "mushanggonglue",
-   "母上攻略",
-   "母上攻略",
-   "换了安卓包"
-  ],
-  [
-   "2026-12-30",
-   "toweroftrample",
-   "践踏之塔",
-   "踐踏之塔",
-   "换了安卓包，v1.16.22 → v1.3.1"
-  ],
-  [
-   "2026-12-30",
-   "cangsezhiguang",
-   "苍色之光与魔剑锻造师",
-   "蒼色之光與魔劍鍛造師",
-   "换了安卓包"
-  ],
-  [
-   "2026-12-30",
-   "fournightsburgershop",
-   "汉堡店的四个夜晚 Four Nights at the Burger Shop",
-   "漢堡店的四個夜晚 Four Nights at the Burger Shop",
-   "换了电脑版，正式版 → v1.2"
-  ],
-  [
-   "2026-12-30",
-   "kaiju-princess-super-survivor-showdown",
-   "怪兽公主：集结！超超超生存大战略",
-   "怪獸公主：集結！超超超生存大戰略",
-   "新增"
-  ],
-  [
-   "2026-12-30",
-   "jinlinchizhongwu",
-   "金鳞岂是池中物",
-   "金鱗豈是池中物",
-   "换了安卓包"
-  ],
-  [
-   "2026-12-29",
-   "hushenshudaochang",
-   "护身术道场",
-   "護身術道場",
-   "新增"
-  ],
-  [
-   "2026-12-29",
-   "myhappylife",
-   "我的幸福人生",
-   "我的幸福人生",
-   "换了电脑版"
-  ],
-  [
-   "2026-12-29",
-   "karrynsprison",
-   "卡琳的监狱",
-   "卡琳的監獄",
-   "换了电脑版"
-  ],
-  [
-   "2026-12-29",
-   "shezhijiaoxiangqu",
-   "蛇之交响曲 Symphony of the Serpent",
-   "蛇之交響曲 Symphony of the Serpent",
-   "新增"
-  ],
-  [
-   "2026-12-29",
-   "cursedarmor2",
-   "诅咒铠甲2：灵魔女传奇",
-   "詛咒鎧甲2：靈魔女傳奇",
-   "换了电脑版"
-  ],
-  [
-   "2026-12-29",
-   "dushenshengnv",
-   "渎神圣女",
-   "瀆神聖女",
-   "换了电脑版"
-  ],
-  [
-   "2026-12-29",
-   "lonarpg",
-   "洛娜的世界",
-   "洛娜的世界",
-   "新增"
-  ],
-  [
-   "2026-12-29",
-   "shengqishilika",
-   "圣骑士莉卡物语 白翼与淫翼姐妹",
-   "聖騎士莉卡物語 白翼與淫翼姐妹",
-   "新增"
   ]
  ]
 }
