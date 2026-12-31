@@ -954,7 +954,7 @@
     "size": 1741040573,
     "sha256": "42f0513a52e99263d1e6a88bcb95b59daa05e6f06eec47027ff097aa5b3635a8",
     "version": "v1.12",
-    "scanned": ""
+    "scanned": "2026-12-31"
    },
    "windows": {
     "file": "Blue-Light-Magic-Sword-v1.12-CN-r2.zip",
@@ -1344,11 +1344,11 @@
     "scanned": "2026-12-27"
    },
    "windows": {
-    "file": "Cursed-Armor-v2.61-CN-r2.zip",
-    "size": 609650361,
-    "sha256": "29bd05acfc03e48e618d5803542a4e9daee6e3577d1d43a9ca0492cb03bae7fe",
+    "file": "Cursed-Armor-v2.61-CN-r3.zip",
+    "size": 609654355,
+    "sha256": "f344ebd55a746702ee74db4294a97461c69af2c8f7159e0de3dec89421dd0655",
     "version": "Ver2.61",
-    "scanned": "2026-12-25"
+    "scanned": "2026-12-31"
    },
    "online": true
   },
@@ -1399,11 +1399,11 @@
    "hours": 0,
    "url": "https://huangyouku.com/g/cyanbrain",
    "android": {
-    "file": "CyanBrain-v1.1.5-Android-v59.apk",
-    "size": 987359185,
-    "sha256": "f000dc4defb7491aceb8115f8b05823035dcd4b6ec53efd16c3df043620090fe",
+    "file": "CyanBrain-v1.1.5-Android-v60.apk",
+    "size": 987371473,
+    "sha256": "5e126bb9c1812762b697a284033fbaa95e04c7b520d2f6e50086791e8a8f8fa9",
     "version": "v1.1.5",
-    "scanned": "2026-12-30",
+    "scanned": "2026-12-31",
     "first_run": "第一次打开要解压约 1.7 GB 数据，手机先留 8 GB 空间"
    },
    "windows": {
@@ -1466,7 +1466,7 @@
     "size": 565954372,
     "sha256": "048bad15857edbd8049577bbd26ad6bfee94a6b216b40681fdc94ab998d9a0ba",
     "version": "v1.0.2 官中 MOD 整合版",
-    "scanned": "",
+    "scanned": "2026-12-31",
     "first_run": "第一次打开会下载约 6.6 GB 游戏数据并解压约 11.0 GB，请连 Wi-Fi，手机先留 18 GB 空间"
    },
    "windows": {
@@ -1499,7 +1499,7 @@
     "size": 1784338315,
     "sha256": "062cc5c6075d16feb3dea8819bfd30d07fd55d4c0315332d494010a3dabaf08e",
     "version": "v26.10.19",
-    "scanned": "",
+    "scanned": "2026-12-31",
     "first_run": "第一次打开要解压约 6 GB 数据，手机先留 14 GB 空间"
    },
    "windows": {
@@ -2038,11 +2038,11 @@
     "scanned": "2026-12-27"
    },
    "windows": {
-    "file": "Feise-Xiuxianlu-v0.4995-CN-r2.zip",
-    "size": 1436603297,
-    "sha256": "621e2d28786bd5e570e37f1a66267c284e9adfb8962ada2edf3805de38837d9c",
+    "file": "Feise-Xiuxianlu-v0.4995-CN-r3.zip",
+    "size": 1436607292,
+    "sha256": "d47bc9e0029c78a73c7a4be6710cddeee324dc0a14cfcede92ca7e188babc442",
     "version": "V0.4995",
-    "scanned": "2026-12-25"
+    "scanned": "2026-12-31"
    },
    "online": true
   },
@@ -2216,14 +2216,14 @@
     "size": 761193284,
     "sha256": "33716fc5c7b5bc672f8b3db6e1b8ac65b9432155dde14a0bbe21fe803b079ed9",
     "version": "v1.2.3 官中",
-    "scanned": ""
+    "scanned": "2026-12-31"
    },
    "windows": {
     "file": "NeighborMadam2-v1.2.3-CN.zip",
     "size": 812891055,
     "sha256": "11697069b98e8e9fa3c135144b91c4946c563b45e89b61acb52ecfdc29f431a0",
     "version": "v1.2.3 官中",
-    "scanned": ""
+    "scanned": "2026-12-31"
    },
    "online": false
   },
@@ -3185,7 +3185,7 @@
     "version": "1.1.1",
     "scanned": "2026-12-25"
    },
-   "online": false
+   "online": true
   },
   {
    "id": "inochi-ni-kaetemo",
@@ -3273,6 +3273,38 @@
     "scanned": "2026-12-23"
    },
    "windows": null,
+   "online": false
+  },
+  {
+   "id": "isekai-ntr-inn",
+   "name": "异世界NTR旅馆",
+   "name_hant": "異世界NTR旅館",
+   "about": "主角与恋人、妹妹被转移到异世界并落脚一家旅店，一边帮忙经营、一边在王都收集情报，按时间推进的奇幻模拟游戏。",
+   "about_hant": "主角與戀人、妹妹被轉移到異世界並落腳一家旅店，一邊幫忙經營、一邊在王都收集情報，按時間推進的奇幻模擬遊戲。",
+   "original": "異世界NTR旅館 ～恋人と妹が知らない間に奪われていく～",
+   "part": "经营养成",
+   "play": [
+    "时间管理",
+    "经营店铺城镇"
+   ],
+   "score": 0,
+   "hours": 0,
+   "url": "https://huangyouku.com/g/isekai-ntr-inn",
+   "android": {
+    "file": "isekai-ntr-inn-android-261229.apk",
+    "size": 565937988,
+    "sha256": "e83a8343559be42240d7aa0015cd4f4b1108afd43ce7dcbe684d719d716dba64",
+    "version": "1.17",
+    "scanned": "2026-12-29",
+    "first_run": "第一次打开要在应用里再下 3.7 GB，请连 Wi-Fi，手机先留 10 GB 空间"
+   },
+   "windows": {
+    "file": "isekai-ntr-inn-windows-270101.zip",
+    "size": 5063506992,
+    "sha256": "ab31e101c54821bf51a24fe9bfaa485d1097f9c7ea6a5f5df00e7816993efcb3",
+    "version": "v2.14",
+    "scanned": "2027-01-01"
+   },
    "online": false
   },
   {
@@ -4316,7 +4348,7 @@
     "size": 565950276,
     "sha256": "897126d8c9290156b0b93d1d7948e4467f3590833baa57f05295725f49f47039",
     "version": "v2.16 官中",
-    "scanned": "",
+    "scanned": "2026-12-31",
     "first_run": "第一次打开会下载约 1.97 GB 游戏数据并解压约 4.06 GB，请连 Wi-Fi，手机先留 10 GB 空间"
    },
    "windows": {
@@ -4324,7 +4356,7 @@
     "size": 1754618827,
     "sha256": "4b3117dc78c52b633f78a217afe8cc63233d18ed2f190312fb9f5e6b73a782cc",
     "version": "v2.16 官中",
-    "scanned": ""
+    "scanned": "2026-12-31"
    },
    "online": false
   },
@@ -4807,7 +4839,7 @@
     "size": 1392555915,
     "sha256": "bf3966036e6ccf8ab8c3ac621492ea34c37c37677babc2e07683c28520a0fdc0",
     "version": "v1.01 官中",
-    "scanned": "",
+    "scanned": "2026-12-31",
     "first_run": "第一次打开会解压约 2.21 GB 内置数据，手机先留 9 GB 空间"
    },
    "windows": {
@@ -4815,7 +4847,7 @@
     "size": 926796751,
     "sha256": "3b77b0c2b09933919dda6d5076a34fc6447a243562d7505c4a5c454cbc4a24af",
     "version": "v1.01 官中",
-    "scanned": ""
+    "scanned": "2026-12-31"
    },
    "online": false
   },
@@ -5150,11 +5182,11 @@
     "scanned": "2026-12-29"
    },
    "windows": {
-    "file": "MushangGonglue-v3.0-CN-r2.zip",
-    "size": 3516905309,
-    "sha256": "0c5f08a62b7a492e16da6d5316ffd128f6600f28639b844659bd48240a41366f",
+    "file": "MushangGonglue-v3.0-CN-r3.zip",
+    "size": 3517526426,
+    "sha256": "8f41020a523e98db546f4f0b3aacd9200da3f30056983ef276e826e9b2bfc583",
     "version": "v3.0",
-    "scanned": "2026-12-25"
+    "scanned": ""
    },
    "online": false
   },
@@ -5407,9 +5439,9 @@
     "scanned": "2026-12-27"
    },
    "windows": {
-    "file": "TreasureOfNadia-v11136-CN.zip",
-    "size": 8091858627,
-    "sha256": "488b57b84b6c9631398fd01b330ebd095d653604dff63e9097ec16c64ebd7b1e",
+    "file": "TreasureOfNadia-v11136-CN-r2.zip",
+    "size": 8091862029,
+    "sha256": "b91e92ca9ead6488778528bcc2033dbfdd611c03c7315f2df5ade95203631533",
     "version": "V11136",
     "scanned": ""
    },
@@ -5814,18 +5846,18 @@
    "hours": 0,
    "url": "https://huangyouku.com/g/ntrmaster",
    "android": {
-    "file": "NTRMaster-v1.0.5-Android.apk",
-    "size": 1811045895,
-    "sha256": "bf7d1bc6034b3d76fb8a6d881439e0c29b49c512de95b5a2c511e4c5844c19e0",
-    "version": "v1.0.5",
-    "scanned": "2026-12-27"
+    "file": "NTRMaster-v1.0.7-Android.apk",
+    "size": 1811074567,
+    "sha256": "0f0018e3c02878d18c476ba2e3d02ec134592489d0c0ecdad0d38706b5b8e3be",
+    "version": "v1.0.7",
+    "scanned": "2026-12-31"
    },
    "windows": {
-    "file": "NTRMaster-v1.0.5-CN.zip",
-    "size": 3795366131,
-    "sha256": "2d8b9ded1e6fdd4adc4f9593b607d4ec44ad20ddf26f4d395bf180c5f25da2d8",
-    "version": "v1.0.5",
-    "scanned": "2026-12-25"
+    "file": "NTRMaster-v1.0.7-CN.zip",
+    "size": 3795371170,
+    "sha256": "4c79ddd597c7043ba7bf2f0ec3c9596ddc163782729da2ea540dd86d64740c55",
+    "version": "v1.0.7",
+    "scanned": ""
    },
    "online": false
   },
@@ -6246,11 +6278,11 @@
    "hours": 0,
    "url": "https://huangyouku.com/g/peepingofficeworker",
    "android": {
-    "file": "PeepingOfficeWorker-v1.3.2-Android-r5.apk",
-    "size": 565942084,
-    "sha256": "b1a2cd6249ffb86707c08aeceb0015316cdd7301c166bdc3c1fb99779941598e",
+    "file": "PeepingOfficeWorker-v1.3.2-Android-r6.apk",
+    "size": 565954372,
+    "sha256": "1864e98353fc0748a31c6a133a7a543d1a9cd0e784a8fc9fe599a8030208f002",
     "version": "1.3.2",
-    "scanned": "2026-12-29",
+    "scanned": "2026-12-31",
     "first_run": "第一次打开会下载约 2.1 GB 游戏数据，请连 Wi-Fi，手机先留 8 GB 空间"
    },
    "windows": {
@@ -6960,7 +6992,7 @@
     "scanned": "2026-12-16"
    },
    "windows": null,
-   "online": true
+   "online": false
   },
   {
    "id": "ryuu-to-taiken",
@@ -7039,9 +7071,9 @@
    "hours": 0,
    "url": "https://huangyouku.com/g/saileika",
    "android": {
-    "file": "Seleka-san-DLsite-Android-v59.apk",
-    "size": 1954219915,
-    "sha256": "549a2ec2621601147ef9268fb4c33f220d414e234abe687746ae1569b82ef53a",
+    "file": "Seleka-san-DLsite-Android-v60.apk",
+    "size": 1954207627,
+    "sha256": "8a04b1e4c467f273a55db3f1ac0b6f0740d0b82c10bc14d28176f3e94e074b6c",
     "version": "DLsite 版",
     "scanned": "",
     "first_run": "第一次打开要解压，手机先留 10 GB 空间"
@@ -7325,7 +7357,7 @@
     "scanned": "2026-12-16"
    },
    "windows": null,
-   "online": true
+   "online": false
   },
   {
    "id": "sharin-no-kuni",
@@ -7498,9 +7530,9 @@
     "scanned": "2026-12-28"
    },
    "windows": {
-    "file": "SymphonyOfTheSerpent-v77102-CN-PC.zip",
-    "size": 6945813968,
-    "sha256": "dd31cb24d2a0c21253dc53547bfd5e8f3d8d0dcb4cb99144ac9ab0a089f7e86d",
+    "file": "SymphonyOfTheSerpent-v77102-CN-PC-r2.zip",
+    "size": 6945756387,
+    "sha256": "a51cf702a805f04645d33e0f2d1afcfbe17f025282145176c20bdfe59e08d7a6",
     "version": "v.77102",
     "scanned": ""
    },
@@ -8747,7 +8779,7 @@
     "size": 565950276,
     "sha256": "8c0ab9b12f2143edc2f3d4ccf218dd461ecb5bb9b9d1b4af2346600a496ff7b8",
     "version": "v1.0.1 AI 汉化",
-    "scanned": "",
+    "scanned": "2026-12-31",
     "first_run": "第一次打开会下载约 6.4 GB 游戏数据并解压约 7.7 GB，请连 Wi-Fi，手机先留 17 GB 空间"
    },
    "windows": {
@@ -9399,11 +9431,11 @@
     "scanned": "2026-12-25"
    },
    "windows": {
-    "file": "Night-Bloom-v0.657-CN-r2.zip",
-    "size": 1619009412,
-    "sha256": "9e452e84af0bfc342fe1322f144dfa0c05d9d67b40988f3a226b96c2d56aa438",
+    "file": "Night-Bloom-v0.657-CN-r3.zip",
+    "size": 1619013407,
+    "sha256": "274f7b809c2baacf07b7c94dd6ad8a5c0433c1edfbac53053bcf379f80776323",
     "version": "Ver0.657",
-    "scanned": "2026-12-25"
+    "scanned": "2026-12-31"
    },
    "online": true
   },
@@ -9432,11 +9464,11 @@
     "scanned": "2026-12-29"
    },
    "windows": {
-    "file": "Fallen-Priestess-v1.3.2-CN.zip",
-    "size": 3938776147,
-    "sha256": "b5c11fbe37dcd7ae774bc46ce6f654fbd2d92c8efc1acd46ebfc77d01706cbd2",
+    "file": "Fallen-Priestess-v1.3.2-CN-r2.zip",
+    "size": 3938743149,
+    "sha256": "dd65996d7196e767c0847d956fb7dbf1522fcb924202d0625e2367e40e998922",
     "version": "v1.3.2",
-    "scanned": "2026-12-25"
+    "scanned": ""
    },
    "online": true
   },
@@ -9670,6 +9702,97 @@
  ],
  "changes": [
   [
+   "2027-01-01",
+   "yemuzhihuagame",
+   "夜幕之花",
+   "夜幕之花",
+   "换了电脑版"
+  ],
+  [
+   "2027-01-01",
+   "yingsejianran",
+   "影色渐染 ～阿斯林顿的妹神官～",
+   "影色漸染 ～阿斯林頓的妹神官～",
+   "换了电脑版"
+  ],
+  [
+   "2027-01-01",
+   "nadiyazhibao",
+   "纳迪亚之宝",
+   "納迪亞之寶",
+   "换了电脑版"
+  ],
+  [
+   "2027-01-01",
+   "shezhijiaoxiangqu",
+   "蛇之交响曲 Symphony of the Serpent",
+   "蛇之交響曲 Symphony of the Serpent",
+   "换了电脑版"
+  ],
+  [
+   "2027-01-01",
+   "cyanbrain",
+   "青之脑 CYAN BRAIN",
+   "青之腦 CYAN BRAIN",
+   "换了安卓包"
+  ],
+  [
+   "2027-01-01",
+   "feisexiuxianlu",
+   "绯色修仙录",
+   "緋色修仙錄",
+   "换了电脑版"
+  ],
+  [
+   "2027-01-01",
+   "isekai-ntr-inn",
+   "异世界NTR旅馆",
+   "異世界NTR旅館",
+   "新增"
+  ],
+  [
+   "2027-01-01",
+   "ntrmaster",
+   "NTR大师",
+   "NTR大師",
+   "换了安卓包，v1.0.5 → v1.0.7"
+  ],
+  [
+   "2027-01-01",
+   "ntrmaster",
+   "NTR大师",
+   "NTR大師",
+   "换了电脑版，v1.0.5 → v1.0.7"
+  ],
+  [
+   "2027-01-01",
+   "saileika",
+   "为了不被发现穿着裸大衣的塞雷卡",
+   "為了不被發現穿著裸大衣的塞雷卡",
+   "换了安卓包"
+  ],
+  [
+   "2027-01-01",
+   "peepingofficeworker",
+   "办公室的窥视",
+   "辦公室的窺視",
+   "换了安卓包"
+  ],
+  [
+   "2027-01-01",
+   "cursedarmor",
+   "诅咒铠甲",
+   "詛咒鎧甲",
+   "换了电脑版"
+  ],
+  [
+   "2027-01-01",
+   "mushanggonglue",
+   "母上攻略",
+   "母上攻略",
+   "换了电脑版"
+  ],
+  [
    "2026-12-31",
    "thecensordx",
    "社群审查DX",
@@ -9857,97 +9980,6 @@
    "最终魔王是岳母",
    "最終魔王是岳母",
    "新增"
-  ],
-  [
-   "2026-12-31",
-   "succubussuccessor",
-   "魅魔继承者",
-   "魅魔繼承者",
-   "换了安卓包"
-  ],
-  [
-   "2026-12-31",
-   "tiaojiaonvjing",
-   "调教女警 - 无尽堕落的深渊",
-   "調教女警 - 無盡墮落的深淵",
-   "换了安卓包"
-  ],
-  [
-   "2026-12-31",
-   "zhubonvhai",
-   "主播女孩重度依赖",
-   "主播女孩重度依賴",
-   "新增"
-  ],
-  [
-   "2026-12-31",
-   "kimitokanojo",
-   "君与彼女与彼女之恋",
-   "君與彼女與彼女之戀",
-   "新增"
-  ],
-  [
-   "2026-12-31",
-   "monvshenpan",
-   "魔法少女的魔女审判",
-   "魔法少女的魔女審判",
-   "新增"
-  ],
-  [
-   "2026-12-31",
-   "tongjisheng2",
-   "同级生2 重制版",
-   "同級生2 重製版",
-   "新增"
-  ],
-  [
-   "2026-12-30",
-   "feiyuexianxinglu",
-   "绯月仙行录",
-   "緋月仙行錄",
-   "换了安卓包"
-  ],
-  [
-   "2026-12-30",
-   "eternumplay",
-   "永恒世界",
-   "永恆世界",
-   "换了安卓包"
-  ],
-  [
-   "2026-12-30",
-   "eternumplay",
-   "永恒世界",
-   "永恆世界",
-   "换了电脑版"
-  ],
-  [
-   "2026-12-30",
-   "zombiesretreat",
-   "僵尸生活",
-   "殭屍生活",
-   "换了安卓包，v1.0.2 → v1.1.5.1"
-  ],
-  [
-   "2026-12-30",
-   "zombiesretreat",
-   "僵尸生活",
-   "殭屍生活",
-   "换了电脑版，v1.0.2 → v1.1.5.1"
-  ],
-  [
-   "2026-12-30",
-   "karrynsprison",
-   "卡琳的监狱",
-   "卡琳的監獄",
-   "换了安卓包"
-  ],
-  [
-   "2026-12-30",
-   "aiyuzhidu",
-   "爱欲之都 City Lights Love Bites",
-   "愛慾之都 City Lights Love Bites",
-   "换了安卓包"
   ]
  ]
 }

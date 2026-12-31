@@ -1,6 +1,6 @@
-# 免费黄油网站「黄油库」：324 款黄游和中文 Galgame 下载清单
+# 免费黄油网站「黄油库」：325 款黄游和中文 Galgame 下载清单
 
-安卓直装 **324** 款，电脑版 **236** 款，苹果手机能在线玩 **164** 款。不用注册，不走网盘，没有解压密码。
+安卓直装 **325** 款，电脑版 **237** 款，苹果手机能在线玩 **163** 款。不用注册，不走网盘，没有解压密码。
 
 想找黄油网站、黄游网站的话，这一页不是网址导航，是能直接下载的黄油资源清单，成人游戏（Hgame）的大小和查毒日期都写在表里。
 
@@ -15,25 +15,25 @@
 - [剧情冒险（47）](#剧情冒险47)
 - [自由日程沙盒（57）](#自由日程沙盒57)
 - [角色扮演 RPG（52）](#角色扮演-rpg52)
-- [经营养成（40）](#经营养成40)
+- [经营养成（41）](#经营养成41)
 - [动作和其他（36）](#动作和其他36)
 
 ## 最近更新
 
 | 日⁠期 | 游⁠戏 | 变⁠动 |
 |---|---|---|
-| 2026-12-31 | [社群审查DX](https://huangyouku.com/g/thecensordx) | 换了安卓包 |
-| 2026-12-31 | [棘罪修女 ThornSin](https://huangyouku.com/g/jizuixiunv) | 换了安卓包 |
-| 2026-12-31 | [极品采花郎](https://huangyouku.com/g/romanticescapades) | 换了安卓包 |
-| 2026-12-31 | [NTR狂热](https://huangyouku.com/g/ntraholic) | 换了安卓包 |
-| 2026-12-31 | [哥布林巢穴 统一版](https://huangyouku.com/g/gebulinchaoxue) | 换了安卓包 |
-| 2026-12-31 | [哥特少女勇闯恶魔城2](https://huangyouku.com/g/sinisistar) | 换了安卓包 |
-| 2026-12-31 | [管理员的窥视](https://huangyouku.com/g/peepingdormmanager) | 换了安卓包 |
-| 2026-12-31 | [修干嘛？二手3C店的闇营业](https://huangyouku.com/g/xiuganma) | 换了安卓包 |
-| 2026-12-31 | [幸福岛幻想](https://huangyouku.com/g/happyislandfantasy) | 换了安卓包 |
-| 2026-12-31 | [NTR传说](https://huangyouku.com/g/ntrlegend) | 换了安卓包 |
-| 2026-12-31 | [我的世界H版](https://huangyouku.com/g/hornycraft) | 换了安卓包，v0.34 → v0.35.1 |
-| 2026-12-31 | [我的世界H版](https://huangyouku.com/g/hornycraft) | 换了电脑版，v0.34 → v0.35.1 |
+| 2027-01-01 | [夜幕之花](https://huangyouku.com/g/yemuzhihuagame) | 换了电脑版 |
+| 2027-01-01 | [影色渐染 ～阿斯林顿的妹神官～](https://huangyouku.com/g/yingsejianran) | 换了电脑版 |
+| 2027-01-01 | [纳迪亚之宝](https://huangyouku.com/g/nadiyazhibao) | 换了电脑版 |
+| 2027-01-01 | [蛇之交响曲 Symphony of the Serpent](https://huangyouku.com/g/shezhijiaoxiangqu) | 换了电脑版 |
+| 2027-01-01 | [青之脑 CYAN BRAIN](https://huangyouku.com/g/cyanbrain) | 换了安卓包 |
+| 2027-01-01 | [绯色修仙录](https://huangyouku.com/g/feisexiuxianlu) | 换了电脑版 |
+| 2027-01-01 | [异世界NTR旅馆](https://huangyouku.com/g/isekai-ntr-inn) | 新增 |
+| 2027-01-01 | [NTR大师](https://huangyouku.com/g/ntrmaster) | 换了安卓包，v1.0.5 → v1.0.7 |
+| 2027-01-01 | [NTR大师](https://huangyouku.com/g/ntrmaster) | 换了电脑版，v1.0.5 → v1.0.7 |
+| 2027-01-01 | [为了不被发现穿着裸大衣的塞雷卡](https://huangyouku.com/g/saileika) | 换了安卓包 |
+| 2027-01-01 | [办公室的窥视](https://huangyouku.com/g/peepingofficeworker) | 换了安卓包 |
+| 2027-01-01 | [诅咒铠甲](https://huangyouku.com/g/cursedarmor) | 换了电脑版 |
 
 ## 热门 20 款
 
@@ -233,7 +233,7 @@
 | [蛇之交响曲 Symphony of the Serpent](https://huangyouku.com/g/shezhijiaoxiangqu) | Symphony of the Serpent | 恋爱模拟、回合制RPG | 1.72 GB | 6.95 GB | ✓ | — |
 | [在末日中堕落的女友](https://huangyouku.com/g/matsujitsu-no-kanojo) | 末日の中で彼女が堕落した2.0 | 回合制RPG、时间管理 | 1.02 GB | 1.07 GB | ✓ | 2026-12-12 |
 | [逃出哥布林洞穴](https://huangyouku.com/g/goblin-cave-escape) | ゴブリン洞窟からの脱出～スカーレットの受難～ | 解谜逃脱、时间管理 | 407 MB | 473 MB | ✓ | 2026-12-11 |
-| [老司G 不塞车只塞你](https://huangyouku.com/g/laosig) | Ride Me, Taxi Driver | 视觉小说 | 566 MB \* | 1.75 GB | — | — |
+| [老司G 不塞车只塞你](https://huangyouku.com/g/laosig) | Ride Me, Taxi Driver | 视觉小说 | 566 MB \* | 1.75 GB | — | 2026-12-31 |
 | [淫欲之罪](https://huangyouku.com/g/lustful-sin) | Lustful Sin | 养成调教、视觉小说 | 2.96 GB | 3.03 GB | ✓ | 2026-12-25 |
 | [特别后宫班](https://huangyouku.com/g/special-harem-class) | Special Harem Class | 时间管理、视觉小说 | 1.57 GB | 1.71 GB | ✓ | 2026-12-15 |
 | [星体欲望](https://huangyouku.com/g/astral-lust) | Astral Lust | 视觉小说、回合制RPG | 1.89 GB | 2.97 GB | — | 2026-12-17 |
@@ -250,8 +250,8 @@
 | [腐化王国](https://huangyouku.com/g/corrupted-kingdoms) | Corrupted Kingdoms | — | 1.95 GB | 135 MB | ✓ | 2026-12-20 |
 | [药丸之王](https://huangyouku.com/g/pill-king) | Pill King | 时间管理、视觉小说 | 3.28 GB | 5.7 GB | ✓ | 2026-12-16 |
 | [快乐夏日](https://huangyouku.com/g/happy-summer) | Happy Summer | 点击探索、视觉小说 | 1.7 GB | 1.69 GB | — | 2026-12-24 |
-| [女神的心血来潮](https://huangyouku.com/g/goddesses-whim) | Goddesses' Whim | 恋爱模拟、回合制RPG | 2.32 GB | 2.4 GB | ✓ | 2026-12-16 |
 | [办公室的窥视](https://huangyouku.com/g/peepingofficeworker) | Peeping Office Worker | 点击探索 | 566 MB \* | 2.22 GB | — | 2026-12-25 |
+| [女神的心血来潮](https://huangyouku.com/g/goddesses-whim) | Goddesses' Whim | 恋爱模拟、回合制RPG | 2.32 GB | 2.4 GB | ✓ | 2026-12-16 |
 | [她的爱是一种施舍](https://huangyouku.com/g/kanojo-no-ai) | 彼女の愛は一種の施し | 时间管理 | 1.29 GB | 1.35 GB | ✓ | 2026-12-15 |
 | [回溯者](https://huangyouku.com/g/regressor) | Regressor | 时间管理 | 2.78 GB | 3.48 GB | ✓ | 2026-12-21 |
 | [NTR～村庄的淫习～](https://huangyouku.com/g/netorimura) | アネトラレ～ネトリムラの淫習～ | — | 1.65 GB | 1.67 GB | ✓ | 2026-12-01 |
@@ -280,13 +280,13 @@
 | [绯月仙行录](https://huangyouku.com/g/feiyuexianxinglu) | 緋月仙行錄 | 回合制RPG | 2.07 GB | 3.74 GB | ✓ | — |
 | [卡琳的监狱](https://huangyouku.com/g/karrynsprison) | Karryn's Prison | 回合制RPG、时间管理 | 2.27 GB | 2.36 GB | ✓ | — |
 | [奇异圣地](https://huangyouku.com/g/bizzare-holyland) | BizzareHolyLand | 回合制RPG、地牢探索 | 2.72 GB | 5.24 GB | ✓ | 2026-12-16 |
-| [影色渐染 ～阿斯林顿的妹神官～](https://huangyouku.com/g/yingsejianran) | 影に染まりゆく~アスリントの妹神官~「DLC Appended」 | 回合制RPG、地牢探索 | 1.05 GB | 3.94 GB | ✓ | 2026-12-25 |
+| [影色渐染 ～阿斯林顿的妹神官～](https://huangyouku.com/g/yingsejianran) | 影に染まりゆく~アスリントの妹神官~「DLC Appended」 | 回合制RPG、地牢探索 | 1.05 GB | 3.94 GB | ✓ | — |
 | [公主协同效应](https://huangyouku.com/g/princesssynergy) | プリンセスシナジー | 卡牌构筑DBG、回合制RPG | 1.95 GB | 1.99 GB | ✓ | — |
 | [骑士情欲](https://huangyouku.com/g/knightly-passions) | Knightly Passions | 回合制RPG、卡牌构筑DBG | 1.57 GB | 515 MB | — | 2026-12-20 |
 | [降临战纪](https://huangyouku.com/g/befall-saga) | Befall Saga | 回合制RPG | 5 MB \* | 11.25 GB | ✓ | 2026-12-23 |
 | [欲望之尾](https://huangyouku.com/g/tailofdesire) | Tail of Desire: Remaster | 回合制RPG、地牢探索 | 2.97 GB | 3.01 GB | ✓ | — |
 | [渎神圣女](https://huangyouku.com/g/dushenshengnv) | Unholy Maiden | 回合制RPG、地牢探索 | 1.06 GB | 3 GB | ✓ | — |
-| [绯色修仙录](https://huangyouku.com/g/feisexiuxianlu) |  | 回合制RPG、地牢探索 | 1.35 GB | 1.44 GB | ✓ | 2026-12-25 |
+| [绯色修仙录](https://huangyouku.com/g/feisexiuxianlu) |  | 回合制RPG、地牢探索 | 1.35 GB | 1.44 GB | ✓ | 2026-12-27 |
 | [艾梅莉亚与色色触手迷宫](https://huangyouku.com/g/amelia-tentacle-dungeon) | アメリアと触手エロトラップダンジョン | 回合制RPG、地牢探索 | 1.26 GB | 1.5 GB | ✓ | 2026-12-09 |
 | [赛莉卡玛吉亚](https://huangyouku.com/g/celica-magia) | セリカマギア ～幼馴染のツンデレ隠れマゾ魔法使いが専用オナホNTRされる王都アダルトショップ編～ | 回合制RPG、地牢探索 | 1.12 GB | 895 MB | ✓ | 2026-12-11 |
 | [仙肴圣餐](https://huangyouku.com/g/xianyaoshengcan) | Ambrosia アンブロシア | 回合制RPG、地牢探索 | 2.55 GB | 2.61 GB | ✓ | — |
@@ -298,7 +298,7 @@
 | [乳胶地牢](https://huangyouku.com/g/latex-dungeon) | Latex Dungeon | 回合制RPG、地牢探索 | 964 MB | 834 MB | — | 2026-12-22 |
 | [黑之魂2 BLACK SOULS II](https://huangyouku.com/g/blacksouls2) | BLACKSOULSII ~愛しき貴方へ贈る不思議の国~ | 回合制RPG、地牢探索 | 1.92 GB \* | 1.85 GB | — | — |
 | [播种狂魔](https://huangyouku.com/g/tanetsuke-presser) | 種付けプレッサー | 回合制RPG、养成调教 | 1.38 GB | 4.08 GB | ✓ | 2026-12-08 |
-| [诅咒铠甲](https://huangyouku.com/g/cursedarmor) | Cursed Armor | 回合制RPG、地牢探索 | 543 MB | 610 MB | ✓ | 2026-12-25 |
+| [诅咒铠甲](https://huangyouku.com/g/cursedarmor) | Cursed Armor | 回合制RPG、地牢探索 | 543 MB | 610 MB | ✓ | 2026-12-27 |
 | [库贝尔的枷锁](https://huangyouku.com/g/kubeierdejiasuo) | The Curse of Kubel ver.1.0 | 地牢探索 | 597 MB | 2.09 GB | ✓ | — |
 | [死命必守！](https://huangyouku.com/g/inochi-ni-kaetemo) | 命に代えてもお守りします! | 回合制RPG | 1.97 GB | 1.68 GB | ✓ | 2026-12-15 |
 | [重生之岛](https://huangyouku.com/g/island-of-rebirth) | リボーン・アイランド ～寝取らせプレイと愛のカタチ～ | 回合制RPG | 2.32 GB | 2.39 GB | ✓ | 2026-12-18 |
@@ -309,7 +309,7 @@
 | [兽耳少女才不会背叛呢](https://huangyouku.com/g/kemomimi-otome) | 獣耳乙女は裏切らない | 回合制RPG | 1.24 GB | 2.42 GB | ✓ | 2026-12-20 |
 | [践踏之塔](https://huangyouku.com/g/toweroftrample) | Tower of Trample | 回合制RPG、QTE | 566 MB \* | 3.22 GB | — | 2026-12-28 |
 | [星天之魔女](https://huangyouku.com/g/star-witch) | 星天の魔女 | 回合制RPG、动作RPG | 2.11 GB | 2.18 GB | ✓ | 2026-12-20 |
-| [最终魔王是岳母](https://huangyouku.com/g/marriedintohell) | Married Into Hell | 回合制RPG | 1.39 GB \* | 927 MB | — | — |
+| [最终魔王是岳母](https://huangyouku.com/g/marriedintohell) | Married Into Hell | 回合制RPG | 1.39 GB \* | 927 MB | — | 2026-12-31 |
 | [混沌之魂](https://huangyouku.com/g/chaos-souls) | Chaos Souls | — | 2.44 GB | 2.48 GB | — | 2026-12-14 |
 | [断角魔王艾莉丝的重生谭](https://huangyouku.com/g/kakuore-maou-eris) | 角折魔王エリスの再生譚 | 回合制RPG、地牢探索 | 1.37 GB | 1.47 GB | ✓ | 2026-12-11 |
 | [龙与大剑](https://huangyouku.com/g/ryuu-to-taiken) | 竜と大剣 | 回合制RPG、小游戏合集 | 2.2 GB | 5.47 GB | ✓ | 2026-12-22 |
@@ -330,7 +330,7 @@
 | [混沌之子](https://huangyouku.com/g/hundun-zhizi) | カオスのおとしご | 回合制RPG | 868 MB | 905 MB | — | 2026-12-21 |
 | [天使石](https://huangyouku.com/g/angelite) | Angelite-エンゼライト- | 回合制RPG、地牢探索 | 200 MB | 260 MB | ✓ | 2026-12-21 |
 
-## 经营养成（40）
+## 经营养成（41）
 
 | 游⁠戏 | 原⁠名 | 玩⁠法 | 安⁠卓 | 电⁠脑 | 在⁠线⁠玩 | 查⁠毒 |
 |---|---|---|---|---|---|---|
@@ -349,16 +349,17 @@
 | [堕落精灵·芙蕾雅](https://huangyouku.com/g/duoluojingling) | Fallen Elf Freya | 养成调教、时间管理 | 521 MB | 1.2 GB | — | 2026-12-27 |
 | [后宫！牧场生活](https://huangyouku.com/g/harem-bokujou-life) | ハーレム!牧場らいふ | 时间管理、自由日程沙盒 | 1 GB | 970 MB | ✓ | 2026-12-21 |
 | [母爱](https://huangyouku.com/g/mu-ai) | 28歳童貞である僕が母を姦した | 养成调教、时间管理 | 372 MB | 388 MB | — | 2026-12-15 |
+| [异世界NTR旅馆](https://huangyouku.com/g/isekai-ntr-inn) | 異世界NTR旅館 ～恋人と妹が知らない間に奪われていく～ | 时间管理、经营店铺城镇 | 566 MB \* | 5.06 GB | — | 2026-12-29 |
 | [恋爱拉面海岳亭](https://huangyouku.com/g/kurage-life) | くらげらいふ | 经营店铺城镇、养成调教 | 1.84 GB | 1.88 GB | ✓ | 2026-12-07 |
-| [NTR大师](https://huangyouku.com/g/ntrmaster) | NTR Master | 养成调教 | 1.81 GB | 3.8 GB | — | 2026-12-25 |
-| [隔壁太太今天也独自一人 2](https://huangyouku.com/g/gebitaitai2) | おとなりの奥様は今日も独り2 遅咲きの青い春 | 时间管理、视觉小说 | 761 MB | 813 MB | — | — |
+| [NTR大师](https://huangyouku.com/g/ntrmaster) | NTR Master | 养成调教 | 1.81 GB | 3.8 GB | — | — |
+| [隔壁太太今天也独自一人 2](https://huangyouku.com/g/gebitaitai2) | おとなりの奥様は今日も独り2 遅咲きの青い春 | 时间管理、视觉小说 | 761 MB | 813 MB | — | 2026-12-31 |
 | [背德浴场](https://huangyouku.com/g/beideyuchang) | Immoral-Bathhouse | 经营店铺城镇、时间管理 | 566 MB \* | 4.5 GB | — | — |
 | [曹操的人妻野望](https://huangyouku.com/g/caocaos-ambition) | 人妻三国志 ～曹操の貞操防衛戦～ | 养成调教、时间管理 | 566 MB \* | 4.69 GB | — | 2026-12-24 |
 | [活下去！无人岛生存性活](https://huangyouku.com/g/mujintou-survival) | 生き残れ！無人島サバイバル性活♡ | 生存建造、时间管理 | 342 MB | 480 MB | ✓ | 2026-12-08 |
 | [甜蜜魅魔之家](https://huangyouku.com/g/sweet-succubus-home) | スイートサキュバスホーム | 时间管理、恋爱模拟 | 566 MB \* | 1.9 GB | — | 2026-12-24 |
 | [蛋少女](https://huangyouku.com/g/egg-maiden) | Egg Maiden | 养成调教、经营店铺城镇 | 3.02 GB | 3.44 GB | ✓ | 2026-12-12 |
-| [大侠狂想曲](https://huangyouku.com/g/daxiakuangxiangqu) |  | 经营店铺城镇、时间管理 | 1.78 GB \* | 1.81 GB | — | — |
-| [母上攻略](https://huangyouku.com/g/mushanggonglue) |  | — | 634 MB | 3.52 GB | — | 2026-12-25 |
+| [大侠狂想曲](https://huangyouku.com/g/daxiakuangxiangqu) |  | 经营店铺城镇、时间管理 | 1.78 GB \* | 1.81 GB | — | 2026-12-25 |
+| [母上攻略](https://huangyouku.com/g/mushanggonglue) |  | — | 634 MB | 3.52 GB | — | — |
 | [堕落的圣痕：夜行传令](https://huangyouku.com/g/ochita-seikon) | 堕ちた聖痕:夜行伝令 | 时间管理、自由日程沙盒 | 2.47 GB | 2.52 GB | ✓ | 2026-12-12 |
 | [转生酒馆](https://huangyouku.com/g/rebirthpub) | Rebirth Pub | 经营店铺城镇、地牢探索 | 566 MB \* | 3.92 GB | — | 2026-12-27 |
 | [堕落：崭新世界](https://huangyouku.com/g/fallen-brand-new-world) | Fallen / Brand New World | 经营店铺城镇、换装 | 1.86 GB \* | 1.32 GB | — | 2026-12-25 |
@@ -369,7 +370,7 @@
 | [爱情酒店](https://huangyouku.com/g/love-hotel) | LoveHotel | 经营店铺城镇、时间管理 | 298 MB | 356 MB | ✓ | 2026-12-23 |
 | [幸福的二人房](https://huangyouku.com/g/happiness-double-room) | Happiness Double Room | 时间管理、视觉小说 | 566 MB \* | 2.14 GB | — | 2026-12-26 |
 | [白骑士调教](https://huangyouku.com/g/shirokishi-choukyou) | 白騎士調教 | 养成调教 | 114 MB \* | 100 MB | — | 2026-12-12 |
-| [不可以！同居生活](https://huangyouku.com/g/ikenai-dousei-life) | イケない！ 同棲らいふ | 养成调教、时间管理 | 1.07 GB | 1.21 GB | — | 2026-12-25 |
+| [不可以！同居生活](https://huangyouku.com/g/ikenai-dousei-life) | イケない！ 同棲らいふ | 养成调教、时间管理 | 1.07 GB | 1.21 GB | ✓ | 2026-12-25 |
 | [主播女孩重度依赖](https://huangyouku.com/g/zhubonvhai) | NEEDY GIRL OVERDOSEの超絶最かわてんしちゃんから送られて... | 时间管理、视觉小说 | 566 MB \* | 1.65 GB | — | 2026-12-29 |
 | [我所不知的女师傅的情事](https://huangyouku.com/g/onna-shishou) | 僕ノ知ラナイ女師匠ノ情事 | 地牢探索、经营店铺城镇 | 386 MB | 477 MB | ✓ | 2026-12-18 |
 | [沙漠之雪](https://huangyouku.com/g/sabaku-no-yuki) | 砂漠の雪 | 时间管理、经营店铺城镇 | 563 MB | 656 MB | ✓ | 2026-12-20 |
@@ -402,7 +403,7 @@
 | [薇薇与魔法之岛](https://huangyouku.com/g/vivi-to-mahou-no-shima) | ヴィヴィと魔法の島 | 横版动作 | 1.4 GB \* | 920 MB | — | 2026-12-24 |
 | [恶棍模拟器](https://huangyouku.com/g/the-villain-simulator) | The Villain Simulator | 触摸互动、换装 | 566 MB \* | 8.91 GB | — | 2026-12-24 |
 | [现世村轮辱纪行](https://huangyouku.com/g/utsusemi-mura) | うつせみ村輪辱紀行 | 解谜逃脱 | 994 MB | 1.06 GB | ✓ | 2026-12-10 |
-| [苍色之光与魔剑锻造师](https://huangyouku.com/g/cangsezhiguang) | 蒼キ光と魔剣の鍛冶師 | 动作RPG、地牢探索 | 1.74 GB | 3.2 GB | ✓ | — |
+| [苍色之光与魔剑锻造师](https://huangyouku.com/g/cangsezhiguang) | 蒼キ光と魔剣の鍛冶師 | 动作RPG、地牢探索 | 1.74 GB | 3.2 GB | ✓ | 2026-12-25 |
 | [魔女复仇之夜](https://huangyouku.com/g/night-of-revenge) | 魔女は復讐の夜に | 横版动作、银河恶魔城 | 1.62 GB \* | 1.17 GB | — | 2026-12-24 |
 | [色欲出口](https://huangyouku.com/g/exit-lust) | Exit Lust | 解谜逃脱 | 1.4 GB \* | 852 MB | — | 2026-12-24 |
 | [精灵麦克斯](https://huangyouku.com/g/max-the-elf) | Max the Elf | 横版动作 | 647 MB | 1.05 GB | — | 2026-12-12 |
