@@ -63,7 +63,7 @@
 | 曹操的人妻野望 | Windows | caocaos-ambition-windows-261224.zip | 4688485907 | 2026-12-24 | `2cc45a91db3397e971250c586ce5a2fb7d88be38ea06fca11d2bd56c5f47432b` |
 | 赛莉卡玛吉亚 | 安卓 | celica-magia-android-250701.apk | 1115309114 | 2026-12-11 | `de3d4f4d7ecf75ab7d4c05d4806c5016cbcfc75a56fc291449a3f702708f4e67` |
 | 赛莉卡玛吉亚 | Windows | celica-magia-windows-261221.zip | 895409152 | 2026-12-21 | `b187a848cf685b01914b32893d19450a9a80aba5a59586e50ab506aeb3b70d82` |
-| 混沌之魂 | 安卓 | chaos-souls-android-261223.apk | 2443314996 | 2026-12-23 | `b0a9801660430fb2f84a288285ea6417d49c475a54cc5c2a1fad4e2a3e507547` |
+| 混沌之魂 | 安卓 | chaos-souls-android-261229.apk | 2443372340 | 2026-12-29 | `5d4ae2687994a8ce315086c280e44b570f617548778b9aca69f78ebfaa0e418a` |
 | 混沌之魂 | Windows | chaos-souls-windows-260809.zip | 2479914404 | 2026-12-14 | `60eedf3bf4d6b80345d62ae3828a6c5f38c4c1cfb90c7256e0ed29b432136cb0` |
 | 顽皮的幽灵女孩 | 安卓 | cheeky-ghost-girl-android-261223.apk | 2155734092 | 2026-12-24 | `ec53a6e1dbd080f554ec8d95c6208e0cfb61eb069e3949c9e1fc6d81314db524` |
 | 顽皮的幽灵女孩 | Windows | cheeky-ghost-girl-windows-261105.zip | 2047516429 | 2026-12-24 | `e1346cbba377e3e9acf9e2af4e51c80bfb3eecb4050d42a7c326faf59481c670` |
@@ -173,6 +173,8 @@
 | 后宫酒店 | Windows | harem-hotel-windows-260117.zip | 14085219104 | 2026-12-24 | `4fdc59abe2d24fb2ad036dade9ed68ccbebf0535699eeaf6b997dd1bf0d769ad` |
 | 异世界后宫 | 安卓 | harem-in-another-world-android-261110.apk | 910458802 | 2026-12-09 | `46aa288e707d0e56856acabc3452163f14cd7084a53100739fed4612ad0d464b` |
 | 异世界后宫 | Windows | harem-in-another-world-windows-261110.zip | 1011560002 | 2026-12-14 | `4f08c627e7d9f2c2e0100790d907ae87c5592abb77be7ff2a501e0a015a5aa40` |
+| 异世界后宫2 | 安卓 | harem-in-another-world-2-android-261229.apk | 595576345 | 2026-12-29 | `6649f2866a6eba34789017792c5b4b90bfee360ece6d51f91c7ba78eaf9beca9` |
+| 异世界后宫2 | Windows | harem-in-another-world-2-windows-261214.zip | 713165359 | 2026-12-25 | `c4d9bc3ceddbbbc7c8c80b05216cdfb0724a872e27bbaa65a853eae368caaf7a` |
 | 春音Alice＊Gram | 安卓 | haruoto-alice-gram-android-261224.apk | 1210684434 | 2026-12-24 | `8307da3beef370db029909155c4caee9fd4db0ed5a837d6b311fcba49858de14` |
 | 心动问题 | 安卓 | heart-problems-android-250809.apk | 1540516105 | 2026-12-20 | `a18c3d470c78f93e8d9ab023a192689bafb4690891499ef962ef1bc4e823a338` |
 | 心动问题 | Windows | heart-problems-windows-250701.zip | 3480847042 | 2026-12-20 | `58bc1682d19625c7c6a2978d70b7be4a354c871c668b501d1dbd5a350ecbbb7d` |
@@ -191,7 +193,7 @@
 | 混沌之子 | Windows | hundun-zhizi-windows-261116.zip | 905093515 | 2026-12-25 | `b061146e39506431442f81a4f3e03b19a0e0c07408cd3cd8091c07d17591df5f` |
 | 护身术道场 | 安卓 | SelfDefenseDojo-v1.9.12-Android-v6.apk | 941606161 | — | `5143f7baa4b69a1d95fc2a768578e1115f9a7e8f43e2d4011ab1d6fc732e55e8` |
 | 护身术道场 | Windows | SelfDefenseDojo-v1.9.14-CN.zip | 882968682 | — | `864f6f133fec083e005144a8ce04a727227c78a3e0f6439d960ba0198a7218d1` |
-| 不可以！同居生活 | 安卓 | ikenai-dousei-life-android-261226.apk | 1067297662 | 2026-12-26 | `c216b7e3cdaf46c571d9fdc1566a0060d25a90836fddc645ceddf0dd0ab2b6d2` |
+| 不可以！同居生活 | 安卓 | ikenai-dousei-life-android-261229.apk | 1067301758 | 2026-12-29 | `ad4fca2c3a65d16b3f4ba95a3e4d7e8fd63376b2e9c25ba6876eaf9d0fc97cd6` |
 | 不可以！同居生活 | Windows | ikenai-dousei-life-windows-260921.zip | 1207349618 | 2026-12-25 | `5a9e1d209ef67bba4b34545b597f7be331e0d146fa1eac3fdbba50a9112484b1` |
 | 死命必守！ | 安卓 | inochi-ni-kaetemo-android-250701.apk | 1973610153 | 2026-12-15 | `612d95a7157acff7ce67b2695d455caa8ece137a1d91927373016bb9c6fc77a3` |
 | 死命必守！ | Windows | inochi-ni-kaetemo-windows-260726.zip | 1680946139 | 2026-12-21 | `7a794adb0a1869fece4ff41ce17003118fc05f42db098e775a9db4c151bd18dd` |
@@ -343,6 +345,8 @@
 | 野良与皇女与流浪猫之心2 | 安卓 | nora-to-oujo-to-noraneko-heart-2-android-261217.apk | 3246249148 | 2026-12-17 | `c487f95024f3aee517f755aea5f0fcd2c69378f7537459a4b9ea0f8fe6a7acb7` |
 | NTR狂热 | 安卓 | NTRaholic-v5.1.20-Android-v59.apk | 1159931787 | 2026-12-30 | `8103c446b7ec036ab7c4fa33c5dcf2ecda00ef57ed8527f537195f521ea82788` |
 | NTR狂热 | Windows | NTRaholic-v5.1.20-CN-r4.zip | 661446208 | 2026-12-27 | `ee523688cea1ff58c4f627ad407d9125ebfc5a6feb56102d21611d6c3e3a51b0` |
+| NTR猎人：久子的秘密 | 安卓 | NTR-Hunter-v1.4.0-Android.apk | 199003636 | — | `928be85d77b3955d1fc2134133d825d2ef194bcad138ce7d1d4ef59f9edbf471` |
+| NTR猎人：久子的秘密 | Windows | NTR-Hunter-v1.4.0-CN.zip | 630974933 | — | `a7834e9bc31cbd068292b710d61723773ce8cce234d72fc92d05ce65c0aa521a` |
 | NTR传说 | 安卓 | NTRLegend-v1.0.2-Android-v59.apk | 958384081 | 2026-12-30 | `76e70c483e43f688dfd803b7fc68d5caa37270dbdddd68712012f54db055fff9` |
 | NTR传说 | Windows | NTRLegend-v1.0.2-CN.zip | 419674911 | 2026-12-27 | `f8564a33806eac5a81e10d5b584f3ea4e22a1b0287ff47d410c33a51aba2c980` |
 | NTR大师 | 安卓 | NTRMaster-v1.0.7-Android.apk | 1811074567 | 2026-12-31 | `0f0018e3c02878d18c476ba2e3d02ec134592489d0c0ecdad0d38706b5b8e3be` |
@@ -351,7 +355,7 @@
 | NTRRPG～堕落之塔与异种们的狂宴～ | Windows | ntrrpg-windows-261117.zip | 481259341 | 2026-12-24 | `140597d51020ca3d9b0ebbd4bda12fbae7c11e8fa0b9e09d2929f610b3a6348e` |
 | 裸体学院 | 安卓 | nudist-college-android-260725.apk | 3151158600 | 2026-12-24 | `e834a6d2503a072854778c2ca855ca2be1c529fa61221076bfd3d0886a4126ff` |
 | 裸体学院 | Windows | nudist-college-windows-260905.zip | 3148989901 | 2026-12-01 | `4fac89bc04b1f3dffe9fe743ba5ddba0ca755e768706c6e0f2a0f89b7c067dff` |
-| 脏乱房间的公主 | 安卓 | obeya-no-hime-android-261223.apk | 50268018 | 2026-12-23 | `ef0fcfb9ed985f0f02a2ec1a7738b0f29d9eaacad08b22b124d209dcac659111` |
+| 脏乱房间的公主 | 安卓 | obeya-no-hime-android-261229.apk | 50321266 | 2026-12-29 | `a6a44b33cf02ef6ac440e5977271f05b76d3f3fc177cba7f164f4afff4c86933` |
 | 脏乱房间的公主 | Windows | obeya-no-hime-windows-261206.zip | 105117575 | 2026-12-24 | `2e9bed2856eee554f29fce2159b0aeb7d147cbc0dbb58b800f3670121d631814` |
 | 堕落的圣痕：夜行传令 | 安卓 | ochita-seikon-android-261223.apk | 2469797110 | 2026-12-24 | `3bcde5b8acdee6667a635fb5cd05e1ab094ba5a2b2b2eaa3d21c1c978e5fe8fa` |
 | 堕落的圣痕：夜行传令 | Windows | ochita-seikon-windows-260809.zip | 2517687136 | 2026-12-12 | `af6dabca1ae1b75e3b1a59ca05e8b51bfad3fabf3317a5cf692f1e34f33cff72` |
@@ -385,13 +389,15 @@
 | 高塔公主 | Windows | princess-in-the-tower-windows-261226.zip | 2457081639 | 2026-12-26 | `ecfdfda3b80f9922c1d73245377d23eb3e0ae99d1c719f6fd7752bacbcb408cc` |
 | 公主协同效应 | 安卓 | PrincessSynergy-v1.0.33-Android.apk | 1951614896 | — | `7b511f6c5cc6d8d05042a6fe29192c89d41b5e0bebd5cd342edda3943e7d64eb` |
 | 公主协同效应 | Windows | PrincessSynergy-v1.0.33-CN.zip | 1986371596 | — | `8398b3dbebea3cda6804ebd0204ae77b9658aaa4ce5a42639e455dc8e69ea117` |
+| 酒吧娇宠 SS | 安卓 | PUBPET-v1.0.6-S-Android.apk | 749733398 | — | `18de83d7fb7b8e1d95a1c706db3d3acfb3b5659df61a3c4e90b72ea7d5613514` |
+| 酒吧娇宠 SS | Windows | PUBPET-v1.0.6-CN.zip | 678469839 | — | `eaca727156e17a0d3d0acc0bdb535cdfc543614b064c630fcb381c3b6c352a7e` |
 | 与你心相连 | 安卓 | pure-connect-android-261224.apk | 324934805 | 2026-12-24 | `bcd74f7647c42813d72d006220846e1ae1557e1f91c15e76ab5355fe8ae7fd70` |
 | 与你心相连 | Windows | pure-connect-windows-261112.zip | 4313072734 | 2026-12-04 | `667a38e109cd369381a43897cc79cf414f6942a77dd54c4097cd28c53569752e` |
 | 红莲四重奏·纯元素 | 安卓 | pure-elements-android-261224.apk | 1872321252 | 2026-12-24 | `85466871d76f5a848de2fa9dc1cfb73d81a43f0e09628c361802f02b8198cf6f` |
 | 红莲四重奏·纯元素 | Windows | pure-elements-windows-261117.zip | 4616785133 | 2026-12-24 | `96e1788c3d2ebef3ea7bb8af65f505585baeb8c4b228b959d31721783f35952a` |
 | 蜂后：堕落与崛起 | 安卓 | quean-bee-android-261109.apk | 628520521 | 2026-12-01 | `fcb9e689c14645e618adc88dbcc0e4b764177b897af0146f502f8d2490743fb3` |
 | 蜂后：堕落与崛起 | Windows | quean-bee-windows-260904.zip | 636475786 | 2026-12-25 | `6a0f0443d965f2aa6e17673ff4e8b65243ed9710b8426418dce52b95c44be539` |
-| 转生酒馆 | 安卓 | RebirthPub-v1.30-Android.apk | 565917508 | 2026-12-27 | `daefe9b17913749307ed42b651601c8ccebe919b4d6afcf135664eb464032db7` |
+| 转生酒馆 | 安卓 | RebirthPub-v1.30-Android-v61.apk | 565974852 | — | `8555ba9f93119fbf7fc57f7765fd7354ba91a85521e3054b338d2e2fb974ed70` |
 | 转生酒馆 | Windows | RebirthPub-v1.30-CN.zip | 3915605102 | 2026-12-28 | `8832f61e2b686d0951827948ace8593a6d3b104688505be0db1d572f4a248671` |
 | 红樱花馆2 | 安卓 | red-sakura-mansion-2-android-261224.apk | 1416020621 | 2026-12-24 | `50f659425a33bdd9a81f98047c4352abdb66c3669ae9f2df46533e10ecbcfde3` |
 | 红樱花馆2 | Windows | red-sakura-mansion-2-windows-261105.zip | 4367705993 | 2026-12-09 | `44a9c5fa2cbead36e71c174bb4cc1563ee1e279b6587e6498d9ab64bd7f552d5` |

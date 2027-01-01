@@ -793,8 +793,8 @@
    "id": "blacksouls2",
    "name": "黑之魂2 BLACK SOULS II",
    "name_hant": "黑之魂2 BLACK SOULS II",
-   "about": "踏入暗黑童话仙境寻找爱丽丝，在错综地图与强敌战斗中推进多线结局",
-   "about_hant": "踏入暗黑童話仙境尋找愛麗絲，在錯綜地圖與強敵戰鬥中推進多線結局",
+   "about": "以《爱丽丝梦游仙境》为题材的黑暗童话 RPG，在开放式地图里探索不思议之国、击败魔兽收集魂，结局不止一个",
+   "about_hant": "以《愛麗絲夢遊仙境》為題材的黑暗童話 RPG，在開放式地圖裡探索不思議之國、擊敗魔獸收集魂，結局不止一個",
    "original": "BLACKSOULSII ~愛しき貴方へ贈る不思議の国~",
    "part": "角色扮演 RPG",
    "play": [
@@ -1042,11 +1042,11 @@
    "hours": 0,
    "url": "https://huangyouku.com/g/chaos-souls",
    "android": {
-    "file": "chaos-souls-android-261223.apk",
-    "size": 2443314996,
-    "sha256": "b0a9801660430fb2f84a288285ea6417d49c475a54cc5c2a1fad4e2a3e507547",
+    "file": "chaos-souls-android-261229.apk",
+    "size": 2443372340,
+    "sha256": "5d4ae2687994a8ce315086c280e44b570f617548778b9aca69f78ebfaa0e418a",
     "version": "1.10",
-    "scanned": "2026-12-23"
+    "scanned": "2026-12-29"
    },
    "windows": {
     "file": "chaos-souls-windows-260809.zip",
@@ -2846,6 +2846,38 @@
    "online": true
   },
   {
+   "id": "harem-in-another-world-2",
+   "name": "异世界后宫2",
+   "name_hant": "異世界後宮2",
+   "about": "在奇幻帝国接手一间破败酒馆兼冒险者公会：派成员出任务、赚金币、修店面，按天推进剧情与角色事件。",
+   "about_hant": "在奇幻帝國接手一間破敗酒館兼冒險者公會：派成員出任務、賺金幣、修店面，按天推進劇情與角色事件。",
+   "original": "Harem in Another World 2",
+   "part": "经营养成",
+   "play": [
+    "经营店铺城镇",
+    "时间管理",
+    "视觉小说"
+   ],
+   "score": 0,
+   "hours": 0,
+   "url": "https://huangyouku.com/g/harem-in-another-world-2",
+   "android": {
+    "file": "harem-in-another-world-2-android-261229.apk",
+    "size": 595576345,
+    "sha256": "6649f2866a6eba34789017792c5b4b90bfee360ece6d51f91c7ba78eaf9beca9",
+    "version": "v0.13",
+    "scanned": "2026-12-29"
+   },
+   "windows": {
+    "file": "harem-in-another-world-2-windows-261214.zip",
+    "size": 713165359,
+    "sha256": "c4d9bc3ceddbbbc7c8c80b05216cdfb0724a872e27bbaa65a853eae368caaf7a",
+    "version": "v0.13",
+    "scanned": "2026-12-25"
+   },
+   "online": true
+  },
+  {
    "id": "haruoto-alice-gram",
    "name": "春音Alice＊Gram",
    "name_hant": "春音Alice＊Gram",
@@ -3178,11 +3210,11 @@
    "hours": 0,
    "url": "https://huangyouku.com/g/ikenai-dousei-life",
    "android": {
-    "file": "ikenai-dousei-life-android-261226.apk",
-    "size": 1067297662,
-    "sha256": "c216b7e3cdaf46c571d9fdc1566a0060d25a90836fddc645ceddf0dd0ab2b6d2",
+    "file": "ikenai-dousei-life-android-261229.apk",
+    "size": 1067301758,
+    "sha256": "ad4fca2c3a65d16b3f4ba95a3e4d7e8fd63376b2e9c25ba6876eaf9d0fc97cd6",
     "version": "1.1.1",
-    "scanned": "2026-12-26"
+    "scanned": "2026-12-29"
    },
    "windows": {
     "file": "ikenai-dousei-life-windows-260921.zip",
@@ -3443,8 +3475,8 @@
    "id": "jinlinchizhongwu",
    "name": "金鳞岂是池中物",
    "name_hant": "金鱗豈是池中物",
-   "about": "以现代都市与商界风云为背景的长篇中文视觉小说",
-   "about_hant": "以現代都市與商界風雲為背景的長篇中文視覺小說",
+   "about": "赢了三千五百万美金彩票的侯龙涛回到北京，在跨国投资公司的分公司当投资部经理，3D 渲染场景配中文剧情的国产视觉小说",
+   "about_hant": "贏了三千五百萬美金彩票的侯龍濤回到北京，在跨國投資公司的分公司當投資部經理，3D 渲染場景配中文劇情的國產視覺小說",
    "original": "",
    "part": "剧情冒险",
    "play": [
@@ -4014,8 +4046,8 @@
    "id": "kimitokanojo",
    "name": "君与彼女与彼女之恋",
    "name_hant": "君與彼女與彼女之戀",
-   "about": "围绕青梅竹马曾根美雪与电波少女向日葵展开的校园悬疑恋爱视觉小说",
-   "about_hant": "圍繞青梅竹馬曾根美雪與電波少女向日葵展開的校園懸疑戀愛視覺小說",
+   "about": "围绕青梅竹马曾根美雪与电波少女向日葵展开的校园恋爱视觉小说，三人关系渐渐紧张，要做无法重来的抉择",
+   "about_hant": "圍繞青梅竹馬曾根美雪與電波少女向日葵展開的校園戀愛視覺小說，三人關係漸漸緊張，要做無法重來的抉擇",
    "original": "君と彼女と彼女の恋。",
    "part": "剧情冒险",
    "play": [
@@ -5805,6 +5837,39 @@
    "online": false
   },
   {
+   "id": "ntrhunter",
+   "name": "NTR猎人：久子的秘密",
+   "name_hant": "NTR獵人：久子的秘密",
+   "about": "扮演讨债人在城镇收债、钓鱼并追查多重结局的像素角色扮演与模拟游戏",
+   "about_hant": "扮演討債人在城鎮收債、釣魚並追查多重結局的像素角色扮演與模擬遊戲",
+   "original": "NTR Hunter",
+   "part": "自由日程沙盒",
+   "play": [
+    "自由日程沙盒",
+    "时间管理",
+    "小游戏合集",
+    "换装"
+   ],
+   "score": 0,
+   "hours": 0,
+   "url": "https://huangyouku.com/g/ntrhunter",
+   "android": {
+    "file": "NTR-Hunter-v1.4.0-Android.apk",
+    "size": 199003636,
+    "sha256": "928be85d77b3955d1fc2134133d825d2ef194bcad138ce7d1d4ef59f9edbf471",
+    "version": "v1.4.0",
+    "scanned": ""
+   },
+   "windows": {
+    "file": "NTR-Hunter-v1.4.0-CN.zip",
+    "size": 630974933,
+    "sha256": "a7834e9bc31cbd068292b710d61723773ce8cce234d72fc92d05ce65c0aa521a",
+    "version": "v1.4.0",
+    "scanned": ""
+   },
+   "online": true
+  },
+  {
    "id": "ntrlegend",
    "name": "NTR传说",
    "name_hant": "NTR傳說",
@@ -5945,11 +6010,11 @@
    "hours": 0,
    "url": "https://huangyouku.com/g/obeya-no-hime",
    "android": {
-    "file": "obeya-no-hime-android-261223.apk",
-    "size": 50268018,
-    "sha256": "ef0fcfb9ed985f0f02a2ec1a7738b0f29d9eaacad08b22b124d209dcac659111",
+    "file": "obeya-no-hime-android-261229.apk",
+    "size": 50321266,
+    "sha256": "a6a44b33cf02ef6ac440e5977271f05b76d3f3fc177cba7f164f4afff4c86933",
     "version": "",
-    "scanned": "2026-12-23"
+    "scanned": "2026-12-29"
    },
    "windows": {
     "file": "obeya-no-hime-windows-261206.zip",
@@ -6526,6 +6591,38 @@
    "online": true
   },
   {
+   "id": "pubpet",
+   "name": "酒吧娇宠 SS",
+   "name_hant": "酒吧嬌寵 SS",
+   "about": "深夜酒馆里的 21 点牌局与调酒小游戏，购置道具经营筹码并与三位角色推进剧情",
+   "about_hant": "深夜酒館裡的 21 點牌局與調酒小遊戲，購置道具經營籌碼並與三位角色推進劇情",
+   "original": "PUBPET",
+   "part": "动作和其他",
+   "play": [
+    "赌博扑克麻将",
+    "卡牌对战"
+   ],
+   "score": 0,
+   "hours": 0,
+   "url": "https://huangyouku.com/g/pubpet",
+   "android": {
+    "file": "PUBPET-v1.0.6-S-Android.apk",
+    "size": 749733398,
+    "sha256": "18de83d7fb7b8e1d95a1c706db3d3acfb3b5659df61a3c4e90b72ea7d5613514",
+    "version": "v1.0.6-S",
+    "scanned": "",
+    "first_run": "仅支持 64 位安卓 7.0 及以上，安装前手机先留 2 GB 空间"
+   },
+   "windows": {
+    "file": "PUBPET-v1.0.6-CN.zip",
+    "size": 678469839,
+    "sha256": "eaca727156e17a0d3d0acc0bdb535cdfc543614b064c630fcb381c3b6c352a7e",
+    "version": "v1.0.6",
+    "scanned": ""
+   },
+   "online": false
+  },
+  {
    "id": "pure-connect",
    "name": "与你心相连",
    "name_hant": "與你心相連",
@@ -6637,11 +6734,11 @@
    "hours": 0,
    "url": "https://huangyouku.com/g/rebirthpub",
    "android": {
-    "file": "RebirthPub-v1.30-Android.apk",
-    "size": 565917508,
-    "sha256": "daefe9b17913749307ed42b651601c8ccebe919b4d6afcf135664eb464032db7",
+    "file": "RebirthPub-v1.30-Android-v61.apk",
+    "size": 565974852,
+    "sha256": "8555ba9f93119fbf7fc57f7765fd7354ba91a85521e3054b338d2e2fb974ed70",
     "version": "v1.30 官中",
-    "scanned": "2026-12-27",
+    "scanned": "",
     "first_run": "首次打开要联网拉取约 3.7 GB 游戏数据并解压，请连 Wi-Fi，手机先留 20 GB 空间"
    },
    "windows": {
@@ -7483,8 +7580,8 @@
    "id": "shetuanxuejie",
    "name": "社团学姐",
    "name_hant": "社團學姐",
-   "about": "大学社团里与多位学姐和伙伴相处推进多线故事的校园视觉小说",
-   "about_hant": "大學社團裡與多位學姐和夥伴相處推進多線故事的校園視覺小說",
+   "about": "大学新生李毅杰误入满是性格各异女生的 P&M 戏剧社，面对接连不断的校园风波与日常抉择",
+   "about_hant": "大學新生李毅傑誤入滿是性格各異女生的 P&M 戲劇社，面對接連不斷的校園風波與日常抉擇",
    "original": "Drama Queens",
    "part": "自由日程沙盒",
    "play": [
@@ -8183,8 +8280,8 @@
    "id": "taffytales",
    "name": "太妃物语",
    "name_hant": "太妃物語",
-   "about": "扮演归乡青年在小镇各处探索、打工并触发多线分支故事的重制版视觉小说",
-   "about_hant": "扮演歸鄉青年在小鎮各處探索、打工並觸發多線分支故事的重製版視覺小說",
+   "about": "有两面性格的主角在太妃糖镇各处和居民对话、做决定，推进主线与可选路线的 2D 小镇视觉小说第一季重制版",
+   "about_hant": "有兩面性格的主角在太妃糖鎮各處和居民對話、做決定，推進主線與可選路線的 2D 小鎮視覺小說第一季重製版",
    "original": "Taffy Tales",
    "part": "自由日程沙盒",
    "play": [
@@ -8200,7 +8297,8 @@
     "size": 1577836293,
     "sha256": "64e06708658b35cb0bdd82a5bdef61e8f128e5058cd9fe3b27c010b9444357a3",
     "version": "S1 Redux",
-    "scanned": "2026-12-30"
+    "scanned": "2026-12-30",
+    "first_run": "第一次打开默认是英文界面：在主菜单 Settings 的 Language 栏把 UI language 和 Text language 都切成中文"
    },
    "windows": {
     "file": "Taffy-Tales-S1-Redux-CN.zip",
@@ -9709,6 +9807,55 @@
  "changes": [
   [
    "2027-01-01",
+   "pubpet",
+   "酒吧娇宠 SS",
+   "酒吧嬌寵 SS",
+   "新增"
+  ],
+  [
+   "2027-01-01",
+   "obeya-no-hime",
+   "脏乱房间的公主",
+   "髒亂房間的公主",
+   "换了安卓包"
+  ],
+  [
+   "2027-01-01",
+   "rebirthpub",
+   "转生酒馆",
+   "轉生酒館",
+   "换了安卓包"
+  ],
+  [
+   "2027-01-01",
+   "chaos-souls",
+   "混沌之魂",
+   "混沌之魂",
+   "换了安卓包"
+  ],
+  [
+   "2027-01-01",
+   "ikenai-dousei-life",
+   "不可以！同居生活",
+   "不可以！同居生活",
+   "换了安卓包"
+  ],
+  [
+   "2027-01-01",
+   "ntrhunter",
+   "NTR猎人：久子的秘密",
+   "NTR獵人：久子的秘密",
+   "新增"
+  ],
+  [
+   "2027-01-01",
+   "harem-in-another-world-2",
+   "异世界后宫2",
+   "異世界後宮2",
+   "新增"
+  ],
+  [
+   "2027-01-01",
    "hushenshudaochang",
    "护身术道场",
    "護身術道場",
@@ -9936,55 +10083,6 @@
    "banyaorenshaonv",
    "半妖忍少女",
    "半妖忍少女",
-   "换了安卓包"
-  ],
-  [
-   "2026-12-31",
-   "daojianjianghulu",
-   "刀剑江湖路",
-   "刀劍江湖路",
-   "新增"
-  ],
-  [
-   "2026-12-31",
-   "saileika",
-   "为了不被发现穿着裸大衣的塞雷卡",
-   "為了不被發現穿著裸大衣的塞雷卡",
-   "换了安卓包"
-  ],
-  [
-   "2026-12-31",
-   "gebitaitai2",
-   "隔壁太太今天也独自一人 2",
-   "隔壁太太今天也獨自一人 2",
-   "新增"
-  ],
-  [
-   "2026-12-31",
-   "lianghuajiang",
-   "凉花酱的烦恼",
-   "涼花醬的煩惱",
-   "换了安卓包"
-  ],
-  [
-   "2026-12-31",
-   "beideyuchang",
-   "背德浴场",
-   "背德浴場",
-   "换了安卓包"
-  ],
-  [
-   "2026-12-31",
-   "monstergirlquest",
-   "勇者大战魔物娘",
-   "勇者大戰魔物娘",
-   "换了电脑版"
-  ],
-  [
-   "2026-12-31",
-   "daxiakuangxiangqu",
-   "大侠狂想曲",
-   "大俠狂想曲",
    "换了安卓包"
   ]
  ]
