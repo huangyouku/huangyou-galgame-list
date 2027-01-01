@@ -8,7 +8,7 @@ Android 直裝 **329** 款，電腦版 **243** 款，蘋果手機能線上玩 **
 
 [简体中文](README.md) · [每個檔案的雜湊值](CHECKSUMS.md) · [整份資料](games.json) · 維護：[黃油庫](https://huangyouku.com/zh-hant/)
 
-分開看：[RPG Maker 漢化Android版](docs/rpgmaker-android.md) · [Ren'Py 漢化Android版](docs/renpy-android.md) · [Galgame 中文版下載](docs/galgame-android.md) · [蘋果手機網頁線上玩](docs/iphone-online.md) · [500 MB 以內的小體積](docs/small-apk.md)
+分開看：[RPG Maker 漢化Android版](docs/rpgmaker-android.md) · [Ren'Py 漢化Android版](docs/renpy-android.md) · [Galgame 中文版下載](docs/galgame-android.md) · [蘋果手機網頁線上玩](docs/iphone-online.md) · [500 MB 以內的小體積](docs/small-apk.md) · [Android模擬器怎麼選](docs/android-emulator.md)
 
 ## 目錄
 
