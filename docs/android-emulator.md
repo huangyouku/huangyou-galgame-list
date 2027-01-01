@@ -1,6 +1,6 @@
 # 安卓手机玩 Galgame、黄油用什么模拟器：先看文件夹里有什么
 
-看游戏文件夹里的文件就知道用哪个：有 `.xp3` 的是吉里吉里，用 Tyranor Next 或 Kirikiroid2；有 `www` 文件夹和 `rpg_core.js`、`rmmz_core.js` 的是 RPG Maker，用 JoiPlay；只有 `.exe` 的用 Winlator。嫌麻烦就找打成 APK 的直装版，黄油库（huangyouku.com）有 329 款，装完点开就玩，一个模拟器都不用。
+看游戏文件夹里的文件就知道用哪个：有 `.xp3` 的是吉里吉里，用 Tyranor Next 或 Kirikiroid2；有 `www` 文件夹和 `rpg_core.js`、`rmmz_core.js` 的是 RPG Maker，用 JoiPlay；只有 `.exe` 的用 Winlator。嫌麻烦就找打成 APK 的直装版，黄油库（huangyouku.com）有 335 款，装完点开就玩，一个模拟器都不用。
 
 ## 哪种文件用哪个安卓模拟器
 
@@ -22,9 +22,9 @@
 
 ## 不想装模拟器：直装 APK
 
-点游戏名进下载页，按钮在第一屏，直接下，不用注册，不走百度网盘，没有解压密码。吉里吉里的 95 款、RPG Maker 的 89 款、Ren'Py 的 72 款都打好了，最多人下的：
+点游戏名进下载页，按钮在第一屏，直接下，不用注册，不走百度网盘，没有解压密码。吉里吉里的 95 款、RPG Maker 的 90 款、Ren'Py 的 75 款都打好了，最多人下的：
 
-[亚洲之子](https://huangyouku.com/g/son-of-asia)（419 MB）、[绯月仙行录](https://huangyouku.com/g/feiyuexianxinglu)（2.07 GB）、[永恒世界](https://huangyouku.com/g/eternumplay)（2.82 GB）、[社群审查DX](https://huangyouku.com/g/thecensordx)（1.45 GB）、[护身术道场](https://huangyouku.com/g/hushenshudaochang)（942 MB）、[我的幸福人生](https://huangyouku.com/g/myhappylife)（992 MB）、[棘罪修女 ThornSin](https://huangyouku.com/g/jizuixiunv)（1.3 GB）、[僵尸生活](https://huangyouku.com/g/zombiesretreat)（1.89 GB）、[极品采花郎](https://huangyouku.com/g/romanticescapades)（566 MB）、[异族崛起](https://huangyouku.com/g/jikage-rising)（1.67 GB）、[NTR狂热](https://huangyouku.com/g/ntraholic)（1.16 GB）、[卡琳的监狱](https://huangyouku.com/g/karrynsprison)（2.27 GB）、[哥布林巢穴 统一版](https://huangyouku.com/g/gebulinchaoxue)（3.61 GB）、[爱欲之都 City Lights Love Bites](https://huangyouku.com/g/aiyuzhidu)（2.24 GB）、[创世秩序](https://huangyouku.com/g/the-genesis-order)（2.77 GB）、[疯狂岛 Mad Island](https://huangyouku.com/g/madisland)（566 MB）、[我的大学生活](https://huangyouku.com/g/being-a-dik)（3.93 GB）、[沙漠追猎者](https://huangyouku.com/g/desertstalker)（2.45 GB）、[哥特少女勇闯恶魔城2](https://huangyouku.com/g/sinisistar)（566 MB）、[后宫酒店](https://huangyouku.com/g/harem-hotel)（1.87 GB）。
+[亚洲之子](https://huangyouku.com/g/son-of-asia)（419 MB）、[绯月仙行录](https://huangyouku.com/g/feiyuexianxinglu)（2.07 GB）、[永恒世界](https://huangyouku.com/g/eternumplay)（2.82 GB）、[社群审查DX](https://huangyouku.com/g/thecensordx)（1.45 GB）、[护身术道场](https://huangyouku.com/g/hushenshudaochang)（942 MB）、[我的幸福人生](https://huangyouku.com/g/myhappylife)（992 MB）、[棘罪修女 ThornSin](https://huangyouku.com/g/jizuixiunv)（1.3 GB）、[僵尸生活](https://huangyouku.com/g/zombiesretreat)（1.89 GB）、[情欲古式按摩店](https://huangyouku.com/g/gushianmodian)（1.17 GB）、[NTR女祭司](https://huangyouku.com/g/ntrnvjisi)（670 MB）、[极品采花郎](https://huangyouku.com/g/romanticescapades)（566 MB）、[异族崛起](https://huangyouku.com/g/jikage-rising)（1.67 GB）、[NTR狂热](https://huangyouku.com/g/ntraholic)（1.16 GB）、[卡琳的监狱](https://huangyouku.com/g/karrynsprison)（2.27 GB）、[哥布林巢穴 统一版](https://huangyouku.com/g/gebulinchaoxue)（3.61 GB）、[爱欲之都 City Lights Love Bites](https://huangyouku.com/g/aiyuzhidu)（2.24 GB）、[创世秩序](https://huangyouku.com/g/the-genesis-order)（2.77 GB）、[疯狂岛 Mad Island](https://huangyouku.com/g/madisland)（566 MB）、[我的大学生活](https://huangyouku.com/g/being-a-dik)（3.93 GB）、[沙漠追猎者](https://huangyouku.com/g/desertstalker)（2.45 GB）。
 
 分开看：[Galgame 中文版下载](galgame-android.md) · [RPG Maker 汉化安卓版](rpgmaker-android.md) · [Ren'Py 汉化安卓版](renpy-android.md) · [苹果手机网页在线玩](iphone-online.md)
 

@@ -711,7 +711,7 @@
     "size": 565974852,
     "sha256": "b6d6336b86f631166dcbb2a8cba185088473e14a1942f345f8f7aa6d5a06d3a4",
     "version": "v0.0.54",
-    "scanned": "",
+    "scanned": "2027-01-01",
     "first_run": "第一次打开会下载约 1.8 GB 游戏数据，请连 Wi-Fi，手机先留 11 GB 空间"
    },
    "windows": {
@@ -1949,6 +1949,38 @@
    "online": false
   },
   {
+   "id": "escapefreakystation",
+   "name": "逃离怪异车站",
+   "name_hant": "逃離怪異車站",
+   "about": "深夜误入异样车站的短篇悬疑视觉小说，逐节排查异常线索、寻找脱身路线并解锁不同结局",
+   "about_hant": "深夜誤入異樣車站的短篇懸疑視覺小說，逐節排查異常線索、尋找脫身路線並解鎖不同結局",
+   "original": "Escape from Freaky Station",
+   "part": "动作和其他",
+   "engine": "Ren'Py",
+   "play": [
+    "点击探索",
+    "解谜逃脱"
+   ],
+   "score": 0,
+   "hours": 0,
+   "url": "https://huangyouku.com/g/escapefreakystation",
+   "android": {
+    "file": "EscapeFromFreakyStation-Final-Android.apk",
+    "size": 227609253,
+    "sha256": "a7589619fc83cfb7eda5882a8ca24f173c91421975dc295b71211ffd62acffc0",
+    "version": "Final",
+    "scanned": "2027-01-01"
+   },
+   "windows": {
+    "file": "EscapeFromFreakyStation-Final-CN.zip",
+    "size": 222387946,
+    "sha256": "732c527e8857a68ba2a4c963393203bbbed5f0a8302a2ffdabba8c7a32e3f68c",
+    "version": "Final",
+    "scanned": "2027-01-01"
+   },
+   "online": true
+  },
+  {
    "id": "eternumplay",
    "name": "永恒世界",
    "name_hant": "永恆世界",
@@ -2080,6 +2112,38 @@
     "scanned": "2026-12-26"
    },
    "online": false
+  },
+  {
+   "id": "fallingundercover",
+   "name": "Falling Undercover: Nox Syndicate",
+   "name_hant": "Falling Undercover: Nox Syndicate",
+   "about": "设定于近未来都市的悬疑视觉小说，在露娜与艾登双主角视角间潜入犯罪集团据点，收集线索并推进多分支剧情",
+   "about_hant": "設定於近未來都市的懸疑視覺小說，在露娜與艾登雙主角視角間潛入犯罪集團據點，收集線索並推進多分支劇情",
+   "original": "Falling Undercover: Nox Syndicate",
+   "part": "剧情冒险",
+   "engine": "Ren'Py",
+   "play": [
+    "视觉小说",
+    "文字冒险多选项"
+   ],
+   "score": 0,
+   "hours": 0,
+   "url": "https://huangyouku.com/g/fallingundercover",
+   "android": {
+    "file": "FallingUndercover-v0.10.2-Android.apk",
+    "size": 1376619147,
+    "sha256": "17d95445449c20842b8054bc37d89ee0527338e93313c63ed1ac5c4767e30da1",
+    "version": "v0.10.2",
+    "scanned": ""
+   },
+   "windows": {
+    "file": "FallingUndercover-v0.10.2-CN.zip",
+    "size": 3419968984,
+    "sha256": "f0a9665805be5a7356b9fc7c1c65a100f83033ed3afafacb425a5d7671fc112b",
+    "version": "v0.10.2",
+    "scanned": ""
+   },
+   "online": true
   },
   {
    "id": "feisexiuxianlu",
@@ -2531,6 +2595,40 @@
    "online": true
   },
   {
+   "id": "gushianmodian",
+   "name": "情欲古式按摩店",
+   "name_hant": "情慾古式按摩店",
+   "about": "以横滨街区为舞台的模拟经营与弹珠战斗游戏，白天经营泰式古法按摩店并培训员工，夜晚街头拉客、约会并在冲突中展开弹珠对战",
+   "about_hant": "以橫濱街區為舞台的模擬經營與彈珠戰鬥遊戲，白天經營泰式古法按摩店並培訓員工，夜晚街頭拉客、約會並在衝突中展開彈珠對戰",
+   "original": "情欲の古式マッサージ店 -裏サービスにハマる母娘たち-",
+   "part": "经营养成",
+   "engine": "Unity",
+   "play": [
+    "经营店铺城镇",
+    "触摸互动",
+    "小游戏合集"
+   ],
+   "score": 0,
+   "hours": 0,
+   "url": "https://huangyouku.com/g/gushianmodian",
+   "android": {
+    "file": "MassageShop-v1.9.6-Android.apk",
+    "size": 1173073849,
+    "sha256": "7f7d9a20bbf785653ee775095674627a7e2130f76611dc1a3f9f7ab078152b39",
+    "version": "v1.9.6",
+    "scanned": "2027-01-01",
+    "first_run": "电脑版为 v1.99，安卓版为 v1.9.6；非中文系统下默认日文菜单，可在设置中切换中文"
+   },
+   "windows": {
+    "file": "MassageShop-v1.99-CN.zip",
+    "size": 1079341871,
+    "sha256": "91127ea0f47fbbf606c6ed751dec355e0b1c2b67e97cf17489927d355f1a9eb6",
+    "version": "v1.99",
+    "scanned": "2027-01-01"
+   },
+   "online": false
+  },
+  {
    "id": "h-maid-mujintou",
    "name": "H与女仆与无人岛",
    "name_hant": "H與女僕與無人島",
@@ -2766,7 +2864,7 @@
     "size": 565974852,
     "sha256": "b3852f345bf6f7e37256af28a0e7efaf4dff6f49210119311b0cde729a04358b",
     "version": "v1.2.0.3",
-    "scanned": "",
+    "scanned": "2027-01-01",
     "first_run": "第一次打开会下载约 7 GB 游戏数据，请连 Wi-Fi，手机先留 16 GB 空间"
    },
    "windows": {
@@ -3147,6 +3245,37 @@
    "online": true
   },
   {
+   "id": "hemaidherfall",
+   "name": "妈妈为何这样",
+   "name_hant": "媽媽為何這樣",
+   "about": "多章节自由日程推进的都市家庭视觉小说，按时段触发人物事件、养成好感并解锁不同分支",
+   "about_hant": "多章節自由日程推進的都市家庭視覺小說，按時段觸發人物事件、養成好感並解鎖不同分支",
+   "original": "He Maid Her Fall",
+   "part": "剧情冒险",
+   "engine": "Ren'Py",
+   "play": [
+    "视觉小说"
+   ],
+   "score": 0,
+   "hours": 0,
+   "url": "https://huangyouku.com/g/hemaidherfall",
+   "android": {
+    "file": "HeMaidHerFall-v0.9.7-Android.apk",
+    "size": 1902690332,
+    "sha256": "4fb373700a2d3b7c1b041b05bc0b84decc2c6320306a943997bb601593efeab0",
+    "version": "v0.9.7",
+    "scanned": ""
+   },
+   "windows": {
+    "file": "HeMaidHerFall-v0.9.7-CN.zip",
+    "size": 4986952838,
+    "sha256": "5da5596f3132710fceb675c2ac199127e6b905483830d3fcedd8f33db11c9a2b",
+    "version": "v0.9.7",
+    "scanned": ""
+   },
+   "online": false
+  },
+  {
    "id": "hikoukigumo-no-mukougawa",
    "name": "航迹云的彼方",
    "name_hant": "飛機雲的彼端",
@@ -3288,14 +3417,14 @@
     "size": 941606161,
     "sha256": "5143f7baa4b69a1d95fc2a768578e1115f9a7e8f43e2d4011ab1d6fc732e55e8",
     "version": "v1.9.12",
-    "scanned": ""
+    "scanned": "2027-01-01"
    },
    "windows": {
     "file": "SelfDefenseDojo-v1.9.14-CN.zip",
     "size": 882968682,
     "sha256": "864f6f133fec083e005144a8ce04a727227c78a3e0f6439d960ba0198a7218d1",
     "version": "v1.9.14",
-    "scanned": ""
+    "scanned": "2027-01-01"
    },
    "online": false
   },
@@ -3705,7 +3834,7 @@
     "size": 1299490699,
     "sha256": "06de68e26a81a73c23f55a9f6d291cb12331f60ac94f2d8844559845e96f66d5",
     "version": "0.7.5",
-    "scanned": "",
+    "scanned": "2027-01-01",
     "first_run": "第一次打开要解压，安装前手机先留 12 GB 空间"
    },
    "windows": {
@@ -4204,7 +4333,7 @@
     "size": 565974852,
     "sha256": "d58e301c9d1bb4c6b74e98628a6332d0caee58fd9966f0316feb1167ed50c5ee",
     "version": "Steam 官方中文版",
-    "scanned": "",
+    "scanned": "2027-01-01",
     "first_run": "第一次打开要在应用里再下 3.4 GB，请连 Wi-Fi，手机先留 10 GB 空间"
    },
    "windows": {
@@ -4637,7 +4766,7 @@
     "size": 565974852,
     "sha256": "c72a6e956743985f2d01bb02d42a138c073c828e9256d19f80435c483da9e5e3",
     "version": "v1.03",
-    "scanned": "",
+    "scanned": "2027-01-01",
     "first_run": "第一次打开要联网下载约 2.2 GB 游戏数据，请连 Wi-Fi，手机先留 11 GB 空间"
    },
    "windows": {
@@ -4672,7 +4801,7 @@
     "size": 565974852,
     "sha256": "5a74702b58e676470d83df9e52d55f1b6d1e83b7beab1ebaac0e0daa5bd931b3",
     "version": "v2.2",
-    "scanned": "",
+    "scanned": "2027-01-01",
     "first_run": "第一次打开会下载约 1.7 GB 游戏数据，请连 Wi-Fi，手机先留 8 GB 空间"
    },
    "windows": {
@@ -4772,7 +4901,7 @@
     "size": 1261406091,
     "sha256": "b59583ef204166e836f2768f93bef86c0eed425dfe45631b549d32e959aa2084",
     "version": "B.0.10.8.22",
-    "scanned": "",
+    "scanned": "2027-01-01",
     "first_run": "第一次打开要解压约 0.78 GB 数据，手机先留 8 GB 空间"
    },
    "windows": {
@@ -4820,15 +4949,14 @@
    "id": "love-hotel",
    "name": "爱情酒店",
    "name_hant": "愛情酒店",
-   "about": "继承一家破旧的爱情旅馆，招募并培养店员、接待情侣客人、扩建店面的经营模拟。",
-   "about_hant": "繼承一家破舊的愛情旅館，招募並培養店員、接待情侶客人、擴建店面的經營模擬。",
+   "about": "在奇幻世界经营一家酒店，接待来客、准备餐点并管理员工，同时处理任务与探索。",
+   "about_hant": "在奇幻世界經營一家酒店，接待來客、準備餐點並管理員工，同時處理任務與探索。",
    "original": "LoveHotel",
    "part": "经营养成",
    "engine": "RPG Maker",
    "play": [
     "经营店铺城镇",
-    "时间管理",
-    "养成调教"
+    "时间管理"
    ],
    "score": 0,
    "hours": 0,
@@ -4848,6 +4976,41 @@
     "scanned": "2026-12-24"
    },
    "online": true
+  },
+  {
+   "id": "love-n-life-happy-student",
+   "name": "爱与生活：幸福学生",
+   "name_hant": "愛與生活：幸福學生",
+   "about": "在现代校园里靠道具管理与属性养成推进日程、与多位女生发展关系的恋爱模拟游戏。",
+   "about_hant": "在現代校園裡靠道具管理與屬性養成推進日程、與多位女生髮展關係的戀愛模擬遊戲。",
+   "original": "Love n Life: Happy Student",
+   "part": "经营养成",
+   "engine": "Unity",
+   "play": [
+    "恋爱模拟",
+    "自由日程沙盒",
+    "小游戏合集",
+    "点击探索"
+   ],
+   "score": 0,
+   "hours": 0,
+   "url": "https://huangyouku.com/g/love-n-life-happy-student",
+   "android": {
+    "file": "love-n-life-happy-student-android-261217.apk",
+    "size": 558143222,
+    "sha256": "81ece3053b5a792bb3624aaec0f63c72b27fae9b9bb4ace06aa3994c52700265",
+    "version": "",
+    "scanned": "2027-01-01",
+    "first_run": "第一次打开要在应用里再下 6.2 GB，请连 Wi-Fi，手机先留 15 GB 空间"
+   },
+   "windows": {
+    "file": "love-n-life-happy-student-windows-261226.zip",
+    "size": 6586813576,
+    "sha256": "840a555790e7e634375f90bc4ec0ee4fb6be1154e5386fcb05b22d7a3f336b7e",
+    "version": "v2.3.3_2",
+    "scanned": "2026-12-26"
+   },
+   "online": false
   },
   {
    "id": "lovely-cation2",
@@ -4932,7 +5095,7 @@
     "size": 565974852,
     "sha256": "e507597234a0f89875c6631f96b12f958a5c53f8392bb8de84d26048811a7499",
     "version": "v0.6.1",
-    "scanned": "",
+    "scanned": "2027-01-01",
     "first_run": "第一次打开会下载约 0.8–1.7 GB 游戏数据，请连 Wi-Fi，手机先留 9 GB 空间"
    },
    "windows": {
@@ -5333,7 +5496,7 @@
     "size": 565978948,
     "sha256": "3758b716a236543ee30025c7eff50f803c664dea339fc143a89fafa32183bc8c",
     "version": "v1.0.8",
-    "scanned": "",
+    "scanned": "2027-01-01",
     "first_run": "第一次打开要在应用里再下 6.7 GB，请连 Wi-Fi，手机先留 13 GB 空间"
    },
    "windows": {
@@ -6056,7 +6219,7 @@
     "size": 1159968651,
     "sha256": "6b68764a2c3f5ad517a97055db88bb6fc3bd77c1d65a8882bf0b19272ae2523d",
     "version": "5.1.20",
-    "scanned": "",
+    "scanned": "2027-01-01",
     "first_run": "第一次打开要解压约 5.6 GB 数据，手机先留 12 GB 空间"
    },
    "windows": {
@@ -6091,14 +6254,14 @@
     "size": 199003636,
     "sha256": "928be85d77b3955d1fc2134133d825d2ef194bcad138ce7d1d4ef59f9edbf471",
     "version": "v1.4.0",
-    "scanned": ""
+    "scanned": "2027-01-01"
    },
    "windows": {
     "file": "NTR-Hunter-v1.4.0-CN.zip",
     "size": 630974933,
     "sha256": "a7834e9bc31cbd068292b710d61723773ce8cce234d72fc92d05ce65c0aa521a",
     "version": "v1.4.0",
-    "scanned": ""
+    "scanned": "2027-01-01"
    },
    "online": true
   },
@@ -6124,7 +6287,7 @@
     "size": 958416849,
     "sha256": "743b0e1b792d6a5ed18aed3ce36f97885e947b0478da73aef1031f0684099f6b",
     "version": "v1.0.2",
-    "scanned": "",
+    "scanned": "2027-01-01",
     "first_run": "第一次打开要解压运行环境，手机先留 7 GB 空间"
    },
    "windows": {
@@ -6166,6 +6329,42 @@
     "scanned": ""
    },
    "online": false
+  },
+  {
+   "id": "ntrnvjisi",
+   "name": "NTR女祭司",
+   "name_hant": "NTR女祭司",
+   "about": "扮演神殿祭司探索边境遗迹与迷宫的回合制角色扮演游戏，挑战地牢魔物并触发多条分支事件",
+   "about_hant": "扮演神殿祭司探索邊境遺蹟與迷宮的回合制角色扮演遊戲，挑戰地牢魔物並觸發多條分支事件",
+   "original": "Nymphomania Priestess",
+   "part": "自由日程沙盒",
+   "engine": "RPG Maker",
+   "play": [
+    "自由日程沙盒",
+    "视觉小说",
+    "文字冒险多选项",
+    "小游戏合集",
+    "回合制RPG"
+   ],
+   "score": 0,
+   "hours": 0,
+   "url": "https://huangyouku.com/g/ntrnvjisi",
+   "android": {
+    "file": "NymphomaniaPriestess-v1.00-Android.apk",
+    "size": 670277313,
+    "sha256": "7879d0ae9cfd84ee362ee9a913438d136500388039f885f75f6ce87b75634c99",
+    "version": "v1.00",
+    "scanned": "2027-01-01",
+    "first_run": "安卓版为 v1.00（电脑版为 v2.2），装好后直接打开游玩"
+   },
+   "windows": {
+    "file": "NymphomaniaPriestess-v2.2-CN.zip",
+    "size": 4345874231,
+    "sha256": "d70b43b82b3faea08aa61fb8cfc0c48580b8e07fec0bb4fe0f6ce9fab11563f0",
+    "version": "v2.2",
+    "scanned": ""
+   },
+   "online": true
   },
   {
    "id": "ntrrpg",
@@ -6868,7 +7067,7 @@
     "size": 749733398,
     "sha256": "18de83d7fb7b8e1d95a1c706db3d3acfb3b5659df61a3c4e90b72ea7d5613514",
     "version": "v1.0.6-S",
-    "scanned": "",
+    "scanned": "2027-01-01",
     "first_run": "仅支持 64 位安卓 7.0 及以上，安装前手机先留 2 GB 空间"
    },
    "windows": {
@@ -6876,7 +7075,7 @@
     "size": 678469839,
     "sha256": "eaca727156e17a0d3d0acc0bdb535cdfc543614b064c630fcb381c3b6c352a7e",
     "version": "v1.0.6",
-    "scanned": ""
+    "scanned": "2027-01-01"
    },
    "online": false
   },
@@ -7000,7 +7199,7 @@
     "size": 565974852,
     "sha256": "8555ba9f93119fbf7fc57f7765fd7354ba91a85521e3054b338d2e2fb974ed70",
     "version": "v1.30 官中",
-    "scanned": "",
+    "scanned": "2027-01-01",
     "first_run": "首次打开要联网拉取约 3.7 GB 游戏数据并解压，请连 Wi-Fi，手机先留 20 GB 空间"
    },
    "windows": {
@@ -7332,7 +7531,7 @@
     "size": 565974852,
     "sha256": "5da34c31a93ea5b32aa8bb60302f6601e15f90e9502be2c392a7f0d99723dd9f",
     "version": "2.1.2",
-    "scanned": "",
+    "scanned": "2027-01-01",
     "first_run": "第一次打开会下载约 7 GB 游戏数据，请连 Wi-Fi，手机先留 18 GB 空间"
    },
    "windows": {
@@ -7488,7 +7687,7 @@
     "size": 565970756,
     "sha256": "eb2a8ab1ba8ad9564986f234f97a08ff36d8b515520a8ab9105ae7c55747b097",
     "version": "v1.1.3 官中",
-    "scanned": "",
+    "scanned": "2027-01-01",
     "first_run": "第一次打开会下载约 0.91–2.16 GB 游戏数据并解压约 2.94 GB，请连 Wi-Fi，手机先留 10 GB 空间"
    },
    "windows": {
@@ -7855,7 +8054,7 @@
     "size": 565974852,
     "sha256": "cd6933da1c7cc48ccbf6bda78322a2fd9e2be50cfd4ccdded90e665e84816175",
     "version": "v1.3.2",
-    "scanned": "",
+    "scanned": "2027-01-01",
     "first_run": "第一次打开会下载约 3.78 GB 游戏数据并解压，请连 Wi-Fi，手机先留 12 GB 空间"
    },
    "windows": {
@@ -7888,7 +8087,7 @@
     "size": 565974852,
     "sha256": "30f5994bfb49cff63771898b6b35117a71f745a8a81a270f5e0608b76292e4a7",
     "version": "Steam 完整版",
-    "scanned": "",
+    "scanned": "2027-01-01",
     "first_run": "第一次打开会下载约 3.68 GB 游戏数据，请连 Wi-Fi，手机先留 17 GB 空间"
    },
    "windows": {
@@ -8096,7 +8295,7 @@
     "size": 565978948,
     "sha256": "71a9078b2e36d12c3bca067063dc28d47c420007e245542bf5d5102dae146573",
     "version": "1.3.1",
-    "scanned": "",
+    "scanned": "2027-01-01",
     "first_run": "第一次打开会下载约 2.5 GB 游戏数据，请连 Wi-Fi，手机先留 9 GB 空间"
    },
    "windows": {
@@ -8511,7 +8710,7 @@
     "size": 933209995,
     "sha256": "7178ff099e4e38882b0b91f60a7a0d44b8e45668b0ca2dfb423f13f8ee030e22",
     "version": "1.0.060",
-    "scanned": "",
+    "scanned": "2027-01-01",
     "first_run": "第一次打开要解压，安装前手机先留 11 GB 空间"
    },
    "windows": {
@@ -8519,7 +8718,7 @@
     "size": 453120957,
     "sha256": "c9b1614735c2709a8094a203a6db88a7346765b75deb52c639b65f39c4e453bc",
     "version": "1.0.061",
-    "scanned": ""
+    "scanned": "2027-01-01"
    },
    "online": false
   },
@@ -9121,7 +9320,7 @@
     "size": 565974852,
     "sha256": "1298786f9c8966a09544593ccab02215defcc4a379ba90afd9fba4af947c9da7",
     "version": "v1.0.8",
-    "scanned": "",
+    "scanned": "2027-01-01",
     "first_run": "第一次打开会下载约 9.6 GB 游戏数据，请连 Wi-Fi，手机先留 24 GB 空间"
    },
    "windows": {
@@ -9282,7 +9481,7 @@
     "size": 565974852,
     "sha256": "706e2a237cf0c05edc4943c83f60257980b67842b26671c79002e2ea8fb871eb",
     "version": "v1.3.1",
-    "scanned": "",
+    "scanned": "2027-01-01",
     "first_run": "第一次打开要在应用里再下 3.0 GB，请连 Wi-Fi，手机先留 10 GB 空间"
    },
    "windows": {
@@ -9872,8 +10071,8 @@
    "id": "yemuzhihuagame",
    "name": "夜幕之花",
    "name_hant": "夜幕之花",
-   "about": "夜里的城市，313 张街区和室内地图",
-   "about_hant": "夜裡的城市，313 張街區和室內地圖",
+   "about": "夜里的城市，356 张街区和室内地图",
+   "about_hant": "夜裡的城市，356 張街區和室內地圖",
    "original": "Night Bloom",
    "part": "动作和其他",
    "engine": "RPG Maker",
@@ -9884,18 +10083,18 @@
    "hours": 0,
    "url": "https://huangyouku.com/g/yemuzhihuagame",
    "android": {
-    "file": "Night-Bloom-v0.657-Android-r2.apk",
-    "size": 1539528163,
-    "sha256": "7e9b7c23e76ce9e486d5a866158a0875600e295df03a85b7d214f03c539f2c6a",
-    "version": "Ver0.657",
+    "file": "Night-Bloom-v0.752-Android.apk",
+    "size": 1654693336,
+    "sha256": "25949721edc68b2edd796dae0d3f3452582ac127bf001b148d4fb042b1803eee",
+    "version": "v0.752",
     "scanned": ""
    },
    "windows": {
-    "file": "Night-Bloom-v0.657-CN-r3.zip",
-    "size": 1619013407,
-    "sha256": "274f7b809c2baacf07b7c94dd6ad8a5c0433c1edfbac53053bcf379f80776323",
-    "version": "Ver0.657",
-    "scanned": "2026-12-31"
+    "file": "Night-Bloom-v0.752-CN.zip",
+    "size": 1733968342,
+    "sha256": "84315a7dd82657530f7c5a81ff74a5bdcf8392868a51dfb9f8a1e8d3ebb3fff0",
+    "version": "v0.752",
+    "scanned": ""
    },
    "online": true
   },
@@ -10123,7 +10322,7 @@
     "size": 565974852,
     "sha256": "42777c7fab0d094d3c846deb5d4d3a9f96ff056fa9e2866d62156ce2595406ce",
     "version": "v1.4.0",
-    "scanned": "",
+    "scanned": "2027-01-01",
     "first_run": "第一次打开要在应用里再下 1.6 GB，请连 Wi-Fi，手机先留 8 GB 空间"
    },
    "windows": {
@@ -10170,6 +10369,62 @@
   }
  ],
  "changes": [
+  [
+   "2027-01-02",
+   "gushianmodian",
+   "情欲古式按摩店",
+   "情慾古式按摩店",
+   "新增"
+  ],
+  [
+   "2027-01-02",
+   "ntrnvjisi",
+   "NTR女祭司",
+   "NTR女祭司",
+   "新增"
+  ],
+  [
+   "2027-01-02",
+   "yemuzhihuagame",
+   "夜幕之花",
+   "夜幕之花",
+   "换了安卓包，Ver0.657 → v0.752"
+  ],
+  [
+   "2027-01-02",
+   "yemuzhihuagame",
+   "夜幕之花",
+   "夜幕之花",
+   "换了电脑版，Ver0.657 → v0.752"
+  ],
+  [
+   "2027-01-02",
+   "love-n-life-happy-student",
+   "爱与生活：幸福学生",
+   "愛與生活：幸福學生",
+   "新增"
+  ],
+  [
+   "2027-01-02",
+   "hemaidherfall",
+   "妈妈为何这样",
+   "媽媽為何這樣",
+   "新增"
+  ],
+  [
+   "2027-01-02",
+   "fallingundercover",
+   "Falling Undercover: Nox Syndicate",
+   "Falling Undercover: Nox Syndicate",
+   "新增"
+  ],
+  [
+   "2027-01-02",
+   "escapefreakystation",
+   "逃离怪异车站",
+   "逃離怪異車站",
+   "新增"
+  ],
   [
    "2027-01-01",
    "sinisistar",
@@ -10393,62 +10648,6 @@
    "豪宅日",
    "豪宅日",
    "新增"
-  ],
-  [
-   "2027-01-01",
-   "pubpet",
-   "酒吧娇宠 SS",
-   "酒吧嬌寵 SS",
-   "新增"
-  ],
-  [
-   "2027-01-01",
-   "obeya-no-hime",
-   "脏乱房间的公主",
-   "髒亂房間的公主",
-   "换了安卓包"
-  ],
-  [
-   "2027-01-01",
-   "rebirthpub",
-   "转生酒馆",
-   "轉生酒館",
-   "换了安卓包"
-  ],
-  [
-   "2027-01-01",
-   "chaos-souls",
-   "混沌之魂",
-   "混沌之魂",
-   "换了安卓包"
-  ],
-  [
-   "2027-01-01",
-   "ikenai-dousei-life",
-   "不可以！同居生活",
-   "不可以！同居生活",
-   "换了安卓包"
-  ],
-  [
-   "2027-01-01",
-   "ntrhunter",
-   "NTR猎人：久子的秘密",
-   "NTR獵人：久子的秘密",
-   "新增"
-  ],
-  [
-   "2027-01-01",
-   "harem-in-another-world-2",
-   "异世界后宫2",
-   "異世界後宮2",
-   "新增"
-  ],
-  [
-   "2027-01-01",
-   "hushenshudaochang",
-   "护身术道场",
-   "護身術道場",
-   "换了安卓包"
   ]
  ]
 }

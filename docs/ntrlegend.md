@@ -22,7 +22,7 @@
 
 | 平台 | 文件名 | 大小 | 查毒 | SHA-256 |
 |---|---|---|---|---|
-| 安卓 | NTRLegend-v1.0.2-Android-v61.apk | 958 MB | — | `743b0e1b792d6a5ed18aed3ce36f97885e947b0478da73aef1031f0684099f6b` |
+| 安卓 | NTRLegend-v1.0.2-Android-v61.apk | 958 MB | 2027-01-01 | `743b0e1b792d6a5ed18aed3ce36f97885e947b0478da73aef1031f0684099f6b` |
 | Windows | NTRLegend-v1.0.2-CN.zip | 420 MB | 2026-12-27 | `f8564a33806eac5a81e10d5b584f3ea4e22a1b0287ff47d410c33a51aba2c980` |
 
 仅限成年人。整份名单在[这里](../README.md)，别的游戏在[黄油库](https://huangyouku.com/)按手机剩余空间挑。

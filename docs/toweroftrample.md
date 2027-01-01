@@ -35,7 +35,7 @@
 
 | 平台 | 文件名 | 大小 | 查毒 | SHA-256 |
 |---|---|---|---|---|
-| 安卓 | TowerOfTrample-v1.3.1-Android-v62.apk | 566 MB | — | `706e2a237cf0c05edc4943c83f60257980b67842b26671c79002e2ea8fb871eb` |
+| 安卓 | TowerOfTrample-v1.3.1-Android-v62.apk | 566 MB | 2027-01-01 | `706e2a237cf0c05edc4943c83f60257980b67842b26671c79002e2ea8fb871eb` |
 | Windows | TowerOfTrample-v1.3.1-CN-r2.zip | 3.22 GB | 2026-12-28 | `8c8e7682e093451650d586059e7af418c62b31130a3dec5211c595c3da38e2f7` |
 
 仅限成年人。整份名单在[这里](../README.md)，别的游戏在[黄油库](https://huangyouku.com/)按手机剩余空间挑。

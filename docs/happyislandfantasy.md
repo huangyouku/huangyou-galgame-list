@@ -22,7 +22,7 @@
 
 | 平台 | 文件名 | 大小 | 查毒 | SHA-256 |
 |---|---|---|---|---|
-| 安卓 | Happy-Island-Fantasy-Android-v62.apk | 566 MB | — | `b3852f345bf6f7e37256af28a0e7efaf4dff6f49210119311b0cde729a04358b` |
+| 安卓 | Happy-Island-Fantasy-Android-v62.apk | 566 MB | 2027-01-01 | `b3852f345bf6f7e37256af28a0e7efaf4dff6f49210119311b0cde729a04358b` |
 | Windows | Happy-Island-Fantasy-CN-r4.zip | 7.45 GB | — | `8a4109447d9644687963270cfe0e056584558cfccec775ebe7dfdb0d20fbbc8d` |
 
 仅限成年人。整份名单在[这里](../README.md)，别的游戏在[黄油库](https://huangyouku.com/)按手机剩余空间挑。

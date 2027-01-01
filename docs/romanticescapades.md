@@ -22,7 +22,7 @@
 
 | 平台 | 文件名 | 大小 | 查毒 | SHA-256 |
 |---|---|---|---|---|
-| 安卓 | Romantic-Escapades-v2.1.2-Android-v62.apk | 566 MB | — | `5da34c31a93ea5b32aa8bb60302f6601e15f90e9502be2c392a7f0d99723dd9f` |
+| 安卓 | Romantic-Escapades-v2.1.2-Android-v62.apk | 566 MB | 2027-01-01 | `5da34c31a93ea5b32aa8bb60302f6601e15f90e9502be2c392a7f0d99723dd9f` |
 | Windows | Romantic-Escapades-v2.1.2-CN-r4.zip | 8.05 GB | — | `d206deed93926bc1cf1c1fad9eeb09c33995b9ba114cfa711d1e5ea6569bd3ce` |
 
 仅限成年人。整份名单在[这里](../README.md)，别的游戏在[黄油库](https://huangyouku.com/)按手机剩余空间挑。

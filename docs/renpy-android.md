@@ -1,6 +1,6 @@
-# Ren'Py 游戏汉化安卓版下载：72 款 APK
+# Ren'Py 游戏汉化安卓版下载：75 款 APK
 
-黄油库（huangyouku.com）有 72 款 Ren'Py 做的中文版游戏能在安卓手机上直接装，多数是欧美 3D 视觉小说和沙盒游戏。点游戏名进下载页，按钮在第一屏，直接下，不用注册，不走百度网盘，没有解压密码。
+黄油库（huangyouku.com）有 75 款 Ren'Py 做的中文版游戏能在安卓手机上直接装，多数是欧美 3D 视觉小说和沙盒游戏。点游戏名进下载页，按钮在第一屏，直接下，不用注册，不走百度网盘，没有解压密码。
 
 ### Ren'Py 游戏的安卓汉化要自己打补丁吗
 
@@ -8,7 +8,7 @@
 
 ### 这些都很大，有没有小一点的
 
-从小到大：[调教日：紧致小穴的扩张](https://huangyouku.com/g/training-day)（332 MB）、[母爱](https://huangyouku.com/g/mu-ai)（372 MB）、[诊疗室诱惑：心理医生与女病人的越界肉欲](https://huangyouku.com/g/the-session)（561 MB）、[君与彼女与彼女之恋](https://huangyouku.com/g/kimitokanojo)（566 MB）、[蜂后：堕落与崛起](https://huangyouku.com/g/quean-bee)（629 MB）、[血亲：末日家族的交配](https://huangyouku.com/g/kindread-the-redburns)（643 MB）、[邪恶人生](https://huangyouku.com/g/evil-life)（653 MB）、[淫荡之家](https://huangyouku.com/g/the-lewdest-house)（754 MB）、[继母和我做色情片](https://huangyouku.com/g/stepmom-porn)（821 MB）、[炮友关系：肉体之交](https://huangyouku.com/g/friendship-with-benefits)（838 MB）、[忠诚的妻子](https://huangyouku.com/g/devoted-wife)（883 MB）、[星梦](https://huangyouku.com/g/stellar-dream)（941 MB）、[高风险生意](https://huangyouku.com/g/risky-business)（942 MB）、[逆转系统](https://huangyouku.com/g/reverse-system)（995 MB）、[淫乱雇佣兵](https://huangyouku.com/g/pmc-promiscuity)（1.2 GB）。
+从小到大：[逃离怪异车站](https://huangyouku.com/g/escapefreakystation)（228 MB）、[调教日：紧致小穴的扩张](https://huangyouku.com/g/training-day)（332 MB）、[母爱](https://huangyouku.com/g/mu-ai)（372 MB）、[诊疗室诱惑：心理医生与女病人的越界肉欲](https://huangyouku.com/g/the-session)（561 MB）、[君与彼女与彼女之恋](https://huangyouku.com/g/kimitokanojo)（566 MB）、[蜂后：堕落与崛起](https://huangyouku.com/g/quean-bee)（629 MB）、[血亲：末日家族的交配](https://huangyouku.com/g/kindread-the-redburns)（643 MB）、[邪恶人生](https://huangyouku.com/g/evil-life)（653 MB）、[淫荡之家](https://huangyouku.com/g/the-lewdest-house)（754 MB）、[继母和我做色情片](https://huangyouku.com/g/stepmom-porn)（821 MB）、[炮友关系：肉体之交](https://huangyouku.com/g/friendship-with-benefits)（838 MB）、[忠诚的妻子](https://huangyouku.com/g/devoted-wife)（883 MB）、[星梦](https://huangyouku.com/g/stellar-dream)（941 MB）、[高风险生意](https://huangyouku.com/g/risky-business)（942 MB）、[逆转系统](https://huangyouku.com/g/reverse-system)（995 MB）。
 
 ## 最多人下的 Ren'Py 汉化黄油（安卓 APK）
 
@@ -27,6 +27,7 @@
 | [裸体学院](https://huangyouku.com/g/nudist-college) | 在全女校的特殊课程与日常事件中按天推进，通过对话选项与角色互动并解锁画廊。 | 3.15 GB | 3.15 GB | 能 |
 | [我的真实欲望](https://huangyouku.com/g/my-real-desire) | 刚毕业的主角搬进合租屋，在互动地图上点选房间与人物、靠对话选项累积各角色关系点的现代都市 3D 沙盒 SLG。 | 1.75 GB | 5.91 GB | 能 |
 | [我的世界H版](https://huangyouku.com/g/hornycraft) | 在方块世界地图上采集资源、合成工具并与怪物娘角色互动的同人沙盒。 | 3.17 GB | 3.95 GB | 能 |
+| [妈妈为何这样](https://huangyouku.com/g/hemaidherfall) | 多章节自由日程推进的都市家庭视觉小说，按时段触发人物事件、养成好感并解锁不同分支 | 1.9 GB | 4.99 GB | — |
 | [康乃馨俱乐部](https://huangyouku.com/g/kangnaixinjulebu) | 以现代城市街区与夜生活为舞台的长篇 3D 剧情视觉小说 | 4.04 GB | 13.8 GB | 能 |
 | [骑士情欲](https://huangyouku.com/g/knightly-passions) | 在中世纪奇幻城镇中接取委托、探索地图，并以卡牌回合制战斗狩猎魔物的猎人冒险。 | 1.57 GB | 515 MB | — |
 | [朋友的丰满妈妈全都属于我！](https://huangyouku.com/g/tomodachi-no-mama) | 在现代校园与邻里舞台上，主角通过阅读剧情与少量选项推进与五位友人母亲的互动。 | 1.75 GB | 1.3 GB | — |
@@ -48,17 +49,18 @@
 | [快乐夏日](https://huangyouku.com/g/happy-summer) | 一款以现代家庭与夏日城市为舞台的沙盒式互动游戏，玩家安排日常、触发角色事件并帮助女儿寻找写作灵感。 | 1.7 GB | 1.69 GB | — |
 | [女神的心血来潮](https://huangyouku.com/g/goddesses-whim) | 在奇幻村庄里自由安排每天的行程，与多位女性角色培养好感、接任务、扩建家园的 3D 沙盒养成游戏。 | 2.32 GB | 2.4 GB | 能 |
 | [心动问题](https://huangyouku.com/g/heart-problems) | 一款以现代家庭日常为舞台的3DCG视觉小说，玩家通过章节剧情与选项推进故事，并可在画廊回放已解锁的动态演出。 | 1.54 GB | 3.48 GB | 能 |
+| [Falling Undercover: Nox Syndicate](https://huangyouku.com/g/fallingundercover) | 设定于近未来都市的悬疑视觉小说，在露娜与艾登双主角视角间潜入犯罪集团据点，收集线索并推进多分支剧情 | 1.38 GB | 3.42 GB | 能 |
 | [回溯者](https://huangyouku.com/g/regressor) | 现代都市里靠时间回溯能力经营投资公司、在四个时段间往返推进多条角色线的 3D 沙盒 SLG。 | 2.78 GB | 3.48 GB | 能 |
 | [淫秽幻想](https://huangyouku.com/g/vulgar-reverie) | 现代都市里，主角陪着妻子 Amelia 把两人的关系实验一步步推进的章节式视觉小说。 | 3.44 GB | 1.97 GB | 能 |
 | [跨界](https://huangyouku.com/g/cross-realms) | 开学第一天被卷入异世界的大学生，在九大领域与宗门之间修炼、结识同伴并做出选择的 3DCG 视觉小说。 | 3.52 GB | 5.34 GB | — |
 | [继母和我做色情片](https://huangyouku.com/g/stepmom-porn) | 现代家庭题材的文字冒险：玩家扮演半退学的富家独子，借母亲欠下的债务作为把柄接近她，在数条路线与结局之间做选择。 | 821 MB | 4.38 GB | — |
-| [罪恶的快感](https://huangyouku.com/g/guilty-pleasure) | 在夏日小镇的日常里读剧情、做选择，与同住的家人和朋友往来的 3D 渲染视觉小说。 | 4.12 GB | 4.18 GB | 能 |
-| [蛋少女](https://huangyouku.com/g/egg-maiden) | 继承旅馆的旅行商人梦，在奇幻城镇里经营旅馆并培养奴隶莉娜，通过每日行动与分支选择推进多路线。 | 3.02 GB | 3.44 GB | 能 |
 
 ## 更多 Ren'Py 中文版安卓游戏
 
 | Ren'Py 中文版安卓下载 | 讲什么 | 安卓包 | 电脑版 | 网页在线玩 |
 |---|---|---|---|---|
+| [罪恶的快感](https://huangyouku.com/g/guilty-pleasure) | 在夏日小镇的日常里读剧情、做选择，与同住的家人和朋友往来的 3D 渲染视觉小说。 | 4.12 GB | 4.18 GB | 能 |
+| [蛋少女](https://huangyouku.com/g/egg-maiden) | 继承旅馆的旅行商人梦，在奇幻城镇里经营旅馆并培养奴隶莉娜，通过每日行动与分支选择推进多路线。 | 3.02 GB | 3.44 GB | 能 |
 | [远离家园](https://huangyouku.com/g/away-from-home) | 被父亲送往远方旧识家中的年轻男子，在3DCG视觉小说里通过对话选项与多位角色往来并推进剧情。 | 4.04 GB | 3.97 GB | 能 |
 | [淫乱雇佣兵](https://huangyouku.com/g/pmc-promiscuity) | 在南极秘密军事前哨中自由行动，与性格各异的女性成员互动、训练并推进剧情的成人向沙盒视觉小说。 | 1.2 GB | 1.02 GB | 能 |
 | [我的男娘室友](https://huangyouku.com/g/my-femboy-roommate) | 与害羞的网络主播室友合租，在公寓里安排每日行动、提升角色数值并走向不同结局。 | 2.04 GB | 2.13 GB | 能 |
@@ -73,6 +75,7 @@
 | [淫荡之家](https://huangyouku.com/g/the-lewdest-house) | 在家庭住宅与周边地点间按天推进的 2D 卡通沙盒视觉小说，玩家通过选择房间与角色互动来推进章节。 | 754 MB | 749 MB | 能 |
 | [色情传送门](https://huangyouku.com/g/porntals) | 孤独少年寄住到童年好友家，在自由日与身边角色相处，并通过传送门穿梭奇幻与科幻世界。 | 3.96 GB | 5.61 GB | 能 |
 | [我的宿舍](https://huangyouku.com/g/my-dorm) | 大学毕业回家的主角帮助母亲把住宅改造成大学宿舍，在按天推进的剧情中通过对话选项决定与身边角色的互动路线。 | 3.46 GB | 3.44 GB | 能 |
+| [逃离怪异车站](https://huangyouku.com/g/escapefreakystation) | 深夜误入异样车站的短篇悬疑视觉小说，逐节排查异常线索、寻找脱身路线并解锁不同结局 | 228 MB | 222 MB | 能 |
 | [君与彼女与彼女之恋](https://huangyouku.com/g/kimitokanojo) | 围绕青梅竹马曾根美雪与电波少女向日葵展开的校园恋爱视觉小说，三人关系渐渐紧张，要做无法重来的抉择 | 566 MB \* | 3.4 GB | — |
 | [走出青春期](https://huangyouku.com/g/out-of-puberty) | 在现代都市中按时间段移动、打工并推进多条角色线的 3D 沙盒视觉小说。 | 3.89 GB | 4.55 GB | 能 |
 | [掌中美母](https://huangyouku.com/g/beautiful-mother) | 一款以现代家庭为舞台、用 3D 渲染画面与过场影片推进剧情的 Ren'Py 短篇视觉小说。 | 2.98 GB | 2.98 GB | 能 |

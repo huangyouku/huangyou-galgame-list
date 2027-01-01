@@ -22,7 +22,7 @@
 
 | 平台 | 文件名 | 大小 | 查毒 | SHA-256 |
 |---|---|---|---|---|
-| 安卓 | NeedyStreamerOverload-v1.4.0-Android-v61.apk | 566 MB | — | `42777c7fab0d094d3c846deb5d4d3a9f96ff056fa9e2866d62156ce2595406ce` |
+| 安卓 | NeedyStreamerOverload-v1.4.0-Android-v61.apk | 566 MB | 2027-01-01 | `42777c7fab0d094d3c846deb5d4d3a9f96ff056fa9e2866d62156ce2595406ce` |
 | Windows | NeedyStreamerOverload-v1.4.0-CN.zip | 1.65 GB | 2026-12-29 | `88a37f6c409ac0e66d2d582c4bb96a7f976856a1d492b9576ddbd4dca293637d` |
 
 仅限成年人。整份名单在[这里](../README.md)，别的游戏在[黄油库](https://huangyouku.com/)按手机剩余空间挑。

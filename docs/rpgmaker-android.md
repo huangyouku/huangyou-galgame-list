@@ -1,6 +1,6 @@
-# RPG Maker 汉化游戏安卓直装下载：89 款 APK，不用 JoiPlay
+# RPG Maker 汉化游戏安卓直装下载：90 款 APK，不用 JoiPlay
 
-黄油库（huangyouku.com）有 89 款 RPG Maker 做的汉化游戏（多数是日式 RPG）打成了安卓直装包：85 款是 MV / MZ 做的，4 款是 XP / VX / VX Ace 做的。点游戏名进下载页，按钮在第一屏，直接下，不用注册，不走百度网盘，没有解压密码。
+黄油库（huangyouku.com）有 90 款 RPG Maker 做的汉化游戏（多数是日式 RPG）打成了安卓直装包：86 款是 MV / MZ 做的，4 款是 XP / VX / VX Ace 做的。点游戏名进下载页，按钮在第一屏，直接下，不用注册，不走百度网盘，没有解压密码。
 
 ### RPG Maker 游戏手机上怎么玩，要不要装 JoiPlay
 
@@ -17,9 +17,10 @@
 | [绯月仙行录](https://huangyouku.com/g/feiyuexianxinglu) | 亡国公主从头修仙，一路打回去 | 2.07 GB | 3.74 GB | 能 |
 | [我的幸福人生](https://huangyouku.com/g/myhappylife) | 车祸后在陌生的城市醒来，107 个任务 | 992 MB | 1.63 GB | 能 |
 | [僵尸生活](https://huangyouku.com/g/zombiesretreat) | 末日佐米营地的像素生存角色扮演，白天搜寻物资、整修据点并推进故事 | 1.89 GB | 1.94 GB | 能 |
+| [NTR女祭司](https://huangyouku.com/g/ntrnvjisi) | 扮演神殿祭司探索边境遗迹与迷宫的回合制角色扮演游戏，挑战地牢魔物并触发多条分支事件 | 670 MB \* | 4.35 GB | 能 |
 | [卡琳的监狱](https://huangyouku.com/g/karrynsprison) | 接手一座乱成一团的监狱，把秩序管回来 | 2.27 GB | 2.36 GB | 能 |
 | [创世秩序](https://huangyouku.com/g/the-genesis-order) | 在现代城市扮演初级侦探，探索地点、收集道具、解开谜题并推进案件的3DCG冒险游戏。 | 2.77 GB | 23.87 GB | 能 |
-| [夜幕之花](https://huangyouku.com/g/yemuzhihuagame) | 夜里的城市，313 张街区和室内地图 | 1.54 GB | 1.62 GB | 能 |
+| [夜幕之花](https://huangyouku.com/g/yemuzhihuagame) | 夜里的城市，356 张街区和室内地图 | 1.65 GB | 1.73 GB | 能 |
 | [影色渐染 ～阿斯林顿的妹神官～](https://huangyouku.com/g/yingsejianran) | 边境小镇的青年为了救妹妹，下地牢、打魔物、合成道具 | 1.05 GB | 3.94 GB | 能 |
 | [公主协同效应](https://huangyouku.com/g/princesssynergy) | 像素奇幻角色扮演，在 75 张地图与迷宫之间探索、挑战强敌并收集回想 | 1.95 GB | 1.99 GB | 能 |
 | [纳迪亚之宝](https://huangyouku.com/g/nadiyazhibao) | 在海滨小镇与古老神庙间寻宝解谜，收集道具并合成关键物品推进主线 | 1.93 GB | 8.09 GB | 能 |
@@ -53,12 +54,12 @@
 | [黑之魂2 BLACK SOULS II](https://huangyouku.com/g/blacksouls2) | 以《爱丽丝梦游仙境》为题材的黑暗童话 RPG，在开放式地图里探索不思议之国、击败魔兽收集魂，结局不止一个 | 1.92 GB \* | 1.85 GB | — |
 | [播种狂魔](https://huangyouku.com/g/tanetsuke-presser) | 前经纪人带着少女搭档在现代都市与地下城里奔走 | 1.38 GB | 4.08 GB | 能 |
 | [诅咒铠甲](https://huangyouku.com/g/cursedarmor) | 为了解开铠甲的诅咒，去找六件圣器 | 543 MB | 610 MB | 能 |
-| [活下去！无人岛生存性活](https://huangyouku.com/g/mujintou-survival) | 与青梅竹马漂流到无人岛，靠每日探索采集、制作设施与安排时间活下去，并设法造船逃离的生存养成游戏。 | 342 MB | 480 MB | 能 |
 
 ## 更多日式 RPG 汉化安卓版
 
 | 日式 RPG 汉化安卓直装下载 | 讲什么 | 安卓包 | 电脑版 | 网页在线玩 |
 |---|---|---|---|---|
+| [活下去！无人岛生存性活](https://huangyouku.com/g/mujintou-survival) | 与青梅竹马漂流到无人岛，靠每日探索采集、制作设施与安排时间活下去，并设法造船逃离的生存养成游戏。 | 342 MB | 480 MB | 能 |
 | [人间牧场～实习篇～](https://huangyouku.com/g/renjianmuchang) | 在牧场牛舍、森林与山间小屋之间自由探索与对话调查，推进多分支流程的短篇探索 RPG | 485 MB | 554 MB | 能 |
 | [异世界后宫](https://huangyouku.com/g/harem-in-another-world) | 被传送到异世界的学生在罗马风城邦间自由探索、接任务赚钱，扩建自己的城堡并推进多位同伴的事件线。 | 910 MB | 1.01 GB | 能 |
 | [库贝尔的枷锁](https://huangyouku.com/g/kubeierdejiasuo) | 地震后裂出一座遗迹，魔法学徒去查怪病 | 597 MB | 2.09 GB | 能 |
@@ -79,7 +80,7 @@
 | [哇，幽灵](https://huangyouku.com/g/a-yuurei) | 现代都市中，被灵异视频诅咒的主角与恶灵沙耶周旋，在昼夜探索、追逐躲藏与选项式对战中推进故事。 | 1.66 GB | 1.72 GB | 能 |
 | [断角魔王艾莉丝的重生谭](https://huangyouku.com/g/kakuore-maou-eris) | 重生回到一年前的魔王艾莉丝，带着被折断的角在奇幻世界探索迷宫、招募魔物、重建城镇，重新谋划征服世界。 | 1.37 GB | 1.47 GB | 能 |
 | [牛娘女仆的牛奶咖啡馆](https://huangyouku.com/g/ushimusume-milk-cafe) | 带着两位牛娘女仆在小城开牛奶咖啡馆，兼顾店铺经营、迷宫采集与女仆培育的模拟养成游戏。 | 542 MB | 601 MB | 能 |
-| [爱情酒店](https://huangyouku.com/g/love-hotel) | 继承一家破旧的爱情旅馆，招募并培养店员、接待情侣客人、扩建店面的经营模拟。 | 298 MB | 356 MB | 能 |
+| [爱情酒店](https://huangyouku.com/g/love-hotel) | 在奇幻世界经营一家酒店，接待来客、准备餐点并管理员工，同时处理任务与探索。 | 298 MB | 356 MB | 能 |
 | [龙与大剑](https://huangyouku.com/g/ryuu-to-taiken) | 少女为向杀害父母的龙复仇而成为冒险者，在奇幻帝国各地接委托、闯迷宫、集结伙伴的回合制RPG。 | 2.2 GB | 5.47 GB | 能 |
 | [Last12 勇者的粉色育儿日记](https://huangyouku.com/g/last12) | 扮演勇者一行在剑与魔法的世界冒险的长篇回合制 RPG，兼顾迷宫探索、公会委托与女主角的成长育成。 | 2.75 GB | 1.34 GB | 能 |
 | [见习生莫比和候风之岛](https://huangyouku.com/g/minarai-moby) | 在五天无风期的奇幻岛屿上自由行动，与三位女孩互动并探索的短篇RPG。 | 598 MB | 586 MB | 能 |

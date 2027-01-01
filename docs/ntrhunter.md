@@ -37,7 +37,7 @@
 
 | 平台 | 文件名 | 大小 | 查毒 | SHA-256 |
 |---|---|---|---|---|
-| 安卓 | NTR-Hunter-v1.4.0-Android.apk | 199 MB | — | `928be85d77b3955d1fc2134133d825d2ef194bcad138ce7d1d4ef59f9edbf471` |
-| Windows | NTR-Hunter-v1.4.0-CN.zip | 631 MB | — | `a7834e9bc31cbd068292b710d61723773ce8cce234d72fc92d05ce65c0aa521a` |
+| 安卓 | NTR-Hunter-v1.4.0-Android.apk | 199 MB | 2027-01-01 | `928be85d77b3955d1fc2134133d825d2ef194bcad138ce7d1d4ef59f9edbf471` |
+| Windows | NTR-Hunter-v1.4.0-CN.zip | 631 MB | 2027-01-01 | `a7834e9bc31cbd068292b710d61723773ce8cce234d72fc92d05ce65c0aa521a` |
 
 仅限成年人。整份名单在[这里](../README.md)，别的游戏在[黄油库](https://huangyouku.com/)按手机剩余空间挑。

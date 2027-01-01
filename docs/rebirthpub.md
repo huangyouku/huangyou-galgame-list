@@ -22,7 +22,7 @@
 
 | 平台 | 文件名 | 大小 | 查毒 | SHA-256 |
 |---|---|---|---|---|
-| 安卓 | RebirthPub-v1.30-Android-v61.apk | 566 MB | — | `8555ba9f93119fbf7fc57f7765fd7354ba91a85521e3054b338d2e2fb974ed70` |
+| 安卓 | RebirthPub-v1.30-Android-v61.apk | 566 MB | 2027-01-01 | `8555ba9f93119fbf7fc57f7765fd7354ba91a85521e3054b338d2e2fb974ed70` |
 | Windows | RebirthPub-v1.30-CN.zip | 3.92 GB | 2026-12-28 | `8832f61e2b686d0951827948ace8593a6d3b104688505be0db1d572f4a248671` |
 
 仅限成年人。整份名单在[这里](../README.md)，别的游戏在[黄油库](https://huangyouku.com/)按手机剩余空间挑。

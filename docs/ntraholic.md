@@ -22,7 +22,7 @@
 
 | 平台 | 文件名 | 大小 | 查毒 | SHA-256 |
 |---|---|---|---|---|
-| 安卓 | NTRaholic-v5.1.20-Android-v62.apk | 1.16 GB | — | `6b68764a2c3f5ad517a97055db88bb6fc3bd77c1d65a8882bf0b19272ae2523d` |
+| 安卓 | NTRaholic-v5.1.20-Android-v62.apk | 1.16 GB | 2027-01-01 | `6b68764a2c3f5ad517a97055db88bb6fc3bd77c1d65a8882bf0b19272ae2523d` |
 | Windows | NTRaholic-v5.1.20-CN-r4.zip | 661 MB | 2026-12-27 | `ee523688cea1ff58c4f627ad407d9125ebfc5a6feb56102d21611d6c3e3a51b0` |
 
 仅限成年人。整份名单在[这里](../README.md)，别的游戏在[黄油库](https://huangyouku.com/)按手机剩余空间挑。

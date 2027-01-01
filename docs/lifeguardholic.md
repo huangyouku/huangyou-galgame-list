@@ -22,7 +22,7 @@
 
 | 平台 | 文件名 | 大小 | 查毒 | SHA-256 |
 |---|---|---|---|---|
-| 安卓 | Lifeguard-Holic-v2.2-Android-v61.apk | 566 MB | — | `5a74702b58e676470d83df9e52d55f1b6d1e83b7beab1ebaac0e0daa5bd931b3` |
+| 安卓 | Lifeguard-Holic-v2.2-Android-v61.apk | 566 MB | 2027-01-01 | `5a74702b58e676470d83df9e52d55f1b6d1e83b7beab1ebaac0e0daa5bd931b3` |
 | Windows | Lifeguard-Holic-v2.2-CN-r4.zip | 1.88 GB | 2026-12-27 | `df60e1f14cacc868ff7dd505958631219628429523c9441085d5317403842fd1` |
 
 仅限成年人。整份名单在[这里](../README.md)，别的游戏在[黄油库](https://huangyouku.com/)按手机剩余空间挑。

@@ -22,7 +22,7 @@
 
 | 平台 | 文件名 | 大小 | 查毒 | SHA-256 |
 |---|---|---|---|---|
-| 安卓 | PUBPET-v1.0.6-S-Android.apk | 750 MB | — | `18de83d7fb7b8e1d95a1c706db3d3acfb3b5659df61a3c4e90b72ea7d5613514` |
-| Windows | PUBPET-v1.0.6-CN.zip | 678 MB | — | `eaca727156e17a0d3d0acc0bdb535cdfc543614b064c630fcb381c3b6c352a7e` |
+| 安卓 | PUBPET-v1.0.6-S-Android.apk | 750 MB | 2027-01-01 | `18de83d7fb7b8e1d95a1c706db3d3acfb3b5659df61a3c4e90b72ea7d5613514` |
+| Windows | PUBPET-v1.0.6-CN.zip | 678 MB | 2027-01-01 | `eaca727156e17a0d3d0acc0bdb535cdfc543614b064c630fcb381c3b6c352a7e` |
 
 仅限成年人。整份名单在[这里](../README.md)，别的游戏在[黄油库](https://huangyouku.com/)按手机剩余空间挑。

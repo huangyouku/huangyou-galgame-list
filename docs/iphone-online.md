@@ -1,6 +1,6 @@
-# 苹果手机能玩的中文黄油和 Galgame：165 款网页在线玩，不用下载
+# 苹果手机能玩的中文黄油和 Galgame：168 款网页在线玩，不用下载
 
-黄油库（huangyouku.com）有 165 款能在浏览器里直接玩，iPhone、iPad、安卓、电脑都行：用 Safari 打开下面的页面，点「在线玩」，注册一个免费的号就开始，不用越狱，不用装描述文件。
+黄油库（huangyouku.com）有 168 款能在浏览器里直接玩，iPhone、iPad、安卓、电脑都行：用 Safari 打开下面的页面，点「在线玩」，注册一个免费的号就开始，不用越狱，不用装描述文件。
 
 ### iPhone 上为什么找不到黄油的安装包
 
@@ -19,13 +19,14 @@ App Store 不收成人游戏，苹果手机又装不了安卓的 APK，所以能
 | [永恒世界](https://huangyouku.com/g/eternumplay) | 连上虚拟世界的高中生活，在魔法学院、西部小镇和霓虹街区之间来回跑 | 视觉小说、文字冒险多选项 | — |
 | [我的幸福人生](https://huangyouku.com/g/myhappylife) | 车祸后在陌生的城市醒来，107 个任务 | 自由日程沙盒、回合制RPG | — |
 | [僵尸生活](https://huangyouku.com/g/zombiesretreat) | 末日佐米营地的像素生存角色扮演，白天搜寻物资、整修据点并推进故事 | 生存建造、自由日程沙盒 | — |
+| [NTR女祭司](https://huangyouku.com/g/ntrnvjisi) | 扮演神殿祭司探索边境遗迹与迷宫的回合制角色扮演游戏，挑战地牢魔物并触发多条分支事件 | 自由日程沙盒、视觉小说 | — |
 | [异族崛起](https://huangyouku.com/g/jikage-rising) | 回到过去的主角在木叶村经营据点、招募女忍者，靠回合制战斗与卡牌小游戏推进的同人SLG。 | 经营店铺城镇、养成调教 | — |
 | [卡琳的监狱](https://huangyouku.com/g/karrynsprison) | 接手一座乱成一团的监狱，把秩序管回来 | 回合制RPG、时间管理 | — |
 | [爱欲之都 City Lights Love Bites](https://huangyouku.com/g/aiyuzhidu) | 在现代海滨都市按星期和时段赴约，推进多条角色故事线 | 自由日程沙盒、恋爱模拟 | — |
 | [创世秩序](https://huangyouku.com/g/the-genesis-order) | 在现代城市扮演初级侦探，探索地点、收集道具、解开谜题并推进案件的3DCG冒险游戏。 | 视觉小说、点击探索 | — |
 | [沙漠追猎者](https://huangyouku.com/g/desertstalker) | 穿越荒漠与遗迹据点的 3D 冒险视觉小说，在旅途中结识伙伴并推进多线剧情 | 自由日程沙盒、视觉小说 | — |
 | [新生也疯狂 第3季](https://huangyouku.com/g/xinshengyefengkuang) | 大学新生的第三季，选择会影响后面 | 自由日程沙盒、视觉小说 | — |
-| [夜幕之花](https://huangyouku.com/g/yemuzhihuagame) | 夜里的城市，313 张街区和室内地图 | 动作RPG | — |
+| [夜幕之花](https://huangyouku.com/g/yemuzhihuagame) | 夜里的城市，356 张街区和室内地图 | 动作RPG | — |
 | [我的女友是恶霸](https://huangyouku.com/g/my-bully-is-my-lover) | 以现代都市为舞台，通过对话选项与手机消息推进多条角色路线的3DCG视觉小说。 | 视觉小说、文字冒险多选项 | — |
 | [奇异圣地](https://huangyouku.com/g/bizzare-holyland) | 在天使与恶魔共存的奇幻世界中探索、战斗并经营店铺的回合制RPG。 | 回合制RPG、地牢探索 | — |
 | [影色渐染 ～阿斯林顿的妹神官～](https://huangyouku.com/g/yingsejianran) | 边境小镇的青年为了救妹妹，下地牢、打魔物、合成道具 | 回合制RPG、地牢探索 | — |
@@ -53,12 +54,12 @@ App Store 不收成人游戏，苹果手机又装不了安卓的 APK，所以能
 | [伊莱莎的秘药](https://huangyouku.com/g/eliza-no-hiyaku) | 底层冒险者在森林与城镇之间采集素材、调配药剂，逐步接近沉默寡言的魔法使伊莱莎的奇幻 RPG。 | 自由日程沙盒、点击探索 | — |
 | [恋爱拉面海岳亭](https://huangyouku.com/g/kurage-life) | 经营父亲留下的拉面店，培养内向的兼职店员，在还债与日常中推进的模拟养成游戏。 | 经营店铺城镇、养成调教 | 13 小时 |
 | [艾梅莉亚与色色触手迷宫](https://huangyouku.com/g/amelia-tentacle-dungeon) | 天才魔女在多层随机迷宫里回合制探索与战斗，靠装备、合成与角色数值一路推进到更深层。 | 回合制RPG、地牢探索 | — |
-| [邪恶人生](https://huangyouku.com/g/evil-life) | 穿越进游戏世界的男主角，在住处主界面选择拜访不同女性，靠点击画面推进场景并累积各自互动次数的 3D 静态 CG 沙盒。 | 自由日程沙盒、点击探索 | — |
 
 ## 更多不用下载的网页版游戏
 
 | 网页版中文游戏在线玩 | 讲什么 | 玩法 | 多长 |
 |---|---|---|---|
+| [邪恶人生](https://huangyouku.com/g/evil-life) | 穿越进游戏世界的男主角，在住处主界面选择拜访不同女性，靠点击画面推进场景并累积各自互动次数的 3D 静态 CG 沙盒。 | 自由日程沙盒、点击探索 | — |
 | [夏日传说](https://huangyouku.com/g/xiarichuanshuo) | 海边小镇上打工、上学、查清一桩旧事 | 自由日程沙盒、小游戏合集 | — |
 | [与纲手同居](https://huangyouku.com/g/living-with-tsunade) | 在木叶村按周日程打工、接任务、上课并与角色互动，推进火影同人故事的RPG。 | 自由日程沙盒、回合制RPG | — |
 | [半妖忍少女](https://huangyouku.com/g/banyaorenshaonv) | 骰子加忍术卡组，在百鬼夜行的年代讨伐妖魔 | 卡牌构筑DBG、回合制RPG | — |
@@ -74,10 +75,11 @@ App Store 不收成人游戏，苹果手机又装不了安卓的 APK，所以能
 | [药丸之王](https://huangyouku.com/g/pill-king) | 在现代都市的住宅与制药公司之间按时间行动，管理状态、金钱与角色数值，推进各角色事件线的 3DCG 沙盒养成游戏。 | 自由日程沙盒、时间管理 | — |
 | [女神的心血来潮](https://huangyouku.com/g/goddesses-whim) | 在奇幻村庄里自由安排每天的行程，与多位女性角色培养好感、接任务、扩建家园的 3D 沙盒养成游戏。 | 自由日程沙盒、恋爱模拟 | — |
 | [心动问题](https://huangyouku.com/g/heart-problems) | 一款以现代家庭日常为舞台的3DCG视觉小说，玩家通过章节剧情与选项推进故事，并可在画廊回放已解锁的动态演出。 | 视觉小说 | — |
+| [Falling Undercover: Nox Syndicate](https://huangyouku.com/g/fallingundercover) | 设定于近未来都市的悬疑视觉小说，在露娜与艾登双主角视角间潜入犯罪集团据点，收集线索并推进多分支剧情 | 视觉小说、文字冒险多选项 | — |
 | [她的爱是一种施舍](https://huangyouku.com/g/kanojo-no-ai) | 在现代都市的穷人区与富人区之间移动、打工赚钱并按时间推进日程的 2D 俯视游戏。 | 自由日程沙盒、时间管理 | — |
 | [回溯者](https://huangyouku.com/g/regressor) | 现代都市里靠时间回溯能力经营投资公司、在四个时段间往返推进多条角色线的 3D 沙盒 SLG。 | 自由日程沙盒、时间管理 | — |
-| [NTR～村庄的淫习～](https://huangyouku.com/g/netorimura) | 在被特殊风俗笼罩的村庄中探索、与女主角们加深关系，并面对情敌介入的成人向作品。 | 自由日程沙盒 | — |
 | [淫秽幻想](https://huangyouku.com/g/vulgar-reverie) | 现代都市里，主角陪着妻子 Amelia 把两人的关系实验一步步推进的章节式视觉小说。 | 视觉小说 | — |
+| [NTR～村庄的淫习～](https://huangyouku.com/g/netorimura) | 在被特殊风俗笼罩的村庄中探索、与女主角们加深关系，并面对情敌介入的成人向作品。 | 自由日程沙盒 | — |
 | [播种狂魔](https://huangyouku.com/g/tanetsuke-presser) | 前经纪人带着少女搭档在现代都市与地下城里奔走 | 回合制RPG、养成调教 | — |
 | [诅咒铠甲](https://huangyouku.com/g/cursedarmor) | 为了解开铠甲的诅咒，去找六件圣器 | 回合制RPG、地牢探索 | — |
 | [活下去！无人岛生存性活](https://huangyouku.com/g/mujintou-survival) | 与青梅竹马漂流到无人岛，靠每日探索采集、制作设施与安排时间活下去，并设法造船逃离的生存养成游戏。 | 生存建造、时间管理 | — |
@@ -113,8 +115,8 @@ App Store 不收成人游戏，苹果手机又装不了安卓的 APK，所以能
 | [对魔忍阿莎姬3](https://huangyouku.com/g/taimanin-asagi-3) | 近未来日本为舞台的对魔忍题材长篇视觉小说，靠选择分支与多结局推进。 | 视觉小说、文字冒险多选项 | 16 小时 |
 | [忠诚的妻子](https://huangyouku.com/g/devoted-wife) | 新婚夫妇与寄住家中的年轻人同处一个屋檐下，玩家以丈夫的第一人称视角阅读剧情、做出选择，靠手机短信与画廊推进章节的 3DCG 视觉小说。 | 视觉小说、文字冒险多选项 | — |
 | [牛娘女仆的牛奶咖啡馆](https://huangyouku.com/g/ushimusume-milk-cafe) | 带着两位牛娘女仆在小城开牛奶咖啡馆，兼顾店铺经营、迷宫采集与女仆培育的模拟养成游戏。 | 经营店铺城镇、时间管理 | — |
-| [爱情酒店](https://huangyouku.com/g/love-hotel) | 继承一家破旧的爱情旅馆，招募并培养店员、接待情侣客人、扩建店面的经营模拟。 | 经营店铺城镇、时间管理 | — |
 | [顽皮的幽灵女孩](https://huangyouku.com/g/cheeky-ghost-girl) | 在泰国小镇打工度日、夜里撞鬼的 3DCG 恋爱模拟：按时段跑地图、攒好感、逐个解锁角色剧情。 | 自由日程沙盒、恋爱模拟 | — |
+| [爱情酒店](https://huangyouku.com/g/love-hotel) | 在奇幻世界经营一家酒店，接待来客、准备餐点并管理员工，同时处理任务与探索。 | 经营店铺城镇、时间管理 | — |
 | [龙与大剑](https://huangyouku.com/g/ryuu-to-taiken) | 少女为向杀害父母的龙复仇而成为冒险者，在奇幻帝国各地接委托、闯迷宫、集结伙伴的回合制RPG。 | 回合制RPG、小游戏合集 | — |
 | [曦升之城](https://huangyouku.com/g/heliorise) | 在巨型都市赫利俄赖斯与自称姐姐的人重聚，通过点选探索和对话选项推进的3DCG视觉小说。 | 视觉小说、文字冒险多选项 | — |
 | [女子监狱看守](https://huangyouku.com/g/the-prison-guard) | 扮演36岁监狱看守艾米，在3D渲染的视觉小说中通过对话选项与数值取舍推进数天剧情。 | 视觉小说、文字冒险多选项 | — |
@@ -132,6 +134,7 @@ App Store 不收成人游戏，苹果手机又装不了安卓的 APK，所以能
 | [我的宿舍](https://huangyouku.com/g/my-dorm) | 大学毕业回家的主角帮助母亲把住宅改造成大学宿舍，在按天推进的剧情中通过对话选项决定与身边角色的互动路线。 | 视觉小说、文字冒险多选项 | — |
 | [我所不知的女师傅的情事](https://huangyouku.com/g/onna-shishou) | 少年与师傅生活在被帝国占领的奇幻村庄，探索迷宫采集素材、开发村庄设施，并面对师傅不为人知的秘密。 | 地牢探索、经营店铺城镇 | — |
 | [Violated Princess](https://huangyouku.com/g/violated-princess) | 操控贵族大小姐塞蕾娜在奇幻都市与洞窟中实时战斗、接委托，并在败北后继续推进的像素风动作RPG。 | 动作RPG、地牢探索 | — |
+| [逃离怪异车站](https://huangyouku.com/g/escapefreakystation) | 深夜误入异样车站的短篇悬疑视觉小说，逐节排查异常线索、寻找脱身路线并解锁不同结局 | 点击探索、解谜逃脱 | — |
 | [苍海的女间谍](https://huangyouku.com/g/lady-spy-of-the-azure-sea) | 在AI支配的近未来随舰潜入地牢，靠卡牌与分岔抉择推进任务的女间谍题材策略肉鸽RPG。 | 卡牌构筑DBG、地牢探索 | — |
 | [打工妻子的情事](https://huangyouku.com/g/part-tsuma-no-jouji) | 乡下出身的大学生在超市打工时结识一位成熟人妻，在都市日常中展开的成人向文字冒险。 | 视觉小说 | 7 小时 |
 | [侵蚀的人偶](https://huangyouku.com/g/damon) | 内向青年达蒙在生日收到神秘娃娃后，于宅邸及周边自由探索、触发事件并运用能力推进多条角色任务线。 | 自由日程沙盒、点击探索 | — |
