@@ -8,6 +8,8 @@
 
 [繁體中文](README.zh-Hant.md) · [每个文件的校验值](CHECKSUMS.md) · [整份数据](games.json) · 维护：[黄油库](https://huangyouku.com/)
 
+分开看：[RPG Maker 汉化安卓版](docs/rpgmaker-android.md) · [Ren'Py 汉化安卓版](docs/renpy-android.md) · [Galgame 中文版下载](docs/galgame-android.md) · [苹果手机网页在线玩](docs/iphone-online.md) · [500 MB 以内的小体积](docs/small-apk.md)
+
 ## 目录
 
 - [热门 20 款](#热门-20-款)
