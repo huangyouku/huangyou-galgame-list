@@ -9,6 +9,7 @@
    "about_hant": "在被紅天與黑月籠罩的現代都市裡，一群少年少女反覆被捲入「赤之夜」，一邊與異形和黑騎士戰鬥，一邊追查現象真相的懸疑奇幻視覺小說。",
    "original": "11eyes－罪と罰と贖いの少女－",
    "part": "Galgame 和视觉小说",
+   "engine": "吉里吉里",
    "play": [
     "视觉小说",
     "文字冒险多选项"
@@ -34,6 +35,7 @@
    "about_hant": "在現代都市與神器事件交織的舞台上，閱讀文字冒險劇情並調查石化事件。",
    "original": "9-nine-はるいろはるこいはるのかぜ",
    "part": "Galgame 和视觉小说",
+   "engine": "吉里吉里",
    "play": [
     "视觉小说"
    ],
@@ -58,6 +60,7 @@
    "about_hant": "在現代都市校園中，主角與同伴追查神器事件、以閱讀劇情為主的視覺小說。",
    "original": "9-nine-ここのつここのかここのいろ",
    "part": "Galgame 和视觉小说",
+   "engine": "吉里吉里",
    "play": [
     "视觉小说"
    ],
@@ -82,6 +85,7 @@
    "about_hant": "現代都市中，被靈異影片詛咒的主角與惡靈沙耶周旋，在晝夜探索、追逐躲藏與選項式對戰中推進故事。",
    "original": "あ、幽霊",
    "part": "剧情冒险",
+   "engine": "RPG Maker",
    "play": [
     "视觉小说",
     "点击探索",
@@ -114,6 +118,7 @@
    "about_hant": "以辦公室與日常居所為舞台的文字冒險：一名長期加班的下屬與嚴厲的女上司，從一句「媽媽」開始的相處故事。",
    "original": "ああっママになるっ！ ～アナタを想って溢れるおっぱい～",
    "part": "Galgame 和视觉小说",
+   "engine": "吉里吉里",
    "play": [
     "视觉小说"
    ],
@@ -138,6 +143,7 @@
    "about_hant": "像素風格的地下迷宮冒險，在虛空與遺蹟之間探索、戰鬥並收集道具",
    "original": "Adulttale",
    "part": "角色扮演 RPG",
+   "engine": "",
    "play": [
     "回合制RPG"
    ],
@@ -168,6 +174,7 @@
    "about_hant": "擁有預知能力的高中生與宣稱未來靠自己掌握的轉校生相遇，在夏季學園的廣播部裡展開的校園文字冒險。",
    "original": "あえて無視するキミとの未来 ～Relay broadcast～",
    "part": "Galgame 和视觉小说",
+   "engine": "吉里吉里",
    "play": [
     "视觉小说",
     "文字冒险多选项"
@@ -193,6 +200,7 @@
    "about_hant": "西元2200年，與女性人形機器人搭檔在近未來都市高速戰鬥的3D動作遊戲。",
    "original": "駆動妖精アイディールレイズ",
    "part": "动作和其他",
+   "engine": "Unity",
    "play": [
     "3D动作"
    ],
@@ -224,6 +232,7 @@
    "about_hant": "現代都市中，玩家以丈夫視角按周選擇離家或留家，觀察妻子與部下的相處並走向不同結局。",
    "original": "愛妻日記",
    "part": "Galgame 和视觉小说",
+   "engine": "吉里吉里",
    "play": [
     "视觉小说",
     "时间管理"
@@ -255,6 +264,7 @@
    "about_hant": "在現代海濱都市按星期和時段赴約，推進多條角色故事線",
    "original": "City Lights Love Bites",
    "part": "自由日程沙盒",
+   "engine": "Ren'Py",
    "play": [
     "自由日程沙盒",
     "恋爱模拟",
@@ -288,6 +298,7 @@
    "about_hant": "在被帝國迫害的醫生世界裡，最後一位醫生與監視他的監察官結伴南下，靠指令式戰鬥、公會委託與診療追查故鄉疫病之謎。",
    "original": "アルミオシオンの医術師",
    "part": "角色扮演 RPG",
+   "engine": "RPG Maker",
    "play": [
     "回合制RPG",
     "恋爱模拟"
@@ -319,6 +330,7 @@
    "about_hant": "以漂浮島上的學校為舞台，玩家以教師視角閱讀劇情並做出選擇，推進不同角色路線的戀愛視覺小說。",
    "original": "天色＊アイルノーツ",
    "part": "Galgame 和视觉小说",
+   "engine": "吉里吉里",
    "play": [
     "视觉小说",
     "文字冒险多选项"
@@ -344,6 +356,7 @@
    "about_hant": "天才魔女在多層隨機迷宮裡回合制探索與戰鬥，靠裝備、合成與角色數值一路推進到更深層。",
    "original": "アメリアと触手エロトラップダンジョン",
    "part": "角色扮演 RPG",
+   "engine": "RPG Maker",
    "play": [
     "回合制RPG",
     "地牢探索"
@@ -375,6 +388,7 @@
    "about_hant": "在奇幻世界與尋找寶石的少女結伴旅行，探索城鎮與迷宮、進行回合制戰鬥的RPG。",
    "original": "Angelite-エンゼライト-",
    "part": "角色扮演 RPG",
+   "engine": "RPG Maker",
    "play": [
     "回合制RPG",
     "地牢探索"
@@ -406,6 +420,7 @@
    "about_hant": "兩名少女在空無一人的電車終點站下車，在異變籠罩的村子裡度過三日——以閱讀與少量選項推進的恐怖懸疑文字冒險。",
    "original": "青い空のカミュ",
    "part": "Galgame 和视觉小说",
+   "engine": "吉里吉里",
    "play": [
     "视觉小说"
    ],
@@ -430,6 +445,7 @@
    "about_hant": "三十日村莊日程與四層迷宮探索的回合制RPG，圍繞詛咒與多重結局展開。",
    "original": "アリナと淫魔の呪い",
    "part": "角色扮演 RPG",
+   "engine": "RPG Maker",
    "play": [
     "回合制RPG",
     "地牢探索",
@@ -462,6 +478,7 @@
    "about_hant": "在末日後的旅館與外部區域間行動，推進角色事件、管理資源並應對回合制戰鬥。",
    "original": "Astral Lust",
    "part": "自由日程沙盒",
+   "engine": "Ren'Py",
    "play": [
     "自由日程沙盒",
     "视觉小说",
@@ -494,6 +511,7 @@
    "about_hant": "被父親送往遠方舊識家中的年輕男子，在3DCG視覺小說裡通過對話選項與多位角色往來並推進劇情。",
    "original": "Away from Home",
    "part": "剧情冒险",
+   "engine": "Ren'Py",
    "play": [
     "视觉小说",
     "文字冒险多选项"
@@ -525,6 +543,7 @@
    "about_hant": "幕末京都為舞台，跟隨被新選組所救的主人公經歷新選組與時代動盪的長篇文字冒險。",
    "original": "幕末尽忠報国烈士伝　MIBURO",
    "part": "Galgame 和视觉小说",
+   "engine": "吉里吉里",
    "play": [
     "视觉小说"
    ],
@@ -549,6 +568,7 @@
    "about_hant": "冷靜的女研究員在研究所與城鎮間探索、收集詞彙並開發發明品，追查盜竊事件真相的探索RPG。",
    "original": "Ｈ？英知？爆乳研究員の異常な探求性質！",
    "part": "角色扮演 RPG",
+   "engine": "RPG Maker",
    "play": [
     "动作RPG",
     "文字冒险多选项",
@@ -581,6 +601,7 @@
    "about_hant": "骰子加忍術卡組，在百鬼夜行的年代討伐妖魔",
    "original": "Half-Demon Shinobi",
    "part": "动作和其他",
+   "engine": "RPG Maker",
    "play": [
     "卡牌构筑DBG",
     "回合制RPG"
@@ -612,6 +633,7 @@
    "about_hant": "一款以現代家庭為舞台、用 3D 渲染畫面與過場影片推進劇情的 Ren'Py 短篇視覺小說。",
    "original": "The Beautiful Mother in the Palm",
    "part": "剧情冒险",
+   "engine": "Ren'Py",
    "play": [
     "视觉小说"
    ],
@@ -642,6 +664,7 @@
    "about_hant": "在奇幻大陸的神龕城周邊探索、接任務、戰鬥並培養角色關係的角色扮演遊戲。",
    "original": "Befall Saga",
    "part": "角色扮演 RPG",
+   "engine": "RPG Maker",
    "play": [
     "回合制RPG"
    ],
@@ -673,6 +696,7 @@
    "about_hant": "把倒閉的浴場重新開起來，還要進山採藥",
    "original": "Immoral-Bathhouse",
    "part": "经营养成",
+   "engine": "Unity",
    "play": [
     "经营店铺城镇",
     "时间管理",
@@ -683,11 +707,11 @@
    "hours": 0,
    "url": "https://huangyouku.com/g/beideyuchang",
    "android": {
-    "file": "Immoral-Bathhouse-Android-v59.apk",
-    "size": 565942084,
-    "sha256": "fa564c971515ca055ecd70543ca697ebe752863ff8b93029fbf164c32bbe86ca",
+    "file": "Immoral-Bathhouse-Android-v62.apk",
+    "size": 565974852,
+    "sha256": "b6d6336b86f631166dcbb2a8cba185088473e14a1942f345f8f7aa6d5a06d3a4",
     "version": "v0.0.54",
-    "scanned": "2026-12-30",
+    "scanned": "",
     "first_run": "第一次打开会下载约 1.8 GB 游戏数据，请连 Wi-Fi，手机先留 11 GB 空间"
    },
    "windows": {
@@ -707,6 +731,7 @@
    "about_hant": "一款以歐美大學校園為舞台的3D視覺小說，玩家扮演大一新生，在兄弟會生活中做出選擇並體驗多種迷你遊戲。",
    "original": "Being a DIK",
    "part": "剧情冒险",
+   "engine": "Ren'Py",
    "play": [
     "视觉小说",
     "文字冒险多选项",
@@ -740,6 +765,7 @@
    "about_hant": "以旅館與宅邸為舞台、圍繞兩段額外故事展開的視覺小說番外。",
    "original": "媚肉の香り 番外編",
    "part": "Galgame 和视觉小说",
+   "engine": "吉里吉里",
    "play": [
     "视觉小说"
    ],
@@ -764,6 +790,7 @@
    "about_hant": "在天使與惡魔共存的奇幻世界中探索、戰鬥並經營店鋪的回合制RPG。",
    "original": "BizzareHolyLand",
    "part": "角色扮演 RPG",
+   "engine": "Ren'Py",
    "play": [
     "回合制RPG",
     "地牢探索",
@@ -797,6 +824,7 @@
    "about_hant": "以《愛麗絲夢遊仙境》為題材的黑暗童話 RPG，在開放式地圖裡探索不思議之國、擊敗魔獸收集魂，結局不止一個",
    "original": "BLACKSOULSII ~愛しき貴方へ贈る不思議の国~",
    "part": "角色扮演 RPG",
+   "engine": "RPG Maker",
    "play": [
     "回合制RPG",
     "地牢探索"
@@ -829,6 +857,7 @@
    "about_hant": "現代都市題材的 3D 渲染視覺小說：為奶奶的藥費在酒吧打工的雅娜，靠一次次選擇決定收入與去向。",
    "original": "Bodycount",
    "part": "剧情冒险",
+   "engine": "Ren'Py",
    "play": [
     "视觉小说",
     "文字冒险多选项",
@@ -861,6 +890,7 @@
    "about_hant": "被古老惡魔附身的大學生，在家庭與都市的日常裡一邊應付惡魔的要求，一邊用選擇決定身邊人的命運。",
    "original": "Bright Lord",
    "part": "剧情冒险",
+   "engine": "Ren'Py",
    "play": [
     "视觉小说",
     "文字冒险多选项"
@@ -892,6 +922,7 @@
    "about_hant": "以王妃伊蕾娜為主角的奇幻成人視覺小說，在獸人王的城堡中通過選擇推進劇情與結局。",
    "original": "豚姫様",
    "part": "Galgame 和视觉小说",
+   "engine": "吉里吉里",
    "play": [
     "视觉小说",
     "文字冒险多选项"
@@ -917,6 +948,7 @@
    "about_hant": "現代都市中，主人公為擺脫死亡命運協助死神經營咖啡館，並在日常中展開多條戀愛路線的視覺小說。",
    "original": "喫茶ステラと死神の蝶",
    "part": "Galgame 和视觉小说",
+   "engine": "吉里吉里",
    "play": [
     "视觉小说",
     "文字冒险多选项"
@@ -942,6 +974,7 @@
    "about_hant": "鍛造師帶著魔劍走迷宮，198 張地圖",
    "original": "蒼キ光と魔剣の鍛冶師",
    "part": "动作和其他",
+   "engine": "RPG Maker",
    "play": [
     "动作RPG",
     "地牢探索"
@@ -973,6 +1006,7 @@
    "about_hant": "扮演東漢末年的曹操，按月經營勢力、出兵攻打諸侯，並把各路諸侯身邊的女性納入後宮。",
    "original": "人妻三国志 ～曹操の貞操防衛戦～",
    "part": "经营养成",
+   "engine": "Unity",
    "play": [
     "养成调教",
     "时间管理"
@@ -1005,6 +1039,7 @@
    "about_hant": "扮演天才魔法使塞莉卡，在奇幻王都的街巷與店鋪間移動、觸發事件並探索迷宮，逐步推進一段圍繞成人商店展開的劇情。",
    "original": "セリカマギア ～幼馴染のツンデレ隠れマゾ魔法使いが専用オナホNTRされる王都アダルトショップ編～",
    "part": "角色扮演 RPG",
+   "engine": "RPG Maker",
    "play": [
     "回合制RPG",
     "地牢探索",
@@ -1037,6 +1072,7 @@
    "about_hant": "在失去慾望的奇幻世界裡探索地圖、與敵人交戰並收集慾望變強的角色扮演遊戲。",
    "original": "Chaos Souls",
    "part": "角色扮演 RPG",
+   "engine": "",
    "play": [],
    "score": 0,
    "hours": 0,
@@ -1065,6 +1101,7 @@
    "about_hant": "在泰國小鎮打工度日、夜裡撞鬼的 3DCG 戀愛模擬：按時段跑地圖、攢好感、逐個解鎖角色劇情。",
    "original": "Cheeky Ghost Girl",
    "part": "自由日程沙盒",
+   "engine": "Ren'Py",
    "play": [
     "自由日程沙盒",
     "恋爱模拟",
@@ -1099,6 +1136,7 @@
    "about_hant": "太平洋沿岸小鎮住廼江城的夏日人魚祭，主角在祭典之夜救起一名歌聲優美的少女，由此展開與數名女主角的日常與戀愛故事。",
    "original": "ちいさな彼女の小夜曲",
    "part": "Galgame 和视觉小说",
+   "engine": "吉里吉里",
    "play": [
     "视觉小说"
    ],
@@ -1123,6 +1161,7 @@
    "about_hant": "大正年間的東京，華族小姐在接連的不幸中與身邊數名男性產生交集，由玩家選擇決定走向的多結局文字冒險。",
    "original": "蝶の毒 華の鎖",
    "part": "Galgame 和视觉小说",
+   "engine": "吉里吉里",
    "play": [
     "视觉小说",
     "文字冒险多选项"
@@ -1148,6 +1187,7 @@
    "about_hant": "在被海包圍的孤島全寄宿學園裡，主角與同伴們的平靜日常因一隻黑盒和一名黑衣少女而被打斷——以讀劇情和地圖移動推進的長篇 ADV。",
    "original": "ChronoBox -クロノボックス-",
    "part": "Galgame 和视觉小说",
+   "engine": "吉里吉里",
    "play": [
     "视觉小说",
     "点击探索"
@@ -1173,6 +1213,7 @@
    "about_hant": "一名閉門不出的大學生主角，在為期7天的教習中展開的像素動畫成人向冒險遊戲。",
    "original": "CIRCLEMATE サークルメイト",
    "part": "剧情冒险",
+   "engine": "Unity",
    "play": [
     "视觉小说"
    ],
@@ -1204,6 +1245,7 @@
    "about_hant": "轉生為乙女遊戲惡役千金的破滅迴避RPG，在貴族學院裡改寫自己被處刑或被迫聯姻的結局。",
    "original": "クレア・ストラグル",
    "part": "角色扮演 RPG",
+   "engine": "Unity",
    "play": [
     "动作 RPG"
    ],
@@ -1235,6 +1277,7 @@
    "about_hant": "以現代辦公室與夜店為舞台的 3D 成人視覺小說，靠逐日推進的對話選項決定劇情走向與結局。",
    "original": "Coffee Break",
    "part": "剧情冒险",
+   "engine": "Ren'Py",
    "play": [
     "视觉小说",
     "文字冒险多选项"
@@ -1266,6 +1309,7 @@
    "about_hant": "一款奇幻題材的3D渲染沙盒遊戲：玩家扮演為查明家族被逐緣由而踏上旅程的主角，在人類與神話生物關係緊張的世界裡自由行動、推進各條角色線。",
    "original": "Corrupted Kingdoms",
    "part": "自由日程沙盒",
+   "engine": "Ren'Py",
    "play": [
     "自由日程沙盒"
    ],
@@ -1296,6 +1340,7 @@
    "about_hant": "開學第一天被捲入異世界的大學生，在九大領域與宗門之間修煉、結識同伴並做出選擇的 3DCG 視覺小說。",
    "original": "Cross Realms",
    "part": "剧情冒险",
+   "engine": "Ren'Py",
    "play": [
     "视觉小说",
     "文字冒险多选项",
@@ -1328,6 +1373,7 @@
    "about_hant": "為了解開鎧甲的詛咒，去找六件聖器",
    "original": "Cursed Armor",
    "part": "角色扮演 RPG",
+   "engine": "RPG Maker",
    "play": [
     "回合制RPG",
     "地牢探索",
@@ -1360,6 +1406,7 @@
    "about_hant": "帝國公主踏上旅程，走遍三座城尋找聖物",
    "original": "Cursed Armor II",
    "part": "动作和其他",
+   "engine": "RPG Maker",
    "play": [
     "动作RPG",
     "地牢探索",
@@ -1392,6 +1439,7 @@
    "about_hant": "操控失憶少女在廢墟都市與機械荒原中闖關，搭配 16 種武器迎戰強敵",
    "original": "Cyan Brain",
    "part": "动作和其他",
+   "engine": "Unity",
    "play": [
     "横版动作"
    ],
@@ -1423,6 +1471,7 @@
    "about_hant": "內向青年達蒙在生日收到神秘娃娃後，於宅邸及周邊自由探索、觸發事件並運用能力推進多條角色任務線。",
    "original": "Damon",
    "part": "自由日程沙盒",
+   "engine": "RPG Maker",
    "play": [
     "自由日程沙盒",
     "点击探索"
@@ -1454,6 +1503,7 @@
    "about_hant": "以傳統武俠劇情和橫向捲軸動作戰鬥為核心的江湖角色扮演，五大門派故事線之外還能建幫派、運鏢、參加武林大會",
    "original": "Path of Kung Fu",
    "part": "动作和其他",
+   "engine": "Unity",
    "play": [
     "横版动作",
     "动作RPG"
@@ -1486,6 +1536,7 @@
    "about_hant": "踏入江湖的武俠角色扮演，一邊種田採礦經營山村，一邊修煉心法闖蕩各地",
    "original": "",
    "part": "经营养成",
+   "engine": "Unity",
    "play": [
     "经营店铺城镇",
     "时间管理",
@@ -1495,11 +1546,11 @@
    "hours": 0,
    "url": "https://huangyouku.com/g/daxiakuangxiangqu",
    "android": {
-    "file": "DaXiaKuangXiangQu-v26.10.19-Android-v59.apk",
-    "size": 1784338315,
-    "sha256": "062cc5c6075d16feb3dea8819bfd30d07fd55d4c0315332d494010a3dabaf08e",
+    "file": "DaXiaKuangXiangQu-v26.10.19-Android-v62.apk",
+    "size": 1784371083,
+    "sha256": "07f893a8283d7a0575e1d57b5fe3b84362d739115b0d56d892d89d7a4ac9cf96",
     "version": "v26.10.19",
-    "scanned": "2026-12-31",
+    "scanned": "",
     "first_run": "第一次打开要解压约 6 GB 数据，手机先留 14 GB 空间"
    },
    "windows": {
@@ -1519,6 +1570,7 @@
    "about_hant": "一款以現代日本小鎮為舞台、圍繞時間回溯時計展開的多路線視覺小說。",
    "original": "できない私が、くり返す。",
    "part": "Galgame 和视觉小说",
+   "engine": "吉里吉里",
    "play": [
     "视觉小说"
    ],
@@ -1543,6 +1595,7 @@
    "about_hant": "穿越荒漠與遺蹟據點的 3D 冒險視覺小說，在旅途中結識夥伴並推進多線劇情",
    "original": "Desert Stalker",
    "part": "自由日程沙盒",
+   "engine": "Ren'Py",
    "play": [
     "自由日程沙盒",
     "视觉小说",
@@ -1576,6 +1629,7 @@
    "about_hant": "新婚夫婦與寄住家中的年輕人同處一個屋簷下，玩家以丈夫的第一人稱視角閱讀劇情、做出選擇，靠手機簡訊與畫廊推進章節的 3DCG 視覺小說。",
    "original": "その日、献身的な妻は身を捧げた。",
    "part": "剧情冒险",
+   "engine": "Ren'Py",
    "play": [
     "视觉小说",
     "文字冒险多选项"
@@ -1607,6 +1661,7 @@
    "about_hant": "搖滾樂隊主唱在深山洋館接受導演的演技指導，卻陷入精心設計的陷阱。",
    "original": "Divagate",
    "part": "剧情冒险",
+   "engine": "RPG Maker",
    "play": [
     "解谜逃脱",
     "点击探索"
@@ -1638,6 +1693,7 @@
    "about_hant": "劍聖弟子蕾莉為追尋黑龍與舊日噩夢踏上旅途，在奇幻諸國間以回合制指令戰鬥推進的 RPG。",
    "original": "ドラゴンコンキスタ",
    "part": "角色扮演 RPG",
+   "engine": "RPG Maker",
    "play": [
     "回合制RPG"
    ],
@@ -1668,6 +1724,7 @@
    "about_hant": "分手後暫住老朋友家的主角，在現代都市住宅與城鎮間自由安排日程，通過互動與打工提升數值並推進角色事件。",
    "original": "Dreamer Life",
    "part": "自由日程沙盒",
+   "engine": "Ren'Py",
    "play": [
     "自由日程沙盒",
     "时间管理",
@@ -1701,6 +1758,7 @@
    "about_hant": "邊境城市裡的時間管理和數值養成",
    "original": "Fallen Elf Freya",
    "part": "经营养成",
+   "engine": "Unity",
    "play": [
     "养成调教",
     "时间管理",
@@ -1733,6 +1791,7 @@
    "about_hant": "在古城裡一層層往下探的角色扮演",
    "original": "Unholy Maiden",
    "part": "角色扮演 RPG",
+   "engine": "RPG Maker",
    "play": [
     "回合制RPG",
     "地牢探索",
@@ -1765,6 +1824,7 @@
    "about_hant": "繼承旅館的旅行商人夢，在奇幻城鎮裡經營旅館並培養奴隸莉娜，通過每日行動與分支選擇推進多路線。",
    "original": "Egg Maiden",
    "part": "经营养成",
+   "engine": "Ren'Py",
    "play": [
     "养成调教",
     "经营店铺城镇",
@@ -1798,6 +1858,7 @@
    "about_hant": "底層冒險者在森林與城鎮之間採集素材、調配藥劑，逐步接近沉默寡言的魔法使伊萊莎的奇幻 RPG。",
    "original": "イライザの秘薬",
    "part": "自由日程沙盒",
+   "engine": "RPG Maker",
    "play": [
     "自由日程沙盒",
     "点击探索"
@@ -1829,6 +1890,7 @@
    "about_hant": "扮演精靈族守望者莉娜，在迷霧之森的村莊抵禦異種怪物來襲，並往返城鎮與地牢招募培養怪物、製作卷軸強化戰力的奇幻塔防RPG。",
    "original": "Elven Watcher",
    "part": "动作和其他",
+   "engine": "Unity",
    "play": [
     "塔防",
     "地牢探索"
@@ -1861,6 +1923,7 @@
    "about_hant": "管理一支女性冒險者隊伍，在沼澤地牢裡進行橫向捲軸回合制探索與戰鬥，並打理她們的裝備、怪癖與角色數值。",
    "original": "Ero Dungeons",
    "part": "角色扮演 RPG",
+   "engine": "Godot",
    "play": [
     "回合制RPG",
     "地牢探索",
@@ -1893,6 +1956,7 @@
    "about_hant": "連上虛擬世界的高中生活，在魔法學院、西部小鎮和霓虹街區之間來回跑",
    "original": "Eternum",
    "part": "剧情冒险",
+   "engine": "Ren'Py",
    "play": [
     "视觉小说",
     "文字冒险多选项",
@@ -1927,6 +1991,7 @@
    "about_hant": "穿越進遊戲世界的男主角，在住處主介面選擇拜訪不同女性，靠點擊畫面推進場景並累積各自互動次數的 3D 靜態 CG 沙盒。",
    "original": "Evil Life",
    "part": "自由日程沙盒",
+   "engine": "Ren'Py",
    "play": [
     "自由日程沙盒",
     "点击探索"
@@ -1958,6 +2023,7 @@
    "about_hant": "在無盡地下通道中觀察並找出異變，通過互動排除它們以推進實驗的 2D 探索遊戲。",
    "original": "Exit Lust",
    "part": "动作和其他",
+   "engine": "Unity",
    "play": [
     "解谜逃脱"
    ],
@@ -1989,6 +2055,7 @@
    "about_hant": "在中世紀風格的都市裡與女僕莉莉同住，一邊經營祖父留下的酒館，一邊與她互動、換裝的模擬養成遊戲。",
    "original": "Fallen / Brand New World",
    "part": "经营养成",
+   "engine": "Unity",
    "play": [
     "经营店铺城镇",
     "换装",
@@ -2022,6 +2089,7 @@
    "about_hant": "中文配音的修仙角色扮演，主角上官月",
    "original": "",
    "part": "角色扮演 RPG",
+   "engine": "RPG Maker",
    "play": [
     "回合制RPG",
     "地牢探索",
@@ -2054,6 +2122,7 @@
    "about_hant": "亡國公主從頭修仙，一路打回去",
    "original": "緋月仙行錄",
    "part": "角色扮演 RPG",
+   "engine": "RPG Maker",
    "play": [
     "回合制RPG"
    ],
@@ -2084,6 +2153,7 @@
    "about_hant": "值守深夜漢堡店四個班次，按點單順序限時拼裝漢堡，穩住狀態撐到早上六點",
    "original": "Four Nights at the Burger Shop ～ハンバーガー食べながら食べられるミニゲーム～",
    "part": "动作和其他",
+   "engine": "Unity",
    "play": [
     "小游戏合集",
     "QTE"
@@ -2115,6 +2185,7 @@
    "about_hant": "扮演魔女芙蕾雅，通過戰鬥與採集獲取素材製作藥水，在經營店鋪的同時體驗豐富的角色事件。",
    "original": "フレイヤのポーション屋",
    "part": "角色扮演 RPG",
+   "engine": "RPG Maker",
    "play": [
     "回合制RPG",
     "经营店铺城镇"
@@ -2146,6 +2217,7 @@
    "about_hant": "在奇幻小鎮阿卡迪亞按天生活，選擇地點與角色互動、工作賺錢並推進多條角色路線的沙盒視覺小說。",
    "original": "Friendship with Benefits",
    "part": "自由日程沙盒",
+   "engine": "Ren'Py",
    "play": [
     "自由日程沙盒",
     "视觉小说",
@@ -2178,6 +2250,7 @@
    "about_hant": "在現代都市的校園與黑道之間，主角與神秘罪犯“魔王”展開鬥智追蹤的章節式視覺小說。",
    "original": "G線上の魔王",
    "part": "Galgame 和视觉小说",
+   "engine": "吉里吉里",
    "play": [
     "视觉小说",
     "文字冒险多选项"
@@ -2203,6 +2276,7 @@
    "about_hant": "搬進新公寓後與鄰房住戶通過日程安排、訊息交流與多分支事件逐步熟絡的戀愛模擬遊戲",
    "original": "おとなりの奥様は今日も独り2 遅咲きの青い春",
    "part": "经营养成",
+   "engine": "TyranoScript",
    "play": [
     "时间管理",
     "视觉小说",
@@ -2235,6 +2309,7 @@
    "about_hant": "從一個小洞穴開始，擴張領地、招兵買馬",
    "original": "ゴブリンの巣穴",
    "part": "经营养成",
+   "engine": "吉里吉里",
    "play": [
     "时间管理",
     "战棋SRPG"
@@ -2267,6 +2342,7 @@
    "about_hant": "一款3D歐美視覺小說，玩家扮演男性主角在現代城市中通過對話選擇和點擊探索推進劇情，與多位女性角色互動。",
    "original": "Getting Intimate",
    "part": "剧情冒险",
+   "engine": "Ren'Py",
    "play": [
     "视觉小说",
     "点击探索",
@@ -2299,6 +2375,7 @@
    "about_hant": "魔女斯嘉麗被困哥布林洞窟，靠與哥布林交涉、收集素材與鍊金合成，在 20 天期限內做出鑰匙逃出去。",
    "original": "ゴブリン洞窟からの脱出～スカーレットの受難～",
    "part": "自由日程沙盒",
+   "engine": "RPG Maker",
    "play": [
     "自由日程沙盒",
     "解谜逃脱",
@@ -2332,6 +2409,7 @@
    "about_hant": "在奇幻村莊裡自由安排每天的行程，與多位女性角色培養好感、接任務、擴建家園的 3D 沙盒養成遊戲。",
    "original": "Goddesses' Whim",
    "part": "自由日程沙盒",
+   "engine": "Ren'Py",
    "play": [
     "自由日程沙盒",
     "恋爱模拟",
@@ -2365,6 +2443,7 @@
    "about_hant": "一位身敗名裂的職業摔跤手進入摔跤與現場表演結合的地下賽事，在分支劇情中周旋於對手、金主與同行之間。",
    "original": "Going Over",
    "part": "剧情冒险",
+   "engine": "Ren'Py",
    "play": [
     "视觉小说",
     "文字冒险多选项"
@@ -2396,6 +2475,7 @@
    "about_hant": "在夏日小鎮的日常裡讀劇情、做選擇，與同住的家人和朋友往來的 3D 渲染視覺小說。",
    "original": "Guilty Pleasure",
    "part": "剧情冒险",
+   "engine": "Ren'Py",
    "play": [
     "视觉小说",
     "文字冒险多选项"
@@ -2427,6 +2507,7 @@
    "about_hant": "以通勤電車為舞台的點擊互動模擬：在車廂畫面裡點擊角色累積數值，再用結算點數購買技能解鎖新的互動項目。",
    "original": "ぐるぐる痴○電車",
    "part": "动作和其他",
+   "engine": "吉里吉里",
    "play": [
     "触摸互动"
    ],
@@ -2457,6 +2538,7 @@
    "about_hant": "在無人島上與三位女僕共同探索、收集素材並尋找離開方法的事件探索型RPG。",
    "original": "",
    "part": "自由日程沙盒",
+   "engine": "RPG Maker",
    "play": [
     "自由日程沙盒",
     "换装"
@@ -2488,6 +2570,7 @@
    "about_hant": "失憶少年在奇幻大陸德海納探索地下城、戰鬥升級並推進圍繞寶珠的主線。",
    "original": "はいてないRPG",
    "part": "角色扮演 RPG",
+   "engine": "RPG Maker",
    "play": [
     "回合制RPG",
     "地牢探索"
@@ -2519,6 +2602,7 @@
    "about_hant": "在被森林環繞的學園祭之夜，主人公與四名學生被困校內，通過大量選項與多路線調查學園怪談和死亡傳聞的懸疑視覺小說。",
    "original": "箱庭の学園",
    "part": "Galgame 和视觉小说",
+   "engine": "吉里吉里",
    "play": [
     "视觉小说",
     "文字冒险多选项"
@@ -2544,6 +2628,7 @@
    "about_hant": "能看見他人留下色彩痕跡的高中生住進表親管理的舊宿舍，與一位沒有顏色的銀髮少女相遇的校園戀愛視覺小說。",
    "original": "花の野に咲くうたかたの",
    "part": "Galgame 和视觉小说",
+   "engine": "吉里吉里",
    "play": [
     "视觉小说",
     "文字冒险多选项"
@@ -2569,6 +2654,7 @@
    "about_hant": "扮演接案水電工在異世界村莊打零工、攢錢並與各女性角色推進劇情的 2D 沙盒冒險。",
    "original": "Handyman Fantasy ハンディマン・ファンタジー",
    "part": "自由日程沙盒",
+   "engine": "Unity",
    "play": [
     "自由日程沙盒",
     "小游戏合集"
@@ -2601,6 +2687,7 @@
    "about_hant": "夏季尾聲被相識多年的姐姐帶進房間同住，在數十天裡靠分配每日行動與數值養成推進劇情的 2D 養成向作品。",
    "original": "Happiness Double Room",
    "part": "经营养成",
+   "engine": "Unity",
    "play": [
     "时间管理",
     "视觉小说"
@@ -2633,6 +2720,7 @@
    "about_hant": "一款以現代家庭與夏日城市為舞台的沙盒式互動遊戲，玩家安排日常、觸發角色事件並幫助女兒尋找寫作靈感。",
    "original": "Happy Summer",
    "part": "自由日程沙盒",
+   "engine": "Ren'Py",
    "play": [
     "自由日程沙盒",
     "点击探索",
@@ -2665,6 +2753,7 @@
    "about_hant": "船在風暴裡散了架，漂到一座與外界斷了聯繫的島",
    "original": "Happy Island Fantasy",
    "part": "自由日程沙盒",
+   "engine": "Unity",
    "play": [
     "自由日程沙盒",
     "小游戏合集"
@@ -2673,11 +2762,11 @@
    "hours": 0,
    "url": "https://huangyouku.com/g/happyislandfantasy",
    "android": {
-    "file": "Happy-Island-Fantasy-Android-v59.apk",
-    "size": 565937988,
-    "sha256": "1b7d9088936984451405f9d6ed864022d37d2af5b502f67a521be6f69a149b53",
+    "file": "Happy-Island-Fantasy-Android-v62.apk",
+    "size": 565974852,
+    "sha256": "b3852f345bf6f7e37256af28a0e7efaf4dff6f49210119311b0cde729a04358b",
     "version": "v1.2.0.3",
-    "scanned": "2026-12-30",
+    "scanned": "",
     "first_run": "第一次打开会下载约 7 GB 游戏数据，请连 Wi-Fi，手机先留 16 GB 空间"
    },
    "windows": {
@@ -2697,6 +2786,7 @@
    "about_hant": "以 3DCG 視覺小說形式展開的現代都市感情劇，玩家通過對話選項與角色數值推進多集劇情。",
    "original": "Hard to Love",
    "part": "剧情冒险",
+   "engine": "Ren'Py",
    "play": [
     "视觉小说",
     "文字冒险多选项",
@@ -2729,6 +2819,7 @@
    "about_hant": "在現代日本高中與花店之間奔走的校園生活視覺小說，圍繞園藝部重建展開。",
    "original": "晴のちきっと菜の花びより",
    "part": "Galgame 和视觉小说",
+   "engine": "吉里吉里",
    "play": [
     "视觉小说",
     "文字冒险多选项"
@@ -2754,6 +2845,7 @@
    "about_hant": "在偏遠鄉村經營牧場、與鎮上女性居民加深關係並推進小鎮延續的模擬養成遊戲。",
    "original": "ハーレム!牧場らいふ",
    "part": "经营养成",
+   "engine": "RPG Maker",
    "play": [
     "时间管理",
     "自由日程沙盒",
@@ -2786,6 +2878,7 @@
    "about_hant": "繼承異國酒店，通過經營設施、安排時段和培養角色數值來推進多角色故事線的3DCG沙盒養成遊戲。",
    "original": "Harem Hotel",
    "part": "经营养成",
+   "engine": "Ren'Py",
    "play": [
     "经营店铺城镇",
     "养成调教",
@@ -2819,6 +2912,7 @@
    "about_hant": "被傳送到異世界的學生在羅馬風城邦間自由探索、接任務賺錢，擴建自己的城堡並推進多位同伴的事件線。",
    "original": "Harem in Another World",
    "part": "自由日程沙盒",
+   "engine": "RPG Maker",
    "play": [
     "自由日程沙盒",
     "经营店铺城镇",
@@ -2853,6 +2947,7 @@
    "about_hant": "在奇幻帝國接手一間破敗酒館兼冒險者公會：派成員出任務、賺金幣、修店面，按天推進劇情與角色事件。",
    "original": "Harem in Another World 2",
    "part": "经营养成",
+   "engine": "RPG Maker",
    "play": [
     "经营店铺城镇",
     "时间管理",
@@ -2885,6 +2980,7 @@
    "about_hant": "以臨海都市的成稜學園為舞台，主角在學生會下屬社團裡追查接連發生的謎團，並通過分支選項進入不同女主角路線的學園文字冒險。",
    "original": "春音アリス＊グラム",
    "part": "Galgame 和视觉小说",
+   "engine": "吉里吉里",
    "play": [
     "视觉小说",
     "文字冒险多选项"
@@ -2910,6 +3006,7 @@
    "about_hant": "一款以現代家庭日常為舞台的3DCG視覺小說，玩家通過章節劇情與選項推進故事，並可在畫廊回放已解鎖的動態演出。",
    "original": "Heart Problems",
    "part": "剧情冒险",
+   "engine": "Ren'Py",
    "play": [
     "视觉小说"
    ],
@@ -2940,6 +3037,7 @@
    "about_hant": "宗門裡長大的女修，從入門寫到下山",
    "original": "",
    "part": "角色扮演 RPG",
+   "engine": "RPG Maker",
    "play": [
     "回合制RPG",
     "养成调教",
@@ -2972,6 +3070,7 @@
    "about_hant": "在巨型都市赫利俄賴斯與自稱姐姐的人重聚，通過點選探索和對話選項推進的3DCG視覺小說。",
    "original": "Heliorise",
    "part": "剧情冒险",
+   "engine": "Ren'Py",
    "play": [
     "视觉小说",
     "文字冒险多选项",
@@ -3004,6 +3103,7 @@
    "about_hant": "在被精英少年少女佔據的學園裡，唯一的男性「王冠」與五名女學生圍繞學園制度展開交鋒的文字冒險。",
    "original": "ハロー・レディ！",
    "part": "Galgame 和视觉小说",
+   "engine": "吉里吉里",
    "play": [
     "视觉小说",
     "文字冒险多选项"
@@ -3029,6 +3129,7 @@
    "about_hant": "以名門學園學生組織「Crowns」為舞台的文字冒險追加篇章，在標題畫面選擇兩條「if」路線，閱讀主角與專屬女僕、副代表之間的故事。",
    "original": "ハロー・レディ！ -New Division-",
    "part": "Galgame 和视觉小说",
+   "engine": "吉里吉里",
    "play": [
     "视觉小说"
    ],
@@ -3053,6 +3154,7 @@
    "about_hant": "以學園社團為舞台，圍繞“戀愛觀測部”的調查展開的戀愛冒險視覺小說。",
    "original": "ひこうき雲の向こう側",
    "part": "Galgame 和视觉小说",
+   "engine": "吉里吉里",
    "play": [
     "视觉小说",
     "文字冒险多选项"
@@ -3084,6 +3186,7 @@
    "about_hant": "現代都市裡與高中同學重逢的文字冒險：讀劇情、在少量選項處做選擇，看兩個成年人如何把關係重新理順。",
    "original": "日向千尋は仕事が続かない",
    "part": "Galgame 和视觉小说",
+   "engine": "吉里吉里",
    "play": [
     "视觉小说"
    ],
@@ -3108,6 +3211,7 @@
    "about_hant": "在方塊世界地圖上採集資源、合成工具並與怪物娘角色互動的同人沙盒。",
    "original": "Hornycraft",
    "part": "自由日程沙盒",
+   "engine": "Ren'Py",
    "play": [
     "自由日程沙盒",
     "点击探索",
@@ -3141,6 +3245,7 @@
    "about_hant": "奇幻戰國背景的回合制RPG：主角與同伴受命調查蜘蛛神庇護的國度，在探索、戰鬥與羈絆事件中推進多路線劇情。",
    "original": "カオスのおとしご",
    "part": "角色扮演 RPG",
+   "engine": "RPG Maker",
    "play": [
     "回合制RPG"
    ],
@@ -3171,6 +3276,7 @@
    "about_hant": "在道場與海邊小鎮推進日常訓練、小遊戲與角色故事",
    "original": "護身術道場 秘密のNTRレッスン",
    "part": "经营养成",
+   "engine": "Unity",
    "play": [
     "养成调教"
    ],
@@ -3201,6 +3307,7 @@
    "about_hant": "在現代都市與青梅竹馬同居，通過每週安排訓練、直播與打工，把她培養成百萬粉絲偶像的養成模擬。",
    "original": "イケない！ 同棲らいふ",
    "part": "经营养成",
+   "engine": "TyranoScript",
    "play": [
     "养成调教",
     "时间管理",
@@ -3233,6 +3340,7 @@
    "about_hant": "東國武士少女受託護衛亡國公主穿越敵國領土，在回合制戰鬥中殺出一條亡命之路的奇幻RPG。",
    "original": "命に代えてもお守りします!",
    "part": "角色扮演 RPG",
+   "engine": "RPG Maker",
    "play": [
     "回合制RPG"
    ],
@@ -3263,6 +3371,7 @@
    "about_hant": "被召喚到異世界小鎮的主角，在晝夜循環裡跑圖、經營與居民的關係並推進各條角色線的像素沙盒RPG。",
    "original": "Isekai Awakening",
    "part": "自由日程沙盒",
+   "engine": "RPG Maker",
    "play": [
     "自由日程沙盒",
     "养成调教",
@@ -3296,6 +3405,7 @@
    "about_hant": "被召喚到只有女性的奇幻王國，以閱讀劇情和選項推進各角色場景的視覺小說。",
    "original": "異世界の王国丸ごと俺の孕ませオナホハーレム！",
    "part": "Galgame 和视觉小说",
+   "engine": "吉里吉里",
    "play": [
     "视觉小说",
     "文字冒险多选项"
@@ -3321,6 +3431,7 @@
    "about_hant": "主角與戀人、妹妹被轉移到異世界並落腳一家旅店，一邊幫忙經營、一邊在王都收集情報，按時間推進的奇幻模擬遊戲。",
    "original": "異世界NTR旅館 ～恋人と妹が知らない間に奪われていく～",
    "part": "经营养成",
+   "engine": "",
    "play": [
     "时间管理",
     "经营店铺城镇"
@@ -3353,6 +3464,7 @@
    "about_hant": "在被結界封鎖的謎之島嶼上，帶兩名同伴探索迷宮、打回合制戰鬥，並按章節排程推進關係與結局的奇幻RPG。",
    "original": "リボーン・アイランド ～寝取らせプレイと愛のカタチ～",
    "part": "角色扮演 RPG",
+   "engine": "RPG Maker",
    "play": [
     "回合制RPG"
    ],
@@ -3383,6 +3495,7 @@
    "about_hant": "在中世紀城市羅斯蓋特扮演一名貴族女子，通過對話選擇、陰謀與資源管理推動分支劇情的敘事視覺小說。",
    "original": "Jezebel",
    "part": "剧情冒险",
+   "engine": "Ren'Py",
    "play": [
     "视觉小说",
     "文字冒险多选项",
@@ -3415,6 +3528,7 @@
    "about_hant": "新人女警在中央公園的 30 天實習",
    "original": "極道無頼EX:女警・鮎川光--処女が変態に変わる分かれ道",
    "part": "经营养成",
+   "engine": "Unity",
    "play": [
     "时间管理"
    ],
@@ -3445,6 +3559,7 @@
    "about_hant": "回到過去的主角在木葉村經營據點、招募女忍者，靠回合制戰鬥與卡牌小遊戲推進的同人SLG。",
    "original": "Jikage Rising",
    "part": "经营养成",
+   "engine": "Ren'Py",
    "play": [
     "经营店铺城镇",
     "养成调教",
@@ -3479,6 +3594,7 @@
    "about_hant": "贏了三千五百萬美金彩票的侯龍濤回到北京，在跨國投資公司的分公司當投資部經理，3D 渲染場景配中文劇情的國產視覺小說",
    "original": "",
    "part": "剧情冒险",
+   "engine": "吉里吉里",
    "play": [
     "视觉小说",
     "文字冒险多选项"
@@ -3505,6 +3621,7 @@
    "about_hant": "在地獄酒吧面對酒魔梵·醺兒，押上籌碼與規則加成展開回合對決",
    "original": "PUKEY GODDESS SHOT TRICK",
    "part": "动作和其他",
+   "engine": "",
    "play": [
     "卡牌对战"
    ],
@@ -3512,11 +3629,11 @@
    "hours": 0,
    "url": "https://huangyouku.com/g/jiuguinvshen",
    "android": {
-    "file": "PukeyGoddessShotTrick-v1.0.2-Android.apk",
-    "size": 1587922827,
-    "sha256": "716becf3bbc7c04a3d62b491d0f6019f7fb8b8562596e873d6326f2248335056",
+    "file": "PukeyGoddessShotTrick-v1.0.2-Android-v61.apk",
+    "size": 1587980171,
+    "sha256": "548b7df397e5c059ce6a785e61f7440ef89293cbe9c5a83040aa90f90e5edcfc",
     "version": "v1.0.2 官中",
-    "scanned": "2026-12-27",
+    "scanned": "",
     "first_run": "第一次打开要解压约 1.18 GB 数据，手机先留 9 GB 空间"
    },
    "windows": {
@@ -3536,6 +3653,7 @@
    "about_hant": "扮演散修踏上修仙之路，在九界間歷練、歷劫並結識夥伴",
    "original": "Above the Immortality Realm",
    "part": "剧情冒险",
+   "engine": "Unity",
    "play": [
     "视觉小说",
     "文字冒险多选项"
@@ -3544,11 +3662,11 @@
    "hours": 0,
    "url": "https://huangyouku.com/g/jiujiezhishang",
    "android": {
-    "file": "AboveTheImmortalityRealm-v0.9.1-p-Android-v56.apk",
-    "size": 2048894859,
-    "sha256": "a6fa3f6c2998bd3d2f7bda715ad1da63a1634499acb87eda94d4dffc788fe62c",
+    "file": "AboveTheImmortalityRealm-v0.9.1-p-Android-v61.apk",
+    "size": 2048939915,
+    "sha256": "adeeda021282d67b3be7e8b7f9f5bcd36a37919f83f826af1639c886e35b0e5a",
     "version": "v0.9.1-p",
-    "scanned": "2026-12-28",
+    "scanned": "",
     "first_run": "第一次打开要解压约 2.01 GB 数据，手机先留 10 GB 空间"
    },
    "windows": {
@@ -3568,6 +3686,7 @@
    "about_hant": "修女闖地牢，邊走邊收集聖遺物的橫向捲軸動作",
    "original": "ThornSin",
    "part": "动作和其他",
+   "engine": "Unity",
    "play": [
     "横版动作",
     "地牢探索"
@@ -3576,11 +3695,11 @@
    "hours": 0,
    "url": "https://huangyouku.com/g/jizuixiunv",
    "android": {
-    "file": "ThornSin-v0.7.5-Android-v59.apk",
-    "size": 1299457931,
-    "sha256": "46aff6e7d8dabf111224498fe1a15107891bd3d7356380f6f38fa8bed728fc85",
+    "file": "ThornSin-v0.7.5-Android-v62.apk",
+    "size": 1299490699,
+    "sha256": "06de68e26a81a73c23f55a9f6d291cb12331f60ac94f2d8844559845e96f66d5",
     "version": "0.7.5",
-    "scanned": "2026-12-30",
+    "scanned": "",
     "first_run": "第一次打开要解压，安装前手机先留 12 GB 空间"
    },
    "windows": {
@@ -3600,6 +3719,7 @@
    "about_hant": "以現代都市母子日常為起點、通過雙視角與選項推進劇情的2D視覺小說。",
    "original": "寝取られ熟母夏子(41)～若い男との変態セックスにハマッた本当はドスケベだったお母さん～",
    "part": "Galgame 和视觉小说",
+   "engine": "吉里吉里",
    "play": [
     "视觉小说",
     "文字冒险多选项"
@@ -3625,6 +3745,7 @@
    "about_hant": "操控三位怪獸公主在被封鎖的幻境裡一邊清怪一邊構築裝備，撐過一波波敵群並尋找出口的 Roguelike 生存動作遊戲。",
    "original": "Kaiju Princess: Super Survivor Showdown",
    "part": "动作和其他",
+   "engine": "Unity",
    "play": [
     "清版割草"
    ],
@@ -3656,6 +3777,7 @@
    "about_hant": "重生回到一年前的魔王艾莉絲，帶著被折斷的角在奇幻世界探索迷宮、招募魔物、重建城鎮，重新謀劃征服世界。",
    "original": "角折魔王エリスの再生譚",
    "part": "角色扮演 RPG",
+   "engine": "RPG Maker",
    "play": [
     "回合制RPG",
     "地牢探索",
@@ -3688,6 +3810,7 @@
    "about_hant": "現代校園裡，過度使用戀愛咒術的主角被結緣神告知一年內必須與命運之人結合，靠閱讀劇情與少量選擇縮短“緣計數”。",
    "original": "神頼みしすぎて俺の未来がヤバい。",
    "part": "Galgame 和视觉小说",
+   "engine": "吉里吉里",
    "play": [
     "视觉小说",
     "文字冒险多选项"
@@ -3713,6 +3836,7 @@
    "about_hant": "以現代城市街區與夜生活為舞台的長篇 3D 劇情視覺小說",
    "original": "Pale Carnations",
    "part": "自由日程沙盒",
+   "engine": "Ren'Py",
    "play": [
     "视觉小说",
     "自由日程沙盒",
@@ -3746,6 +3870,7 @@
    "about_hant": "以宇宙要塞都市為舞台的科幻諜戰ADV，通過劇情選項與多結局推進。",
    "original": "監獄戦艦2～要塞都市の洗脳改造～",
    "part": "Galgame 和视觉小说",
+   "engine": "吉里吉里",
    "play": [
     "视觉小说",
     "文字冒险多选项"
@@ -3777,6 +3902,7 @@
    "about_hant": "以火星與宇宙戰艦為舞台的科幻軍事 ADV，玩家在劇情與選項之間推進，走向不同結局。",
    "original": "監獄戦艦３～熱砂の洗脳航路～",
    "part": "Galgame 和视觉小说",
+   "engine": "吉里吉里",
    "play": [
     "视觉小说",
     "文字冒险多选项"
@@ -3802,6 +3928,7 @@
    "about_hant": "在現代都市的窮人區與富人區之間移動、打工賺錢並按時間推進日程的 2D 俯視遊戲。",
    "original": "彼女の愛は一種の施し",
    "part": "自由日程沙盒",
+   "engine": "RPG Maker",
    "play": [
     "自由日程沙盒",
     "时间管理"
@@ -3833,6 +3960,7 @@
    "about_hant": "以校園為舞台，主角以觀察者身份記錄初戀對象隱藏的另一面，並通過閱讀劇情與少量選擇推進的 ADV。",
    "original": "彼女は誰とでもセックスする。",
    "part": "Galgame 和视觉小说",
+   "engine": "吉里吉里",
    "play": [
     "视觉小说"
    ],
@@ -3857,6 +3985,7 @@
    "about_hant": "現代校園背景的文字冒險遊戲，玩家通過閱讀劇情與少量選項推進故事，並解鎖不同結局。",
    "original": "ボクのカノジョはえっちな先生",
    "part": "Galgame 和视觉小说",
+   "engine": "吉里吉里",
    "play": [
     "视觉小说",
     "文字冒险多选项"
@@ -3882,6 +4011,7 @@
    "about_hant": "1956年東京，私家偵探在連環殺人案與少女委託之間展開調查的懸疑視覺小說。",
    "original": "殻ノ少女",
    "part": "Galgame 和视觉小说",
+   "engine": "吉里吉里",
    "play": [
     "视觉小说",
     "文字冒险多选项",
@@ -3909,6 +4039,7 @@
    "about_hant": "回到故鄉小鎮的高中生在青梅竹馬家輪換寄宿，通過選項推進各條校園戀愛喜劇路線的文字冒險遊戲。",
    "original": "かりぐらし恋愛",
    "part": "Galgame 和视觉小说",
+   "engine": "吉里吉里",
    "play": [
     "视觉小说",
     "文字冒险多选项"
@@ -3934,6 +4065,7 @@
    "about_hant": "接手一座亂成一團的監獄，把秩序管回來",
    "original": "Karryn's Prison",
    "part": "角色扮演 RPG",
+   "engine": "RPG Maker",
    "play": [
     "回合制RPG",
     "时间管理"
@@ -3965,6 +4097,7 @@
    "about_hant": "狐耳新人巫女在魔界諸國間執行任務、探索迷宮並進行回合制戰鬥的奇幻RPG。",
    "original": "花葬巫女サクヤ",
    "part": "角色扮演 RPG",
+   "engine": "RPG Maker",
    "play": [
     "回合制RPG"
    ],
@@ -3995,6 +4128,7 @@
    "about_hant": "在獨裁共和國掀起革命的旅途上，帶著獸耳少女一行跑城鎮、打回合制戰鬥、轉職成長的奇幻RPG。",
    "original": "獣耳乙女は裏切らない",
    "part": "角色扮演 RPG",
+   "engine": "RPG Maker",
    "play": [
     "回合制RPG"
    ],
@@ -4025,6 +4159,7 @@
    "about_hant": "以校園田徑部為舞台，圍繞主角的結婚對象之爭展開的戀愛喜劇文字冒險。",
    "original": "キミのとなりで恋してる！",
    "part": "Galgame 和视觉小说",
+   "engine": "吉里吉里",
    "play": [
     "视觉小说",
     "文字冒险多选项"
@@ -4050,6 +4185,7 @@
    "about_hant": "圍繞青梅竹馬曾根美雪與電波少女向日葵展開的校園戀愛視覺小說，三人關係漸漸緊張，要做無法重來的抉擇",
    "original": "君と彼女と彼女の恋。",
    "part": "剧情冒险",
+   "engine": "Ren'Py",
    "play": [
     "视觉小说",
     "文字冒险多选项"
@@ -4058,11 +4194,11 @@
    "hours": 0,
    "url": "https://huangyouku.com/g/kimitokanojo",
    "android": {
-    "file": "Kimi-to-Kanojo-Android-v59.apk",
-    "size": 565942084,
-    "sha256": "20213b4a73e54fe5256bcc5b07d512326e6e4cf6a7781e11323272c8939deeb3",
+    "file": "Kimi-to-Kanojo-Android-v62.apk",
+    "size": 565974852,
+    "sha256": "d58e301c9d1bb4c6b74e98628a6332d0caee58fd9966f0316feb1167ed50c5ee",
     "version": "Steam 官方中文版",
-    "scanned": "2026-12-30",
+    "scanned": "",
     "first_run": "第一次打开要在应用里再下 3.4 GB，请连 Wi-Fi，手机先留 10 GB 空间"
    },
    "windows": {
@@ -4082,6 +4218,7 @@
    "about_hant": "喪屍末日中，作為小團體唯一男性的主角與兩名女性同伴求生，通過對話選項和角色數值推進章節的視覺小說。",
    "original": "Kindread: The Redburns",
    "part": "剧情冒险",
+   "engine": "Ren'Py",
    "play": [
     "视觉小说",
     "文字冒险多选项"
@@ -4113,6 +4250,7 @@
    "about_hant": "近未來學園舞台的長篇視覺小說：刀匠少年與守護神及四位少女相遇，在少量選項中推進多結局路線。",
    "original": "絆きらめく恋いろは",
    "part": "Galgame 和视觉小说",
+   "engine": "吉里吉里",
    "play": [
     "视觉小说",
     "文字冒险多选项"
@@ -4138,6 +4276,7 @@
    "about_hant": "在中世紀奇幻城鎮中接取委託、探索地圖，並以卡牌回合制戰鬥狩獵魔物的獵人冒險。",
    "original": "Knightly Passions",
    "part": "角色扮演 RPG",
+   "engine": "Ren'Py",
    "play": [
     "回合制RPG",
     "卡牌构筑DBG",
@@ -4171,6 +4310,7 @@
    "about_hant": "以校園文化祭為舞台，文藝部與演劇部合作賣部志、排演舞台劇的2D戀愛冒險遊戲。",
    "original": "恋する彼女の不器用な舞台",
    "part": "Galgame 和视觉小说",
+   "engine": "吉里吉里",
    "play": [
     "视觉小说"
    ],
@@ -4195,6 +4335,7 @@
    "about_hant": "在騎士文化紮根的現代日本，主人公進入騎士養成學園，與同期的少女騎士們一同訓練、相處並發展戀情的校園文字冒險。",
    "original": "恋騎士 Purely☆Kiss",
    "part": "Galgame 和视觉小说",
+   "engine": "吉里吉里",
    "play": [
     "视觉小说",
     "恋爱模拟"
@@ -4220,6 +4361,7 @@
    "about_hant": "在魔物與犯罪者盤踞的廢棄都市中，跟隨魔女劍客安妮羅絲調查失蹤案，通過劇情選擇推進的多結局黑暗奇幻ADV。",
    "original": "鋼鉄の魔女アンネローゼ",
    "part": "Galgame 和视觉小说",
+   "engine": "吉里吉里",
    "play": [
     "视觉小说",
     "文字冒险多选项"
@@ -4251,6 +4393,7 @@
    "about_hant": "地震後裂出一座遺蹟，魔法學徒去查怪病",
    "original": "The Curse of Kubel ver.1.0",
    "part": "角色扮演 RPG",
+   "engine": "RPG Maker",
    "play": [
     "地牢探索"
    ],
@@ -4281,6 +4424,7 @@
    "about_hant": "以江戶時代為舞台，操控少女花梨在城下町與迷宮間探索、戰鬥並推進章節的奇幻RPG。",
    "original": "くノ一花梨",
    "part": "角色扮演 RPG",
+   "engine": "RPG Maker",
    "play": [
     "回合制RPG"
    ],
@@ -4311,6 +4455,7 @@
    "about_hant": "經營父親留下的拉麵店，培養內向的兼職店員，在還債與日常中推進的模擬養成遊戲。",
    "original": "くらげらいふ",
    "part": "经营养成",
+   "engine": "RPG Maker",
    "play": [
     "经营店铺城镇",
     "养成调教",
@@ -4343,6 +4488,7 @@
    "about_hant": "在AI支配的近未來隨艦潛入地牢，靠卡牌與分岔抉擇推進任務的女間諜題材策略肉鴿RPG。",
    "original": "蒼海のレディ・スパイ",
    "part": "角色扮演 RPG",
+   "engine": "RPG Maker",
    "play": [
     "卡牌构筑DBG",
     "地牢探索"
@@ -4374,6 +4520,7 @@
    "about_hant": "計程車司機每天出車，用叫車軟體挑選乘客，在送往目的地的路上推進對話與各類事件",
    "original": "Ride Me, Taxi Driver",
    "part": "自由日程沙盒",
+   "engine": "Unity",
    "play": [
     "自由日程沙盒",
     "视觉小说"
@@ -4406,6 +4553,7 @@
    "about_hant": "扮演勇者一行在劍與魔法的世界冒險的長篇回合制 RPG，兼顧迷宮探索、公會委託與女主角的成長育成。",
    "original": "Last12～勇者の恥ずかしい育児日記",
    "part": "角色扮演 RPG",
+   "engine": "RPG Maker",
    "play": [
     "回合制RPG",
     "养成调教",
@@ -4438,6 +4586,7 @@
    "about_hant": "扮演從異世界被召喚來的女英雄雷玟，在怪物佔據的奇幻世界裡探索地牢、打回合制戰鬥，逐步解鎖通往更深區域的傳送點。",
    "original": "Latex Dungeon",
    "part": "角色扮演 RPG",
+   "engine": "RPG Maker",
    "play": [
     "回合制RPG",
     "地牢探索"
@@ -4469,6 +4618,7 @@
    "about_hant": "夜裡的街區，涼花一邊開直播完成觀眾派的任務，一邊躲開路人",
    "original": "涼花ちゃんの悩み",
    "part": "动作和其他",
+   "engine": "Unity",
    "play": [
     "3D动作",
     "换装"
@@ -4477,11 +4627,11 @@
    "hours": 0,
    "url": "https://huangyouku.com/g/lianghuajiang",
    "android": {
-    "file": "Ryouka-chan-v1.03-Android-v59.apk",
-    "size": 565942084,
-    "sha256": "7d2a47a2f2ddf9ff5bf3aba91c4dbeb52ebd6233f07d1e99ba4ffd7330d5b942",
+    "file": "Ryouka-chan-v1.03-Android-v62.apk",
+    "size": 565974852,
+    "sha256": "c72a6e956743985f2d01bb02d42a138c073c828e9256d19f80435c483da9e5e3",
     "version": "v1.03",
-    "scanned": "2026-12-30",
+    "scanned": "",
     "first_run": "第一次打开要联网下载约 2.2 GB 游戏数据，请连 Wi-Fi，手机先留 11 GB 空间"
    },
    "windows": {
@@ -4501,6 +4651,7 @@
    "about_hant": "贏下一座游泳池，一邊當救生員一邊經營",
    "original": "Lifeguard Holic",
    "part": "经营养成",
+   "engine": "Unity",
    "play": [
     "经营店铺城镇",
     "时间管理",
@@ -4511,11 +4662,11 @@
    "hours": 0,
    "url": "https://huangyouku.com/g/lifeguardholic",
    "android": {
-    "file": "Lifeguard-Holic-v2.2-Android-v55.apk",
-    "size": 565921604,
-    "sha256": "d1a4008a17bd8e026faf0246c54fb5e625cb8ff14ffe27b71d527a641a3d5dd5",
+    "file": "Lifeguard-Holic-v2.2-Android-v61.apk",
+    "size": 565974852,
+    "sha256": "5a74702b58e676470d83df9e52d55f1b6d1e83b7beab1ebaac0e0daa5bd931b3",
     "version": "v2.2",
-    "scanned": "2026-12-27",
+    "scanned": "",
     "first_run": "第一次打开会下载约 1.7 GB 游戏数据，请连 Wi-Fi，手机先留 8 GB 空间"
    },
    "windows": {
@@ -4535,6 +4686,7 @@
    "about_hant": "在木葉村按週日程打工、接任務、上課並與角色互動，推進火影同人故事的RPG。",
    "original": "Living with Tsunade",
    "part": "自由日程沙盒",
+   "engine": "RPG Maker",
    "play": [
     "自由日程沙盒",
     "回合制RPG",
@@ -4567,6 +4719,7 @@
    "about_hant": "沉迷遊戲的學生傑米冷落了女友金，玩家在多角色視角與路線分支之間，讀這段關係一點點變化的過程。",
    "original": "Locked in Chastity",
    "part": "剧情冒险",
+   "engine": "Ren'Py",
    "play": [
     "视觉小说",
     "文字冒险多选项"
@@ -4598,6 +4751,7 @@
    "about_hant": "像素風暗黑奇幻生存角色扮演，在 215 張地圖裡探索遺蹟、收集裝備並活下去",
    "original": "LonaRPG",
    "part": "动作和其他",
+   "engine": "RPG Maker",
    "play": [
     "动作RPG",
     "生存建造",
@@ -4608,11 +4762,11 @@
    "hours": 0,
    "url": "https://huangyouku.com/g/lonarpg",
    "android": {
-    "file": "LonaRPG-B.0.10.8.22-Android-v3.apk",
-    "size": 1261356963,
-    "sha256": "6a3f5104fd7e5ec09c13ee0abdf13fb7f954c93630d3e58fd82a3a4fe6d2fc60",
+    "file": "LonaRPG-B.0.10.8.22-Android-v62.apk",
+    "size": 1261406091,
+    "sha256": "b59583ef204166e836f2768f93bef86c0eed425dfe45631b549d32e959aa2084",
     "version": "B.0.10.8.22",
-    "scanned": "2026-12-29",
+    "scanned": "",
     "first_run": "第一次打开要解压约 0.78 GB 数据，手机先留 8 GB 空间"
    },
    "windows": {
@@ -4632,6 +4786,7 @@
    "about_hant": "一對已婚夫婦海上遇難後與同伴流落荒島，玩家以第一人稱日記體在對話與選項中推進劇情、累積兩項數值並走向不同結局。",
    "original": "Lost in Paradise",
    "part": "剧情冒险",
+   "engine": "Ren'Py",
    "play": [
     "视觉小说",
     "文字冒险多选项"
@@ -4663,6 +4818,7 @@
    "about_hant": "繼承一家破舊的愛情旅館，招募並培養店員、接待情侶客人、擴建店面的經營模擬。",
    "original": "LoveHotel",
    "part": "经营养成",
+   "engine": "RPG Maker",
    "play": [
     "经营店铺城镇",
     "时间管理",
@@ -4695,6 +4851,7 @@
    "about_hant": "在海邊小鎮安排每日行程，與四位女主角相遇並尋找人生伴侶的戀愛模擬。",
    "original": "LOVELY×CATION2",
    "part": "Galgame 和视觉小说",
+   "engine": "吉里吉里",
    "play": [
     "自由日程沙盒",
     "恋爱模拟",
@@ -4721,6 +4878,7 @@
    "about_hant": "在現代都市中扮演一名能操控他人思想的惡魔，按日程拜訪各角色並推進支線。",
    "original": "Lustful Sin",
    "part": "自由日程沙盒",
+   "engine": "Ren'Py",
    "play": [
     "自由日程沙盒",
     "养成调教",
@@ -4754,6 +4912,7 @@
    "about_hant": "沉船漂流到荒島後從零採集、耕種與造裝備，建起城寨並深入洞穴遺蹟挑戰頭目",
    "original": "Mad Island",
    "part": "动作和其他",
+   "engine": "Unity",
    "play": [
     "生存建造",
     "养成调教",
@@ -4763,11 +4922,11 @@
    "hours": 0,
    "url": "https://huangyouku.com/g/madisland",
    "android": {
-    "file": "MadIsland-v0.6.1-Android.apk",
-    "size": 565917508,
-    "sha256": "1689c81e0d00237438882871debb77022cf757ff3edd8fc22d13d1fdd57a8d70",
+    "file": "MadIsland-v0.6.1-Android-v61.apk",
+    "size": 565974852,
+    "sha256": "e507597234a0f89875c6631f96b12f958a5c53f8392bb8de84d26048811a7499",
     "version": "v0.6.1",
-    "scanned": "2026-12-27",
+    "scanned": "",
     "first_run": "第一次打开会下载约 0.8–1.7 GB 游戏数据，请连 Wi-Fi，手机先留 9 GB 空间"
    },
    "windows": {
@@ -4787,6 +4946,7 @@
    "about_hant": "1980年代後期的地方都市三咲町，一名從鄉下來的少年與兩位住在坡上宅邸的魔女開始了同一屋簷下的生活，是一部以全高畫質畫面與特效演出呈現的長篇視覺小說。",
    "original": "魔法使いの夜",
    "part": "Galgame 和视觉小说",
+   "engine": "吉里吉里",
    "play": [
     "视觉小说"
    ],
@@ -4811,6 +4971,7 @@
    "about_hant": "搬到新小鎮的轉學生與同班同學走近之後，關係逐漸扭曲的百合向文字冒險遊戲。",
    "original": "真愛の百合は赤く染まる",
    "part": "Galgame 和视觉小说",
+   "engine": "吉里吉里",
    "play": [
     "视觉小说",
     "文字冒险多选项"
@@ -4829,6 +4990,37 @@
    "online": false
   },
   {
+   "id": "mansion-days",
+   "name": "豪宅日",
+   "name_hant": "豪宅日",
+   "about": "以 3D 画面呈现的同住生活小说：玩家以第一人称视角与四位女性室友对话、经历日常事件。",
+   "about_hant": "以 3D 畫面呈現的同住生活小說：玩家以第一人稱視角與四位女性室友對話、經歷日常事件。",
+   "original": "Mansion Days",
+   "part": "剧情冒险",
+   "engine": "Unity",
+   "play": [
+    "视觉小说"
+   ],
+   "score": 0,
+   "hours": 0,
+   "url": "https://huangyouku.com/g/mansion-days",
+   "android": {
+    "file": "mansion-days-android-261218.apk",
+    "size": 1341883143,
+    "sha256": "628d4e960f6a62dbe315391ebd39e349d46fa8b94414684e320e3bc420d5f1ef",
+    "version": "0.0.9",
+    "scanned": "2026-12-23"
+   },
+   "windows": {
+    "file": "mansion-days-windows-261224.zip",
+    "size": 1093475841,
+    "sha256": "945f6ee04223f74f8e01e7d0c803944970e94dd244060624b30a51f4b1fbf222",
+    "version": "0.0.9",
+    "scanned": "2026-12-24"
+   },
+   "online": false
+  },
+  {
    "id": "maotoko-junpaku",
    "name": "染色的纯白",
    "name_hant": "染色的純白",
@@ -4836,6 +5028,7 @@
    "about_hant": "在北奧拉王國，平民準騎士隼人與莉亞接受騎士團任務，探索地圖、回合制戰鬥並走向多結局的奇幻 RPG。",
    "original": "マ男ニ染マル純白ノ彼女",
    "part": "角色扮演 RPG",
+   "engine": "RPG Maker",
    "play": [
     "回合制RPG"
    ],
@@ -4866,6 +5059,7 @@
    "about_hant": "惡魔貴族為了向魔王提親，帶著出走的公主穿越十八層試煉，在大富翁式擲骰棋盤上觸發事件、強化裝備與自動戰鬥",
    "original": "Married Into Hell",
    "part": "角色扮演 RPG",
+   "engine": "Unity",
    "play": [
     "回合制RPG"
    ],
@@ -4897,6 +5091,7 @@
    "about_hant": "在廣闊奇幻世界中自由接任務、探索迷宮、進行回合制戰鬥，並通過催眠系統招募同伴的男主人公RPG。",
    "original": "マスターマインド",
    "part": "角色扮演 RPG",
+   "engine": "RPG Maker",
    "play": [
     "回合制RPG",
     "自由日程沙盒",
@@ -4929,6 +5124,7 @@
    "about_hant": "殭屍病毒蔓延的三倉市裡，玩家扮演丈夫在白天、夜晚、深夜三個時段外出探索求生，同時面對妻子關係變化的成人向生存RPG。",
    "original": "末日の中で彼女が堕落した2.0",
    "part": "自由日程沙盒",
+   "engine": "RPG Maker",
    "play": [
     "自由日程沙盒",
     "回合制RPG",
@@ -4961,6 +5157,7 @@
    "about_hant": "操控偽娘精靈馬克斯在奇幻森林的橫向捲軸關卡中一路前進，躲避怪物與妖精的襲擊。",
    "original": "Max the Elf",
    "part": "动作和其他",
+   "engine": "Unity",
    "play": [
     "横版动作"
    ],
@@ -4991,6 +5188,7 @@
    "about_hant": "大學生與憧憬已久的未亡人表姐同居一年，通過日常選擇推進關係的成人向視覺小說。",
    "original": "未亡人日記～憧れのあの女と一つ屋根の下～",
    "part": "Galgame 和视觉小说",
+   "engine": "吉里吉里",
    "play": [
     "视觉小说",
     "文字冒险多选项"
@@ -5016,6 +5214,7 @@
    "about_hant": "在五天無風期的奇幻島嶼上自由行動，與三位女孩互動並探索的短篇RPG。",
    "original": "見習いモビィと風待ちの島",
    "part": "自由日程沙盒",
+   "engine": "RPG Maker",
    "play": [
     "自由日程沙盒",
     "回合制RPG",
@@ -5048,6 +5247,7 @@
    "about_hant": "在50天期限內替犯罪組織頭目經營怪獸農場與奴隸妓院，用收益證明自己的模擬經營遊戲。",
    "original": "モンスターブラックマーケット完全版",
    "part": "经营养成",
+   "engine": "Unity",
    "play": [
     "经营店铺城镇",
     "养成调教",
@@ -5081,6 +5281,7 @@
    "about_hant": "勇者的旅途上，遇到的都是魔物娘",
    "original": "もんむす・くえすと! ぱらどっくすRPG終章",
    "part": "角色扮演 RPG",
+   "engine": "RPG Maker",
    "play": [
     "回合制RPG"
    ],
@@ -5112,6 +5313,7 @@
    "about_hant": "被困孤島監牢的十三名少女迎來魔女審判，在辯論與蒐證中揭開真相",
    "original": "魔法少女ノ魔女裁判",
    "part": "剧情冒险",
+   "engine": "Unity",
    "play": [
     "视觉小说",
     "文字冒险多选项",
@@ -5121,11 +5323,11 @@
    "hours": 0,
    "url": "https://huangyouku.com/g/monvshenpan",
    "android": {
-    "file": "Manosaba-v1.0.8-Android-v59.apk",
-    "size": 565942084,
-    "sha256": "4e7fefd65654318c80a8184855a56239b53741a7b4d2b48dacf129bd6fef0fc4",
+    "file": "Manosaba-v1.0.8-Android-v62.apk",
+    "size": 565978948,
+    "sha256": "3758b716a236543ee30025c7eff50f803c664dea339fc143a89fafa32183bc8c",
     "version": "v1.0.8",
-    "scanned": "2026-12-30",
+    "scanned": "",
     "first_run": "第一次打开要在应用里再下 6.7 GB，请连 Wi-Fi，手机先留 13 GB 空间"
    },
    "windows": {
@@ -5145,6 +5347,7 @@
    "about_hant": "白天打工賺錢、夜裡在家中與母親相處提升好感度，靠數值解鎖新互動的短篇3D養成SLG。",
    "original": "28歳童貞である僕が母を姦した",
    "part": "经营养成",
+   "engine": "Ren'Py",
    "play": [
     "养成调教",
     "时间管理"
@@ -5176,6 +5379,7 @@
    "about_hant": "與青梅竹馬漂流到無人島，靠每日探索採集、製作設施與安排時間活下去，並設法造船逃離的生存養成遊戲。",
    "original": "生き残れ！無人島サバイバル性活♡",
    "part": "经营养成",
+   "engine": "RPG Maker",
    "play": [
     "生存建造",
     "时间管理",
@@ -5208,6 +5412,7 @@
    "about_hant": "31 段影像串起來的劇情選擇",
    "original": "",
    "part": "经营养成",
+   "engine": "",
    "play": [],
    "score": 0,
    "hours": 0,
@@ -5236,6 +5441,7 @@
    "about_hant": "以現代都市為舞台，通過對話選項與手機訊息推進多條角色路線的3DCG視覺小說。",
    "original": "My Bully is My Lover",
    "part": "剧情冒险",
+   "engine": "Ren'Py",
    "play": [
     "视觉小说",
     "文字冒险多选项"
@@ -5267,6 +5473,7 @@
    "about_hant": "在現代都市與大學校園之間移動、觸發角色事件並推進日程的 3D 沙盒遊戲。",
    "original": "My Cute Roommate 2",
    "part": "自由日程沙盒",
+   "engine": "Ren'Py",
    "play": [
     "自由日程沙盒",
     "小游戏合集",
@@ -5299,6 +5506,7 @@
    "about_hant": "大學畢業回家的主角幫助母親把住宅改造成大學宿舍，在按天推進的劇情中通過對話選項決定與身邊角色的互動路線。",
    "original": "My Dorm",
    "part": "剧情冒险",
+   "engine": "Ren'Py",
    "play": [
     "视觉小说",
     "文字冒险多选项",
@@ -5331,6 +5539,7 @@
    "about_hant": "與害羞的網路主播室友合租，在公寓裡安排每日行動、提升角色數值並走向不同結局。",
    "original": "My Femboy Roommate",
    "part": "经营养成",
+   "engine": "Ren'Py",
    "play": [
     "恋爱模拟",
     "时间管理",
@@ -5364,6 +5573,7 @@
    "about_hant": "剛畢業的主角搬進合租屋，在互動地圖上點選房間與人物、靠對話選項累積各角色關係點的現代都市 3D 沙盒 SLG。",
    "original": "My Real Desire",
    "part": "自由日程沙盒",
+   "engine": "Ren'Py",
    "play": [
     "自由日程沙盒",
     "恋爱模拟",
@@ -5396,6 +5606,7 @@
    "about_hant": "以現代都市為舞台的 3DCG 視覺小說：主角獨自生活三年後與同住女性角色展開日常，靠選項與角色數值推進九章劇情。",
    "original": "My Sister & I",
    "part": "剧情冒险",
+   "engine": "Ren'Py",
    "play": [
     "视觉小说",
     "恋爱模拟",
@@ -5428,6 +5639,7 @@
    "about_hant": "車禍後在陌生的城市醒來，107 個任務",
    "original": "My Happy Life",
    "part": "自由日程沙盒",
+   "engine": "RPG Maker",
    "play": [
     "自由日程沙盒",
     "回合制RPG"
@@ -5459,6 +5671,7 @@
    "about_hant": "在海濱小鎮與古老神廟間尋寶解謎，收集道具併合成關鍵物品推進主線",
    "original": "Treasure of Nadia",
    "part": "自由日程沙盒",
+   "engine": "RPG Maker",
    "play": [
     "自由日程沙盒",
     "点击探索",
@@ -5493,6 +5706,7 @@
    "about_hant": "在常夏孤島塔弦島的民宿與咖啡店之間往返，通過選項推進各女主角路線的戀愛冒險視覺小說。",
    "original": "夏空カナタ",
    "part": "Galgame 和视觉小说",
+   "engine": "吉里吉里",
    "play": [
     "视觉小说",
     "文字冒险多选项"
@@ -5518,6 +5732,7 @@
    "about_hant": "與自稱神明的貓耳少女一起回收散落神力碎片的校園視覺小說，主角要在暑假裡解決體內的碎片問題。",
    "original": "ネコ神さまと、ななつぼし -妹の姉-",
    "part": "Galgame 和视觉小说",
+   "engine": "吉里吉里",
    "play": [
     "视觉小说"
    ],
@@ -5542,6 +5757,7 @@
    "about_hant": "以幼貓巧克力和香草初到水無月家為起點的線性視覺小說，描寫貓娘與家人的暖心日常。",
    "original": "ネコぱらExtra  仔ネコの日の約束",
    "part": "Galgame 和视觉小说",
+   "engine": "吉里吉里",
    "play": [
     "视觉小说"
    ],
@@ -5566,6 +5782,7 @@
    "about_hant": "和兩隻貓娘一起經營西點店的輕鬆日常視覺小說，靠閱讀劇情與少量選項推進。",
    "original": "ネコぱら Vol.1 ソレイユ開店しました！",
    "part": "Galgame 和视觉小说",
+   "engine": "吉里吉里",
    "play": [
     "视觉小说"
    ],
@@ -5590,6 +5807,7 @@
    "about_hant": "在一家貓娘幫忙的西點店裡，以閱讀對話推進劇情的日常喜劇視覺小說。",
    "original": "ネコぱら vol.2 姉妹ネコのシュクレ",
    "part": "Galgame 和视觉小说",
+   "engine": "吉里吉里",
    "play": [
     "视觉小说"
    ],
@@ -5614,6 +5832,7 @@
    "about_hant": "在蛋糕店與法國旅途中展開的貓娘日常視覺小說，讀劇情、看事件 CG。",
    "original": "ネコぱらvol.4～ネコとパティシエのノエル～",
    "part": "Galgame 和视觉小说",
+   "engine": "吉里吉里",
    "play": [
     "视觉小说"
    ],
@@ -5639,6 +5858,7 @@
    "about_hant": "在被特殊風俗籠罩的村莊中探索、與女主角們加深關係，並面對情敵介入的成人向作品。",
    "original": "アネトラレ～ネトリムラの淫習～",
    "part": "自由日程沙盒",
+   "engine": "RPG Maker",
    "play": [
     "自由日程沙盒"
    ],
@@ -5669,6 +5889,7 @@
    "about_hant": "穿越到17世紀英國大學校園，與以「牛頓」為筆名的少女們一同設法修正被攪亂的歷史的戀愛冒險遊戲。",
    "original": "ニュートンと林檎の樹",
    "part": "Galgame 和视觉小说",
+   "engine": "吉里吉里",
    "play": [
     "视觉小说",
     "文字冒险多选项"
@@ -5694,6 +5915,7 @@
    "about_hant": "橫向捲軸魂系動作：操控復仇魔女阿拉迪亞一路殺向白色大聖堂，併疊加派系聲望、理智等系統的全面轉換 MOD 版本。",
    "original": "魔女は復讐の夜に",
    "part": "动作和其他",
+   "engine": "Unity",
    "play": [
     "横版动作",
     "银河恶魔城",
@@ -5727,6 +5949,7 @@
    "about_hant": "暴雨夜誤入住滿女幽靈的陳舊公寓，靠手電照明與躲避尋找出口的像素橫向捲軸逃脫遊戲。",
    "original": "無出口マンション",
    "part": "动作和其他",
+   "engine": "Unity",
    "play": [
     "横版动作",
     "解谜逃脱"
@@ -5759,6 +5982,7 @@
    "about_hant": "現代小鎮的高中生與冥界公主相遇，在校園日常與奇幻騷動中展開的多路線文字冒險。",
    "original": "ノラと皇女と野良猫ハート",
    "part": "Galgame 和视觉小说",
+   "engine": "吉里吉里",
    "play": [
     "视觉小说",
     "文字冒险多选项"
@@ -5785,6 +6009,7 @@
    "about_hant": "在現代小鎮與冥界交織的舞台上，靠閱讀劇情與分支選擇推進多位女主角路線的戀愛冒險視覺小說。",
    "original": "ノラと皇女と野良猫ハート2",
    "part": "Galgame 和视觉小说",
+   "engine": "吉里吉里",
    "play": [
     "视觉小说",
     "文字冒险多选项"
@@ -5810,6 +6035,7 @@
    "about_hant": "當 90 天的房東，一天分四段自己安排",
    "original": "Ntraholic",
    "part": "经营养成",
+   "engine": "Unity",
    "play": [
     "养成调教",
     "时间管理",
@@ -5820,11 +6046,11 @@
    "hours": 0,
    "url": "https://huangyouku.com/g/ntraholic",
    "android": {
-    "file": "NTRaholic-v5.1.20-Android-v59.apk",
-    "size": 1159931787,
-    "sha256": "8103c446b7ec036ab7c4fa33c5dcf2ecda00ef57ed8527f537195f521ea82788",
+    "file": "NTRaholic-v5.1.20-Android-v62.apk",
+    "size": 1159968651,
+    "sha256": "6b68764a2c3f5ad517a97055db88bb6fc3bd77c1d65a8882bf0b19272ae2523d",
     "version": "5.1.20",
-    "scanned": "2026-12-30",
+    "scanned": "",
     "first_run": "第一次打开要解压约 5.6 GB 数据，手机先留 12 GB 空间"
    },
    "windows": {
@@ -5844,6 +6070,7 @@
    "about_hant": "扮演討債人在城鎮收債、釣魚並追查多重結局的像素角色扮演與模擬遊戲",
    "original": "NTR Hunter",
    "part": "自由日程沙盒",
+   "engine": "RPG Maker",
    "play": [
     "自由日程沙盒",
     "时间管理",
@@ -5877,6 +6104,7 @@
    "about_hant": "2D 像素風格的公寓日常互動模擬遊戲",
    "original": "NTR伝説",
    "part": "经营养成",
+   "engine": "Unity",
    "play": [
     "养成调教",
     "时间管理",
@@ -5886,11 +6114,11 @@
    "hours": 0,
    "url": "https://huangyouku.com/g/ntrlegend",
    "android": {
-    "file": "NTRLegend-v1.0.2-Android-v59.apk",
-    "size": 958384081,
-    "sha256": "76e70c483e43f688dfd803b7fc68d5caa37270dbdddd68712012f54db055fff9",
+    "file": "NTRLegend-v1.0.2-Android-v61.apk",
+    "size": 958416849,
+    "sha256": "743b0e1b792d6a5ed18aed3ce36f97885e947b0478da73aef1031f0684099f6b",
     "version": "v1.0.2",
-    "scanned": "2026-12-30",
+    "scanned": "",
     "first_run": "第一次打开要解压运行环境，手机先留 7 GB 空间"
    },
    "windows": {
@@ -5910,6 +6138,7 @@
    "about_hant": "在 3D 都市多個街區與室內場景裡自由探索，完成採訪任務並推進角色劇情",
    "original": "NTR Master",
    "part": "经营养成",
+   "engine": "Unity",
    "play": [
     "养成调教"
    ],
@@ -5940,6 +6169,7 @@
    "about_hant": "勇者與三位女性同伴在奇幻世界中探索迷宮、接受委託，並在關鍵節點選擇不同路線推進故事。",
    "original": "NTRRPG～堕落の塔と異種たちの狂宴～",
    "part": "剧情冒险",
+   "engine": "RPG Maker",
    "play": [
     "回合制RPG",
     "地牢探索"
@@ -5971,6 +6201,7 @@
    "about_hant": "在全女校的特殊課程與日常事件中按天推進，通過對話選項與角色互動並解鎖畫廊。",
    "original": "Nudist College",
    "part": "剧情冒险",
+   "engine": "Ren'Py",
    "play": [
     "视觉小说",
     "文字冒险多选项"
@@ -6002,6 +6233,7 @@
    "about_hant": "上門打掃家裡蹲少女的房間，在對話與觸摸之間把她引向更生或墮落兩條路線的像素風模擬遊戲。",
    "original": "汚部屋の姫 ～更生or堕落Hシミュレーション～",
    "part": "动作和其他",
+   "engine": "TyranoScript",
    "play": [
     "触摸互动",
     "养成调教"
@@ -6033,6 +6265,7 @@
    "about_hant": "在奇幻村莊與旅途之間打工、採藥、訓練並做出選擇，逐步改變少年信使與青梅竹馬命運的RPG。",
    "original": "堕ちた聖痕:夜行伝令",
    "part": "经营养成",
+   "engine": "RPG Maker",
    "play": [
     "时间管理",
     "自由日程沙盒",
@@ -6065,6 +6298,7 @@
    "about_hant": "扮演法爾登斯王國的莉莉法公主，在奇幻王國與「慾望迷宮」之間往返、逐一完成試煉的成人向冒險遊戲。",
    "original": "",
    "part": "剧情冒险",
+   "engine": "RPG Maker",
    "play": [
     "视觉小说"
    ],
@@ -6095,6 +6329,7 @@
    "about_hant": "在流傳怪談的地方小城，主角與身邊幾名少女一同追查被稱為「思影」的現象——以閱讀與少量選項推進的多路線校園文字冒險。",
    "original": "オモカゲ ～えっちなハプニング!? なんでもどんとこい!～",
    "part": "Galgame 和视觉小说",
+   "engine": "吉里吉里",
    "play": [
     "视觉小说"
    ],
@@ -6119,6 +6354,7 @@
    "about_hant": "白天當學生、夜裡當怪盜，在現代離島學園與童話後裔們展開戀愛喜劇的視覺小說。",
    "original": "鬼ごっこ！",
    "part": "Galgame 和视觉小说",
+   "engine": "吉里吉里",
    "play": [
     "视觉小说",
     "文字冒险多选项"
@@ -6144,6 +6380,7 @@
    "about_hant": "少年與師傅生活在被帝國佔領的奇幻村莊，探索迷宮採集素材、開發村莊設施，並面對師傅不為人知的秘密。",
    "original": "僕ノ知ラナイ女師匠ノ情事",
    "part": "经营养成",
+   "engine": "RPG Maker",
    "play": [
     "地牢探索",
     "经营店铺城镇",
@@ -6176,6 +6413,7 @@
    "about_hant": "祖母去世後被富家女收留，男生以女學生身份進入女子學園，在宿舍與校園日常中通過選項和地圖選擇推進多路線劇情的 ADV。",
    "original": "オトメ＊ドメイン",
    "part": "Galgame 和视觉小说",
+   "engine": "吉里吉里",
    "play": [
     "视觉小说",
     "文字冒险多选项"
@@ -6201,6 +6439,7 @@
    "about_hant": "在中世紀奇幻王國埃爾斯坦，跟隨王女與女騎士閱讀劇情的 ADV，含分支選項、場景選擇與 CG 回想。",
    "original": "王女＆女騎士Ｗド下品露出～恥辱の見世物奴隷～",
    "part": "Galgame 和视觉小说",
+   "engine": "吉里吉里",
    "play": [
     "视觉小说",
     "文字冒险多选项"
@@ -6226,6 +6465,7 @@
    "about_hant": "在虛構和風城鎮櫻花町，新任奉行大岡志明通過現場調查與白州吟味，追查案件真相。",
    "original": "桜花裁き",
    "part": "Galgame 和视觉小说",
+   "engine": "吉里吉里",
    "play": [
     "推理审问",
     "点击探索",
@@ -6253,6 +6493,7 @@
    "about_hant": "在現代都市中按時間段移動、打工並推進多條角色線的 3D 沙盒視覺小說。",
    "original": "Out of Puberty: Reimagined",
    "part": "自由日程沙盒",
+   "engine": "Ren'Py",
    "play": [
     "自由日程沙盒",
     "视觉小说",
@@ -6285,6 +6526,7 @@
    "about_hant": "鄉下出身的大學生在超市打工時結識一位成熟人妻，在都市日常中展開的成人向文字冒險。",
    "original": "パート妻の情事 ～熟した艶と蕩ける吐息～",
    "part": "Galgame 和视觉小说",
+   "engine": "吉里吉里",
    "play": [
     "视觉小说"
    ],
@@ -6309,6 +6551,7 @@
    "about_hant": "宿舍管理員的日常：修水電、打掃、記事本",
    "original": "Peeping Dorm Manager 管理人の覗き見",
    "part": "经营养成",
+   "engine": "Unity",
    "play": [
     "点击探索",
     "自由日程沙盒"
@@ -6317,11 +6560,11 @@
    "hours": 0,
    "url": "https://huangyouku.com/g/peepingdormmanager",
    "android": {
-    "file": "Peeping-Dorm-Manager-v1.2.0-Android-v59.apk",
-    "size": 1562855307,
-    "sha256": "6e23819883862b9d88fd5c7f59f03676461334196cddf556b9ec7cbb7f82d7d0",
+    "file": "Peeping-Dorm-Manager-v1.2.0-Android-v62.apk",
+    "size": 1562888075,
+    "sha256": "d1bc94c93d855304741d642e0f4f8b6120d389259e6dee7d4277c40c803b12b5",
     "version": "1.2.0",
-    "scanned": "2026-12-30",
+    "scanned": "",
     "first_run": "第一次打开要解压，手机先留 12 GB 空间"
    },
    "windows": {
@@ -6341,6 +6584,7 @@
    "about_hant": "入職大公司，在日常對話裡蒐集關鍵字",
    "original": "Peeping Office Worker",
    "part": "自由日程沙盒",
+   "engine": "Unity",
    "play": [
     "自由日程沙盒",
     "点击探索"
@@ -6373,6 +6617,7 @@
    "about_hant": "在現代都市的住宅與製藥公司之間按時間行動，管理狀態、金錢與角色數值，推進各角色事件線的 3DCG 沙盒養成遊戲。",
    "original": "Pill King",
    "part": "自由日程沙盒",
+   "engine": "Ren'Py",
    "play": [
     "自由日程沙盒",
     "时间管理",
@@ -6406,6 +6651,7 @@
    "about_hant": "在南極秘密軍事前哨中自由行動，與性格各異的女性成員互動、訓練並推進劇情的成人向沙盒視覺小說。",
    "original": "PMC Promiscuity",
    "part": "自由日程沙盒",
+   "engine": "Ren'Py",
    "play": [
     "自由日程沙盒",
     "视觉小说",
@@ -6438,6 +6684,7 @@
    "about_hant": "以校園為舞台的點擊互動遊戲，通過按鈕操作推動角色數值並解鎖畫廊。",
    "original": "ポケットおさわりシミュレーション!",
    "part": "动作和其他",
+   "engine": "Unity",
    "play": [
     "触摸互动"
    ],
@@ -6469,6 +6716,7 @@
    "about_hant": "中彩票後搬到 Eastwood 的男性主角，在女子學校訓練項目與多段人際關係之間做選擇，並追查火災、襲擊與霸凌背後的懸疑事件。",
    "original": "Polarity",
    "part": "剧情冒险",
+   "engine": "Ren'Py",
    "play": [
     "视觉小说",
     "文字冒险多选项"
@@ -6500,6 +6748,7 @@
    "about_hant": "孤獨少年寄住到童年好友家，在自由日與身邊角色相處，並通過傳送門穿梭奇幻與科幻世界。",
    "original": "Por(n)tals",
    "part": "自由日程沙盒",
+   "engine": "Ren'Py",
    "play": [
     "自由日程沙盒",
     "视觉小说",
@@ -6533,6 +6782,7 @@
    "about_hant": "扮演被女巫奴役的哥布林，在高塔中照料被囚禁的公主，按天推進任務與互動。",
    "original": "Princess in the Tower",
    "part": "经营养成",
+   "engine": "RPG Maker",
    "play": [
     "养成调教",
     "时间管理",
@@ -6565,6 +6815,7 @@
    "about_hant": "像素奇幻角色扮演，在 75 張地圖與迷宮之間探索、挑戰強敵並收集回想",
    "original": "プリンセスシナジー",
    "part": "角色扮演 RPG",
+   "engine": "RPG Maker",
    "play": [
     "卡牌构筑DBG",
     "回合制RPG",
@@ -6598,6 +6849,7 @@
    "about_hant": "深夜酒館裡的 21 點牌局與調酒小遊戲，購置道具經營籌碼並與三位角色推進劇情",
    "original": "PUBPET",
    "part": "动作和其他",
+   "engine": "Unity",
    "play": [
     "赌博扑克麻将",
     "卡牌对战"
@@ -6630,6 +6882,7 @@
    "about_hant": "現代日本校園為舞台的視覺小說，玩家通過閱讀與分支選擇推進數日校園生活並解鎖不同結局。",
    "original": "ピュア×コネクト",
    "part": "Galgame 和视觉小说",
+   "engine": "吉里吉里",
    "play": [
     "视觉小说",
     "文字冒险多选项"
@@ -6661,6 +6914,7 @@
    "about_hant": "操控四名變身女英雄探索城市與迷宮，在回合制戰鬥中推進劇情並走向多結局的RPG。",
    "original": "紅蓮四奏ピュアエレメンツ",
    "part": "角色扮演 RPG",
+   "engine": "RPG Maker",
    "play": [
     "回合制RPG",
     "地牢探索"
@@ -6692,6 +6946,7 @@
    "about_hant": "被遺棄的波比在科幻都市中求生，靠劇情選項塑造自己的英雄或反派道路的 3DCG 視覺小說。",
    "original": "Quean Bee",
    "part": "剧情冒险",
+   "engine": "Ren'Py",
    "play": [
     "视觉小说",
     "文字冒险多选项"
@@ -6723,6 +6978,7 @@
    "about_hant": "轉生為中世紀小鎮酒館老闆，白天進地下城收集食材、夜晚經營酒館並與少女們相處",
    "original": "Rebirth Pub",
    "part": "经营养成",
+   "engine": "Unity",
    "play": [
     "经营店铺城镇",
     "地牢探索",
@@ -6758,6 +7014,7 @@
    "about_hant": "在現代都市地圖上分配每日精力，往返各地點推進角色事件並經營宅邸的沙盒養成遊戲。",
    "original": "Red Sakura Mansion 2",
    "part": "自由日程沙盒",
+   "engine": "Ren'Py",
    "play": [
     "自由日程沙盒",
     "养成调教",
@@ -6790,6 +7047,7 @@
    "about_hant": "現代都市裡靠時間回溯能力經營投資公司、在四個時段間往返推進多條角色線的 3D 沙盒 SLG。",
    "original": "Regressor",
    "part": "自由日程沙盒",
+   "engine": "Ren'Py",
    "play": [
     "自由日程沙盒",
     "时间管理"
@@ -6821,6 +7079,7 @@
    "about_hant": "在被海隔開的御雲島上，參加一年制模擬學園項目的青年與同伴相處，通過選項分支推進的多結局視覺小說。",
    "original": "Re:LieF ～親愛なるあなたへ～",
    "part": "Galgame 和视觉小说",
+   "engine": "吉里吉里",
    "play": [
     "视觉小说",
     "文字冒险多选项"
@@ -6846,6 +7105,7 @@
    "about_hant": "兩家交換孩子三個月，主角搬到隔壁五姐妹家，在校園與家庭生活中通過選項推進關係的視覺小說。",
    "original": "恋愛0キロメートル",
    "part": "Galgame 和视觉小说",
+   "engine": "吉里吉里",
    "play": [
     "视觉小说",
     "文字冒险多选项"
@@ -6871,6 +7131,7 @@
    "about_hant": "靠打工養家的高中生登入「人才租賃」網站接單，扮演同班同學等人的假戀人、假朋友，展開一段校園戀愛喜劇。",
    "original": "恋愛、借りちゃいました",
    "part": "Galgame 和视觉小说",
+   "engine": "吉里吉里",
    "play": [
     "视觉小说",
     "文字冒险多选项"
@@ -6896,6 +7157,7 @@
    "about_hant": "現代校園為舞台的2D視覺小說，玩家通過閱讀與選項分支推進多角色路線。",
    "original": "恋愛×ロワイアル",
    "part": "Galgame 和视觉小说",
+   "engine": "吉里吉里",
    "play": [
     "视觉小说",
     "文字冒险多选项"
@@ -6921,6 +7183,7 @@
    "about_hant": "在牧場牛舍、森林與山間小屋之間自由探索與對話調查，推進多分支流程的短篇探索 RPG",
    "original": "人間牧場〜実習編〜",
    "part": "剧情冒险",
+   "engine": "RPG Maker",
    "play": [
     "视觉小说",
     "文字冒险多选项",
@@ -6953,6 +7216,7 @@
    "about_hant": "在高武都市諾瓦聯邦，扮演流浪漢李狗蛋靠「逆轉系統」吸收對手的內力與等級，按章節翻頁推進的 3D 漫改作品。",
    "original": "",
    "part": "剧情冒险",
+   "engine": "Ren'Py",
    "play": [
     "视觉小说",
     "QTE"
@@ -6984,6 +7248,7 @@
    "about_hant": "新人女僕莉可在奇幻城鎮與地下城之間跑腿、探索並即時戰鬥的動作RPG。",
    "original": "リコの不思議なお使い",
    "part": "动作和其他",
+   "engine": "RPG Maker",
    "play": [
     "动作RPG",
     "地牢探索"
@@ -7015,6 +7280,7 @@
    "about_hant": "一款以點擊推進和商店升級為核心的成人向點擊遊戲，玩家在多個日常場景中解鎖畫面與畫廊。",
    "original": "Risky Business",
    "part": "动作和其他",
+   "engine": "Ren'Py",
    "play": [
     "触摸互动"
    ],
@@ -7045,6 +7311,7 @@
    "about_hant": "穿越成醫館的雜役，想回去得先辦幾件事",
    "original": "Romantic Escapades",
    "part": "自由日程沙盒",
+   "engine": "Unity",
    "play": [
     "自由日程沙盒",
     "养成调教",
@@ -7055,11 +7322,11 @@
    "hours": 0,
    "url": "https://huangyouku.com/g/romanticescapades",
    "android": {
-    "file": "Romantic-Escapades-v2.1.2-Android-v59r2.apk",
-    "size": 565942084,
-    "sha256": "f080cc32bbbc5d580e56650e9863061c161f7f11047f459eaee0b011bbd41053",
+    "file": "Romantic-Escapades-v2.1.2-Android-v62.apk",
+    "size": 565974852,
+    "sha256": "5da34c31a93ea5b32aa8bb60302f6601e15f90e9502be2c392a7f0d99723dd9f",
     "version": "2.1.2",
-    "scanned": "2026-12-30",
+    "scanned": "",
     "first_run": "第一次打开会下载约 7 GB 游戏数据，请连 Wi-Fi，手机先留 18 GB 空间"
    },
    "windows": {
@@ -7079,6 +7346,7 @@
    "about_hant": "現代都市校園中的懸疑視覺小說：主角與五名同印記少女結伴，通過閱讀與選項推進多路線故事。",
    "original": "るいは智を呼ぶ",
    "part": "Galgame 和视觉小说",
+   "engine": "吉里吉里",
    "play": [
     "视觉小说",
     "文字冒险多选项",
@@ -7105,6 +7373,7 @@
    "about_hant": "少女為向殺害父母的龍復仇而成為冒險者，在奇幻帝國各地接委託、闖迷宮、集結夥伴的回合制RPG。",
    "original": "竜と大剣",
    "part": "角色扮演 RPG",
+   "engine": "RPG Maker",
    "play": [
     "回合制RPG",
     "小游戏合集"
@@ -7136,6 +7405,7 @@
    "about_hant": "在奇幻邊境經營村莊、管理資源並推進角色劇情的生存管理遊戲。",
    "original": "砂漠の雪",
    "part": "经营养成",
+   "engine": "RPG Maker",
    "play": [
     "时间管理",
     "经营店铺城镇"
@@ -7167,6 +7437,7 @@
    "about_hant": "夜裡的街上躲開每一個路人",
    "original": "バレないように裸コートで露出するセレカさん",
    "part": "动作和其他",
+   "engine": "Unity",
    "play": [
     "3D动作"
    ],
@@ -7198,6 +7469,7 @@
    "about_hant": "塞雷卡系列續作，在 7 個夜間都市舞台躲開路人視線完成挑戰並解鎖外觀",
    "original": "秘密のエクスポーズ バレないように露出するマナカさん",
    "part": "动作和其他",
+   "engine": "Unity",
    "play": [
     "3D动作",
     "换装"
@@ -7206,11 +7478,11 @@
    "hours": 0,
    "url": "https://huangyouku.com/g/saileika2",
    "android": {
-    "file": "SecretFlasherManaka-v1.1.3-Android.apk",
-    "size": 565917508,
-    "sha256": "43cec88f7bbba9f3f0d0aedc98e2b374f17c19029b53edff51843268dd5fa793",
+    "file": "SecretFlasherManaka-v1.1.3-Android-v61.apk",
+    "size": 565970756,
+    "sha256": "eb2a8ab1ba8ad9564986f234f97a08ff36d8b515520a8ab9105ae7c55747b097",
     "version": "v1.1.3 官中",
-    "scanned": "2026-12-27",
+    "scanned": "",
     "first_run": "第一次打开会下载约 0.91–2.16 GB 游戏数据并解压约 2.94 GB，请连 Wi-Fi，手机先留 10 GB 空间"
    },
    "windows": {
@@ -7230,6 +7502,7 @@
    "about_hant": "貧寒的獎學金生被送進超貴族學園，因一場偶遇被拉進學園祭實行委員會，在學園生活與分支劇情中與多位女主角展開故事的文字冒險遊戲。",
    "original": "桜吹雪～千年の恋をしました～",
    "part": "Galgame 和视觉小说",
+   "engine": "吉里吉里",
    "play": [
     "视觉小说",
     "文字冒险多选项"
@@ -7255,6 +7528,7 @@
    "about_hant": "女武士與弟子接任務、戰鬥並挑戰御前比武的和風RPG。",
    "original": "桜御前",
    "part": "角色扮演 RPG",
+   "engine": "RPG Maker",
    "play": [
     "回合制RPG",
     "地牢探索"
@@ -7286,6 +7560,7 @@
    "about_hant": "在現代學園與宿舍舞台中，通過閱讀、地圖移動和選項推進雙主角校園日常喜劇的視覺小說。",
    "original": "さくらさくら",
    "part": "Galgame 和视觉小说",
+   "engine": "吉里吉里",
    "play": [
     "视觉小说",
     "文字冒险多选项"
@@ -7311,6 +7586,7 @@
    "about_hant": "在生與死交界的舞台上重演自己人生的公主兼女演員，靠閱讀文字與少量選項推進的多結局黑暗奇幻視覺小說。",
    "original": "サルテ",
    "part": "Galgame 和视觉小说",
+   "engine": "吉里吉里",
    "play": [
     "视觉小说",
     "文字冒险多选项"
@@ -7336,6 +7612,7 @@
    "about_hant": "在海邊小鎮的暑假裡觀察並介入居民們自主生活的 3D 社群觀察模擬遊戲。",
    "original": "サマバケ！すくらんぶる",
    "part": "自由日程沙盒",
+   "engine": "Unity",
    "play": [
     "自由日程沙盒",
     "恋爱模拟",
@@ -7369,6 +7646,7 @@
    "about_hant": "以校園日常和多角關係為題材的戀愛喜劇 ADV，通過分支選項進入不同角色的路線。",
    "original": "スキとスキとでサンカク恋愛",
    "part": "Galgame 和视觉小说",
+   "engine": "吉里吉里",
    "play": [
     "视觉小说",
     "文字冒险多选项"
@@ -7394,6 +7672,7 @@
    "about_hant": "在現代校園與魔女秘密交織的日常中，通過閱讀劇情與分支選擇推進多結局戀愛故事的視覺小說。",
    "original": "サノバウィッチ",
    "part": "Galgame 和视觉小说",
+   "engine": "吉里吉里",
    "play": [
     "视觉小说",
     "文字冒险多选项"
@@ -7419,6 +7698,7 @@
    "about_hant": "雪夜被同班同學收留的高中生，得知對方是食人的人魚末裔——以現代日本冬季為舞台的文字冒險視覺小說。",
    "original": "サツコイ～悠久なる恋の歌～",
    "part": "Galgame 和视觉小说",
+   "engine": "吉里吉里",
    "play": [
     "视觉小说",
     "文字冒险多选项"
@@ -7444,6 +7724,7 @@
    "about_hant": "現代日本暑假，高中生幫助寄宿在少女靈體中的七名少女在各自七天內完成心願的章節式視覺小說。",
    "original": "セヴンデイズ あなたとすごす七日間",
    "part": "Galgame 和视觉小说",
+   "engine": "吉里吉里",
    "play": [
     "视觉小说",
     "文字冒险多选项",
@@ -7470,6 +7751,7 @@
    "about_hant": "以架空義務社會為舞台，玩家扮演特別高等人候補生在小鎮監督三名少女並推進劇情的視覺小說。",
    "original": "車輪の国、向日葵の少女",
    "part": "Galgame 和视觉小说",
+   "engine": "吉里吉里",
    "play": [
     "视觉小说",
     "文字冒险多选项"
@@ -7495,6 +7777,7 @@
    "about_hant": "以路線選擇進入法月篇與各女主角後日談的線性閱讀ADV，舞台是存在特別高等人制度的虛構現代鄉村。",
    "original": "車輪の国、悠久の少年少女",
    "part": "Galgame 和视觉小说",
+   "engine": "吉里吉里",
    "play": [
     "视觉小说",
     "文字冒险多选项"
@@ -7520,6 +7803,7 @@
    "about_hant": "在現代校園與城市中自由安排大學生日常，推進多條角色事件線並管理資源與能力成長。",
    "original": "Shattered Minds",
    "part": "自由日程沙盒",
+   "engine": "Ren'Py",
    "play": [
     "自由日程沙盒",
     "时间管理",
@@ -7552,6 +7836,7 @@
    "about_hant": "聖騎士莉卡揮劍討伐魔物、連招破防的 3D 橫向捲軸動作冒險",
    "original": "聖騎士リッカの物語 白翼と淫翼の姉妹",
    "part": "动作和其他",
+   "engine": "Unity",
    "play": [
     "横版动作",
     "3D动作"
@@ -7560,11 +7845,11 @@
    "hours": 0,
    "url": "https://huangyouku.com/g/shengqishilika",
    "android": {
-    "file": "HolyKnightRicca-v1.3.2-Android-v55.apk",
-    "size": 565929796,
-    "sha256": "f8313c5c6d33f6e0b757cd83ab1d15e246a4485a5aadd97a16b8ca951188f856",
+    "file": "HolyKnightRicca-v1.3.2-Android-v61.apk",
+    "size": 565974852,
+    "sha256": "cd6933da1c7cc48ccbf6bda78322a2fd9e2be50cfd4ccdded90e665e84816175",
     "version": "v1.3.2",
-    "scanned": "2026-12-28",
+    "scanned": "",
     "first_run": "第一次打开会下载约 3.78 GB 游戏数据并解压，请连 Wi-Fi，手机先留 12 GB 空间"
    },
    "windows": {
@@ -7584,6 +7869,7 @@
    "about_hant": "大學新生李毅傑誤入滿是性格各異女生的 P&M 戲劇社，面對接連不斷的校園風波與日常抉擇",
    "original": "Drama Queens",
    "part": "自由日程沙盒",
+   "engine": "Unity",
    "play": [
     "自由日程沙盒",
     "恋爱模拟"
@@ -7592,11 +7878,11 @@
    "hours": 0,
    "url": "https://huangyouku.com/g/shetuanxuejie",
    "android": {
-    "file": "Drama-Queens-CN-Android.apk",
-    "size": 565937988,
-    "sha256": "27e2f82165f43e342b28725a12ec011715e2f137f17371816e5208e270394cf5",
+    "file": "Drama-Queens-CN-Android-v62.apk",
+    "size": 565974852,
+    "sha256": "30f5994bfb49cff63771898b6b35117a71f745a8a81a270f5e0608b76292e4a7",
     "version": "Steam 完整版",
-    "scanned": "2026-12-30",
+    "scanned": "",
     "first_run": "第一次打开会下载约 3.68 GB 游戏数据，请连 Wi-Fi，手机先留 17 GB 空间"
    },
    "windows": {
@@ -7616,6 +7902,7 @@
    "about_hant": "與夥伴結伴深入神秘地域，在探索、解謎與多線劇情中揭開真相",
    "original": "Symphony of the Serpent",
    "part": "自由日程沙盒",
+   "engine": "RPG Maker",
    "play": [
     "自由日程沙盒",
     "恋爱模拟",
@@ -7649,6 +7936,7 @@
    "about_hant": "在被上位種族支配的末世洋館中，少女美亞反覆經歷死亡與甦醒，通過 ADV 選項推進輪迴。",
    "original": "死に逝く君、館に芽吹く憎悪",
    "part": "Galgame 和视觉小说",
+   "engine": "吉里吉里",
    "play": [
     "视觉小说",
     "文字冒险多选项"
@@ -7674,6 +7962,7 @@
    "about_hant": "以夜間都市為舞台，玩家在多個地點間移動觸發劇情事件並做出選擇，通關後可自由觸發事件與回想。",
    "original": "深夜露出 ～女子大生の私が露出にハマるまで～",
    "part": "剧情冒险",
+   "engine": "RPG Maker",
    "play": [
     "视觉小说",
     "文字冒险多选项"
@@ -7705,6 +7994,7 @@
    "about_hant": "在10天期限內通過點擊與技能提升女騎士等級，目標達到100級的3D模擬養成遊戲。",
    "original": "白騎士調教",
    "part": "经营养成",
+   "engine": "Unity",
    "play": [
     "养成调教"
    ],
@@ -7736,6 +8026,7 @@
    "about_hant": "與四姐妹重逢並同住一個屋簷下的現代同居戀愛視覺小說。",
    "original": "白詰指輪 ～四つ娘の花嫁 俺、全員選びました～",
    "part": "Galgame 和视觉小说",
+   "engine": "吉里吉里",
    "play": [
     "视觉小说",
     "文字冒险多选项"
@@ -7761,6 +8052,7 @@
    "about_hant": "在流傳妖精傳說的小鎮老點心屋裡，失憶青年與三位少女一起重振店鋪的冬日戀愛冒險。",
    "original": "しゅがてん！-sugarfull tempering-",
    "part": "Galgame 和视觉小说",
+   "engine": "吉里吉里",
    "play": [
     "视觉小说"
    ],
@@ -7785,6 +8077,7 @@
    "about_hant": "像素畫的末日世界，修女對上巨大的怪物",
    "original": "SiNiSistar 2",
    "part": "动作和其他",
+   "engine": "Unity",
    "play": [
     "横版动作",
     "动作RPG"
@@ -7793,11 +8086,11 @@
    "hours": 0,
    "url": "https://huangyouku.com/g/sinisistar",
    "android": {
-    "file": "SiNiSistar2-v1.3.1-Android-v59.apk",
-    "size": 565942084,
-    "sha256": "d05ee3845591128c714696bd507283bffc67892bc4f833a85d5004eb44a1c645",
+    "file": "SiNiSistar2-v1.3.1-Android-v62.apk",
+    "size": 565978948,
+    "sha256": "71a9078b2e36d12c3bca067063dc28d47c420007e245542bf5d5102dae146573",
     "version": "1.3.1",
-    "scanned": "2026-12-30",
+    "scanned": "",
     "first_run": "第一次打开会下载约 2.5 GB 游戏数据，请连 Wi-Fi，手机先留 9 GB 空间"
    },
    "windows": {
@@ -7817,6 +8110,7 @@
    "about_hant": "在現代都市中自由安排日程，往返大學、咖啡廳、公寓與俱樂部，與不同角色發展關係。",
    "original": "Small Coffee",
    "part": "自由日程沙盒",
+   "engine": "Ren'Py",
    "play": [
     "自由日程沙盒",
     "恋爱模拟",
@@ -7849,6 +8143,7 @@
    "about_hant": "在現代都市與山間酒莊之間按時間段調查、交談並推進多角色事件的真人影像模擬遊戲。",
    "original": "Son of Asia",
    "part": "经营养成",
+   "engine": "",
    "play": [
     "时间管理",
     "点击探索",
@@ -7882,6 +8177,7 @@
    "about_hant": "全女子高中裡，一名冒失的一年級生與仰慕已久的高年級學姐之間展開的單線校園戀愛視覺小說。",
    "original": "その花びらにくちづけを 天使たちの春恋",
    "part": "Galgame 和视觉小说",
+   "engine": "吉里吉里",
    "play": [
     "视觉小说"
    ],
@@ -7906,6 +8202,7 @@
    "about_hant": "現代家庭住宅內，靠擲骰與抽卡推進的封閉空間視覺小說。",
    "original": "相姦遊戯",
    "part": "Galgame 和视觉小说",
+   "engine": "吉里吉里",
    "play": [
     "视觉小说",
     "文字冒险多选项"
@@ -7931,6 +8228,7 @@
    "about_hant": "大學落榜的男生進入特殊班級，在小鎮中自由安排時間與女同學們互動，提升角色數值並解鎖事件。",
    "original": "Special Harem Class",
    "part": "自由日程沙盒",
+   "engine": "Ren'Py",
    "play": [
     "自由日程沙盒",
     "时间管理",
@@ -7963,6 +8261,7 @@
    "about_hant": "被召喚到異世界羅亞的勇者奧拉，一邊追蹤魔王、探索與戰鬥成長，一邊與現實世界一側的日常行程交替推進，並要面對侵蝕內心的詛咒。",
    "original": "Star Knightess Aura",
    "part": "角色扮演 RPG",
+   "engine": "RPG Maker",
    "play": [
     "回合制RPG",
     "养成调教",
@@ -7995,6 +8294,7 @@
    "about_hant": "被星辰吸引的魔法使妮，以邊境村落為據點往返西之塔，邊探索迷宮邊戰鬥、採集素材的奇幻 RPG。",
    "original": "星天の魔女",
    "part": "角色扮演 RPG",
+   "engine": "RPG Maker",
    "play": [
     "回合制RPG",
     "动作RPG",
@@ -8027,6 +8327,7 @@
    "about_hant": "在現代都市裡為安娜安排拍攝與行程，靠拍照、任務和小遊戲把她推上成名之路的沙盒養成遊戲。",
    "original": "Starmaker Story",
    "part": "自由日程沙盒",
+   "engine": "Unity",
    "play": [
     "自由日程沙盒",
     "点击探索",
@@ -8061,6 +8362,7 @@
    "about_hant": "在殖民艦與外星行星之間奔走，通過對話、任務和回合制戰鬥推進殖民地建設與角色路線的科幻沙盒SLG。",
    "original": "Stellar Dream",
    "part": "自由日程沙盒",
+   "engine": "Ren'Py",
    "play": [
     "自由日程沙盒",
     "视觉小说",
@@ -8093,6 +8395,7 @@
    "about_hant": "現代家庭題材的文字冒險：玩家扮演半退學的富家獨子，借母親欠下的債務作為把柄接近她，在數條路線與結局之間做選擇。",
    "original": "淫乱ドＭ豊満ママ",
    "part": "剧情冒险",
+   "engine": "Ren'Py",
    "play": [
     "视觉小说",
     "文字冒险多选项"
@@ -8124,6 +8427,7 @@
    "about_hant": "一款以宗教公社為舞台的沙盒生活模擬遊戲，玩家需管理時間與資源，通過工作與社交重建公社。",
    "original": "Straitened Times",
    "part": "自由日程沙盒",
+   "engine": "Ren'Py",
    "play": [
     "自由日程沙盒",
     "时间管理",
@@ -8156,6 +8460,7 @@
    "about_hant": "一隻帶著結婚承諾書的狗在現代城鎮中追逐心愛之人，通過章節探索與回合制戰鬥推進故事。",
    "original": "Stray Dog Fiance",
    "part": "角色扮演 RPG",
+   "engine": "RPG Maker",
    "play": [
     "回合制RPG",
     "换装"
@@ -8187,6 +8492,7 @@
    "about_hant": "在大地圖裡跳躍、戰鬥、解謎，去找失蹤的魔王",
    "original": "Succubus Successor: Delilah's Juicy Journey",
    "part": "动作和其他",
+   "engine": "Unity",
    "play": [
     "银河恶魔城",
     "横版动作"
@@ -8195,11 +8501,11 @@
    "hours": 0,
    "url": "https://huangyouku.com/g/succubussuccessor",
    "android": {
-    "file": "Succubus-Successor-v1.060-Android-v59.apk",
-    "size": 933173131,
-    "sha256": "5f1d03884503cbb877afc11b3c47111b7a58caaadb3340bdf8b25c1acd6df998",
+    "file": "Succubus-Successor-v1.060-Android-v62.apk",
+    "size": 933209995,
+    "sha256": "7178ff099e4e38882b0b91f60a7a0d44b8e45668b0ca2dfb423f13f8ee030e22",
     "version": "1.0.060",
-    "scanned": "2026-12-30",
+    "scanned": "",
     "first_run": "第一次打开要解压，安装前手机先留 11 GB 空间"
    },
    "windows": {
@@ -8219,6 +8525,7 @@
    "about_hant": "陪女友回到海濱故鄉的男主角，靠打零工與跑腿度過一個被債務打亂的夏天。",
    "original": "Summer Stolen Paradise",
    "part": "自由日程沙盒",
+   "engine": "RPG Maker",
    "play": [
     "自由日程沙盒",
     "时间管理",
@@ -8251,6 +8558,7 @@
    "about_hant": "被資遣的音樂家與撿回家的魅魔少女同住，靠直播演出與日常安排維持生計的養成類作品。",
    "original": "スイートサキュバスホーム",
    "part": "经营养成",
+   "engine": "Unity",
    "play": [
     "时间管理",
     "恋爱模拟",
@@ -8284,6 +8592,7 @@
    "about_hant": "有兩面性格的主角在太妃糖鎮各處和居民對話、做決定，推進主線與可選路線的 2D 小鎮視覺小說第一季重製版",
    "original": "Taffy Tales",
    "part": "自由日程沙盒",
+   "engine": "Unity",
    "play": [
     "自由日程沙盒",
     "点击探索",
@@ -8317,6 +8626,7 @@
    "about_hant": "回合制打魔物，替人解開詛咒",
    "original": "Tail of Desire: Remaster",
    "part": "角色扮演 RPG",
+   "engine": "RPG Maker",
    "play": [
     "回合制RPG",
     "地牢探索"
@@ -8348,6 +8658,7 @@
    "about_hant": "近未來日本為舞台的對魔忍題材長篇視覺小說，靠選擇分支與多結局推進。",
    "original": "対魔忍アサギ3",
    "part": "Galgame 和视觉小说",
+   "engine": "吉里吉里",
    "play": [
     "视觉小说",
     "文字冒险多选项"
@@ -8379,6 +8690,7 @@
    "about_hant": "江戶時代末代陰陽師白天備料修煉、夜裡舉行淨化儀式，走向不同結局的養成模擬。",
    "original": "How to Train Your Spirit: The Exorcism of a Busty Ghost",
    "part": "经营养成",
+   "engine": "Unity",
    "play": [
     "养成调教",
     "时间管理"
@@ -8411,6 +8723,7 @@
    "about_hant": "前經紀人帶著少女搭檔在現代都市與地下城里奔走",
    "original": "種付けプレッサー",
    "part": "角色扮演 RPG",
+   "engine": "RPG Maker",
    "play": [
     "回合制RPG",
     "养成调教",
@@ -8443,6 +8756,7 @@
    "about_hant": "以群山環抱的鄉村為舞台，大學生返鄉後捲入天女傳說與怪物事件的懸疑向視覺小說。",
    "original": "黄昏のシンセミア",
    "part": "Galgame 和视觉小说",
+   "engine": "吉里吉里",
    "play": [
     "视觉小说",
     "文字冒险多选项"
@@ -8468,6 +8782,7 @@
    "about_hant": "喪屍爆發後的居所裡，主角與女友及同住者按天應對事件、做出選擇，走向不同路線的2D生存題材作品。",
    "original": "Tenants of the Dead",
    "part": "经营养成",
+   "engine": "Unity",
    "play": [
     "时间管理",
     "视觉小说"
@@ -8500,6 +8815,7 @@
    "about_hant": "現代校園與城鎮為舞台的視覺小說，主角在神明少女到來後，通過日期推進和地圖選擇進入不同角色路線。",
    "original": "天神乱漫 LUCKY or UNLUCKY!?",
    "part": "Galgame 和视觉小说",
+   "engine": "吉里吉里",
    "play": [
     "自由日程沙盒",
     "视觉小说",
@@ -8527,6 +8843,7 @@
    "about_hant": "扮演帝國特務搜查官，在封閉的監獄設施中探索、戰鬥並調查囚犯失蹤案。",
    "original": "テンタクル・プリズン",
    "part": "角色扮演 RPG",
+   "engine": "RPG Maker",
    "play": [
     "回合制RPG",
     "地牢探索"
@@ -8558,6 +8875,7 @@
    "about_hant": "現代家庭日常中的分支視覺小說，玩家以少年視角與繼妹、母親及親戚互動並做出選擇。",
    "original": "The Five Star Stories",
    "part": "剧情冒险",
+   "engine": "Ren'Py",
    "play": [
     "视觉小说",
     "文字冒险多选项"
@@ -8585,10 +8903,11 @@
    "id": "the-genesis-order",
    "name": "创世秩序",
    "name_hant": "創世秩序",
-   "about": "在现代小镇扮演初级侦探，探索地点、收集道具、解开谜题并推进案件的3DCG冒险游戏。",
-   "about_hant": "在現代小鎮扮演初級偵探，探索地點、收集道具、解開謎題並推進案件的3DCG冒險遊戲。",
+   "about": "在现代城市扮演初级侦探，探索地点、收集道具、解开谜题并推进案件的3DCG冒险游戏。",
+   "about_hant": "在現代城市扮演初級偵探，探索地點、收集道具、解開謎題並推進案件的3DCG冒險遊戲。",
    "original": "The Genesis Order",
    "part": "剧情冒险",
+   "engine": "RPG Maker",
    "play": [
     "视觉小说",
     "点击探索"
@@ -8620,6 +8939,7 @@
    "about_hant": "在家庭住宅與周邊地點間按天推進的 2D 卡通沙盒視覺小說，玩家通過選擇房間與角色互動來推進章節。",
    "original": "The Lewdest House",
    "part": "自由日程沙盒",
+   "engine": "Ren'Py",
    "play": [
     "自由日程沙盒",
     "视觉小说",
@@ -8652,6 +8972,7 @@
    "about_hant": "扮演36歲監獄看守艾米，在3D渲染的視覺小說中通過對話選項與數值取捨推進數天劇情。",
    "original": "The Prison Guard",
    "part": "剧情冒险",
+   "engine": "Ren'Py",
    "play": [
     "视觉小说",
     "文字冒险多选项"
@@ -8683,6 +9004,7 @@
    "about_hant": "玩家扮演小鎮心理治療師，在診療室裡逐章接待女性來訪者，以第一人稱閱讀一部3D渲染的線性視覺小說。",
    "original": "The Session",
    "part": "剧情冒险",
+   "engine": "Ren'Py",
    "play": [
     "视觉小说"
    ],
@@ -8713,6 +9035,7 @@
    "about_hant": "扮演邪惡企業實驗室裡的克隆人，在第一人稱視角下用工具和雙手與被捕獲的超級女英雄互動。",
    "original": "The Villain Simulator",
    "part": "动作和其他",
+   "engine": "Unity",
    "play": [
     "触摸互动",
     "换装"
@@ -8745,6 +9068,7 @@
    "about_hant": "扮演社群平台內容審查員，白天審核帖子，下班走訪公寓居民推進多線劇情",
    "original": "The Censor",
    "part": "自由日程沙盒",
+   "engine": "Unity",
    "play": [
     "自由日程沙盒",
     "点击探索"
@@ -8753,11 +9077,11 @@
    "hours": 0,
    "url": "https://huangyouku.com/g/thecensordx",
    "android": {
-    "file": "TheCensorDX-v5.0.3-Android-v59.apk",
-    "size": 1448970123,
-    "sha256": "1a95353351c2a5a83bbe414cf293c8c30c450969f932e52279e73be068195775",
+    "file": "TheCensorDX-v5.0.3-Android-v62.apk",
+    "size": 1449002891,
+    "sha256": "517457efe58f6ef6b8f355fcfbc25420944fc3b7cff973e8dba01ddd5717d65f",
     "version": "v5.0.3",
-    "scanned": "2026-12-30",
+    "scanned": "",
     "first_run": "第一次打开要解压约 2.1 GB 数据，手机先留 9 GB 空间"
    },
    "windows": {
@@ -8777,6 +9101,7 @@
    "about_hant": "以港口失蹤案為起點的推理視覺小說，通過對話交鋒、記憶相片與線索板查明真相",
    "original": "",
    "part": "剧情冒险",
+   "engine": "Unity",
    "play": [
     "视觉小说",
     "点击探索",
@@ -8786,11 +9111,11 @@
    "hours": 0,
    "url": "https://huangyouku.com/g/tiaojiaonvjing",
    "android": {
-    "file": "TheEndlessAbyss-v1.0.8-Android-v59.apk",
-    "size": 565942084,
-    "sha256": "7e1f826feb861c0a8c97099578bf0e12e0170e55e0af0a33b7c8c334d3e3ea2f",
+    "file": "TheEndlessAbyss-v1.0.8-Android-v62.apk",
+    "size": 565974852,
+    "sha256": "1298786f9c8966a09544593ccab02215defcc4a379ba90afd9fba4af947c9da7",
     "version": "v1.0.8",
-    "scanned": "2026-12-30",
+    "scanned": "",
     "first_run": "第一次打开会下载约 9.6 GB 游戏数据，请连 Wi-Fi，手机先留 24 GB 空间"
    },
    "windows": {
@@ -8810,6 +9135,7 @@
    "about_hant": "要強女劍士在治安惡化的村莊探索、戰鬥並觸發多分支事件的奇幻RPG。",
    "original": "紅獄の剣士ティーナ",
    "part": "角色扮演 RPG",
+   "engine": "RPG Maker",
    "play": [
     "回合制RPG"
    ],
@@ -8840,6 +9166,7 @@
    "about_hant": "在現代校園與鄰里舞台上，主角通過閱讀劇情與少量選項推進與五位友人母親的互動。",
    "original": "友達の巨乳ママは全部オレのモノ!友母寝取り孕ませハーレム",
    "part": "剧情冒险",
+   "engine": "Ren'Py",
    "play": [
     "视觉小说"
    ],
@@ -8870,6 +9197,7 @@
    "about_hant": "經典校園戀愛冒險《同級生2》的全高畫質重製版，保留地圖自由移動與時間日程玩法，新增簡易模式，並收錄外傳《畢業生》",
    "original": "",
    "part": "自由日程沙盒",
+   "engine": "",
    "play": [
     "自由日程沙盒",
     "恋爱模拟",
@@ -8903,6 +9231,7 @@
    "about_hant": "扮演透明人潛入便利店，通過點擊畫面中的互動區域推進的觸摸模擬遊戲。",
    "original": "透明人間",
    "part": "动作和其他",
+   "engine": "TyranoScript",
    "play": [
     "触摸互动"
    ],
@@ -8933,6 +9262,7 @@
    "about_hant": "像素風攀塔角色扮演，在 372 張地圖的 1–10 層與雙打篇章之間逐層探索",
    "original": "Tower of Trample",
    "part": "角色扮演 RPG",
+   "engine": "RPG Maker",
    "play": [
     "回合制RPG",
     "QTE",
@@ -8942,11 +9272,11 @@
    "hours": 0,
    "url": "https://huangyouku.com/g/toweroftrample",
    "android": {
-    "file": "TowerOfTrample-v1.3.1-Android.apk",
-    "size": 565942084,
-    "sha256": "78236888c311eb1063c7819c271db7824e057233a686b09e0377a7c524c51fc3",
+    "file": "TowerOfTrample-v1.3.1-Android-v62.apk",
+    "size": 565974852,
+    "sha256": "706e2a237cf0c05edc4943c83f60257980b67842b26671c79002e2ea8fb871eb",
     "version": "v1.3.1",
-    "scanned": "2026-12-29",
+    "scanned": "",
     "first_run": "第一次打开要在应用里再下 3.0 GB，请连 Wi-Fi，手机先留 10 GB 空间"
    },
    "windows": {
@@ -8966,6 +9296,7 @@
    "about_hant": "一部以3DCG動畫呈現的短篇線性視覺小說，講述成年女性維奧萊特在海倫指導下進行訓練的故事。",
    "original": "Training day",
    "part": "剧情冒险",
+   "engine": "Ren'Py",
    "play": [
     "视觉小说"
    ],
@@ -8996,6 +9327,7 @@
    "about_hant": "雙主角在現實日常與神秘夢境之間往返，靠對話選項與點數推進劇情的 3DCG 視覺小說。",
    "original": "True Love: The Game",
    "part": "剧情冒险",
+   "engine": "Ren'Py",
    "play": [
     "视觉小说",
     "文字冒险多选项"
@@ -9027,6 +9359,7 @@
    "about_hant": "在現代日本小鎮的家族儀式與“活人偶”傳說中，通過分支選項推進的多結局視覺小說。",
    "original": "月影のシミュラクル",
    "part": "Galgame 和视觉小说",
+   "engine": "吉里吉里",
    "play": [
     "视觉小说",
     "文字冒险多选项"
@@ -9052,6 +9385,7 @@
    "about_hant": "現代大學校園為舞台的視覺小說，玩家通過閱讀與選項推進圍繞體育教師真琴及其身邊人物的故事。",
    "original": "妻ネトリ ～女教師の調教日誌～",
    "part": "Galgame 和视觉小说",
+   "engine": "吉里吉里",
    "play": [
     "视觉小说",
     "文字冒险多选项"
@@ -9077,6 +9411,7 @@
    "about_hant": "現代都市背景的成人向視覺小說，玩家以丈夫視角閱讀劇情並在關鍵節點做出選擇。",
    "original": "妻が隠していたビデオ… ～元カレ寝取らせ観察記～",
    "part": "Galgame 和视觉小说",
+   "engine": "吉里吉里",
    "play": [
     "视觉小说",
     "文字冒险多选项"
@@ -9102,6 +9437,7 @@
    "about_hant": "近未來日本，普通上班族因國政相親與少女葉月當天結婚，展開新婚生活的視覺小說。",
    "original": "妻色少女 ～ふうふせいかつ、始めます～",
    "part": "Galgame 和视觉小说",
+   "engine": "吉里吉里",
    "play": [
     "视觉小说"
    ],
@@ -9126,6 +9462,7 @@
    "about_hant": "以架空航空競技為舞台、在學園宿舍展開的青春冒險視覺小說。",
    "original": "ひとつ屋根の、ツバサの下で",
    "part": "Galgame 和视觉小说",
+   "engine": "吉里吉里",
    "play": [
     "视觉小说",
     "文字冒险多选项"
@@ -9151,6 +9488,7 @@
    "about_hant": "帶著兩位牛娘女僕在小城開牛奶咖啡館，兼顧店鋪經營、迷宮採集與女僕培育的模擬養成遊戲。",
    "original": "牛娘メイドのミルクカフェ",
    "part": "经营养成",
+   "engine": "RPG Maker",
    "play": [
     "经营店铺城镇",
     "时间管理",
@@ -9184,6 +9522,7 @@
    "about_hant": "以現代日本高中為舞台的校園戀愛視覺小說，圍繞天文社與神秘轉學生展開多路線故事。",
    "original": "失われた未来を求めて",
    "part": "Galgame 和视觉小说",
+   "engine": "吉里吉里",
    "play": [
     "视觉小说",
     "文字冒险多选项"
@@ -9209,6 +9548,7 @@
    "about_hant": "兩名女大學生被困在詛咒村莊的異空間，在宅邸、學校、醫院等地圖中探索解謎、設法逃脫的探索RPG。",
    "original": "うつせみ村輪辱紀行",
    "part": "动作和其他",
+   "engine": "RPG Maker",
    "play": [
     "解谜逃脱"
    ],
@@ -9239,6 +9579,7 @@
    "about_hant": "操控貴族大小姐塞蕾娜在奇幻都市與洞窟中即時戰鬥、接委託，並在敗北後繼續推進的像素風動作RPG。",
    "original": "Violated Princess",
    "part": "动作和其他",
+   "engine": "RPG Maker",
    "play": [
     "动作RPG",
     "地牢探索"
@@ -9270,6 +9611,7 @@
    "about_hant": "操控女主角薇薇在魔法之島橫向捲軸闖關戰鬥，戰鬥失敗會進入成人場景的動作遊戲。",
    "original": "ヴィヴィと魔法の島",
    "part": "动作和其他",
+   "engine": "Unity",
    "play": [
     "横版动作"
    ],
@@ -9301,6 +9643,7 @@
    "about_hant": "現代都市裡，主角陪著妻子 Amelia 把兩人的關係實驗一步步推進的章節式視覺小說。",
    "original": "Vulgar Reverie",
    "part": "剧情冒险",
+   "engine": "Ren'Py",
    "play": [
     "视觉小说"
    ],
@@ -9331,6 +9674,7 @@
    "about_hant": "現代校園裡，隱瞞漫畫作者身份的主人公加入學生會，在分支路線中展開與多位女主角的戀愛喜劇。",
    "original": "ワガママハイスペック",
    "part": "Galgame 和视觉小说",
+   "engine": "吉里吉里",
    "play": [
     "视觉小说",
     "文字冒险多选项"
@@ -9356,6 +9700,7 @@
    "about_hant": "見習神官去偏遠的島上打理一座破神殿",
    "original": "Ambrosia アンブロシア",
    "part": "角色扮演 RPG",
+   "engine": "RPG Maker",
    "play": [
     "回合制RPG",
     "地牢探索",
@@ -9389,6 +9734,7 @@
    "about_hant": "海邊小鎮上打工、上學、查清一樁舊事",
    "original": "Summertime Saga",
    "part": "自由日程沙盒",
+   "engine": "Ren'Py",
    "play": [
     "自由日程沙盒",
     "小游戏合集",
@@ -9422,6 +9768,7 @@
    "about_hant": "在商業城裡自由行動，時間到之前化解危機",
    "original": "The Adventures of HILLS",
    "part": "自由日程沙盒",
+   "engine": "RPG Maker",
    "play": [
     "自由日程沙盒",
     "时间管理",
@@ -9454,6 +9801,7 @@
    "about_hant": "大學新生的第三季，選擇會影響後面",
    "original": "FreshWomen - Season 3",
    "part": "自由日程沙盒",
+   "engine": "Ren'Py",
    "play": [
     "自由日程沙盒",
     "视觉小说",
@@ -9489,6 +9837,7 @@
    "about_hant": "開一家二手維修店，修手機也修出秘密",
    "original": "Sex, Secrets & Used Tech",
    "part": "经营养成",
+   "engine": "Unity",
    "play": [
     "时间管理",
     "点击探索"
@@ -9497,9 +9846,9 @@
    "hours": 0,
    "url": "https://huangyouku.com/g/xiuganma",
    "android": {
-    "file": "Secrets-and-Used-Tech-v1.1-Android-v59.apk",
-    "size": 1954981771,
-    "sha256": "189301e9990cf7ece05cb7d2e69d9672bcde157a570d4b0bb384c4d6f23a81cd",
+    "file": "Secrets-and-Used-Tech-v1.1-Android-v62.apk",
+    "size": 1955018635,
+    "sha256": "d41606eb0c49038a55c3f00f71c12b0b5655cde83ef272f39513d79f49e115d6",
     "version": "1.1 正式版",
     "scanned": "",
     "first_run": "第一次打开要解压，手机先留 10 GB 空间"
@@ -9521,6 +9870,7 @@
    "about_hant": "夜裡的城市，313 張街區和室內地圖",
    "original": "Night Bloom",
    "part": "动作和其他",
+   "engine": "RPG Maker",
    "play": [
     "动作RPG"
    ],
@@ -9528,11 +9878,11 @@
    "hours": 0,
    "url": "https://huangyouku.com/g/yemuzhihuagame",
    "android": {
-    "file": "Night-Bloom-v0.657-Android.apk",
-    "size": 1539429859,
-    "sha256": "04c07abbf88ef99dc9edf89ac69f520619573267a9b3965e49705cbf02903146",
+    "file": "Night-Bloom-v0.657-Android-r2.apk",
+    "size": 1539528163,
+    "sha256": "7e9b7c23e76ce9e486d5a866158a0875600e295df03a85b7d214f03c539f2c6a",
     "version": "Ver0.657",
-    "scanned": "2026-12-25"
+    "scanned": ""
    },
    "windows": {
     "file": "Night-Bloom-v0.657-CN-r3.zip",
@@ -9551,6 +9901,7 @@
    "about_hant": "邊境小鎮的青年為了救妹妹，下地牢、打魔物、合成道具",
    "original": "影に染まりゆく~アスリントの妹神官~「DLC Appended」",
    "part": "角色扮演 RPG",
+   "engine": "RPG Maker",
    "play": [
     "回合制RPG",
     "地牢探索",
@@ -9584,6 +9935,7 @@
    "about_hant": "在偏遠山村長大的神族後裔葦原大輝，為尋找夢中約定的新娘來到城市，在校園與多位少女相遇並推進各自路線的視覺小說。",
    "original": "嫁探しが捗りすぎてヤバい。",
    "part": "Galgame 和视觉小说",
+   "engine": "吉里吉里",
    "play": [
     "视觉小说",
     "文字冒险多选项",
@@ -9610,6 +9962,7 @@
    "about_hant": "在神明與魔神轉生交織的地方都市裡，以轉學生身份度過高中生活、靠選項分支進入不同路線的校園奇幻視覺小說。",
    "original": "よめがみ My Sweet Goddess!",
    "part": "Galgame 和视觉小说",
+   "engine": "吉里吉里",
    "play": [
     "视觉小说"
    ],
@@ -9634,6 +9987,7 @@
    "about_hant": "被困在幽暗古堡裡的橫向捲軸像素解謎探索，一路躲開機關與怪物尋找出口",
    "original": "",
    "part": "动作和其他",
+   "engine": "RPG Maker",
    "play": [
     "横版动作",
     "解谜逃脱"
@@ -9665,6 +10019,7 @@
    "about_hant": "以孤兒院學生視角在小鎮打工、上學並管理日常狀態的開源 HTML 文字生存遊戲",
    "original": "Degrees of Lewdity",
    "part": "自由日程沙盒",
+   "engine": "",
    "play": [
     "自由日程沙盒",
     "文字冒险多选项",
@@ -9698,6 +10053,7 @@
    "about_hant": "溫泉街舞台的成人向視覺小說，玩家以大學生視角與三位已婚女性相遇並推進劇情。",
    "original": "湯けむり人妻慕情旅 ～ゆきずりの関係を結ぶ女たち～",
    "part": "Galgame 和视觉小说",
+   "engine": "吉里吉里",
    "play": [
     "视觉小说"
    ],
@@ -9722,6 +10078,7 @@
    "about_hant": "童年夥伴在高中重聚、把舊團體改組成校園社團，玩家通過選項推進各女主角路線的文字冒險。",
    "original": "夢と色でできている",
    "part": "Galgame 和视觉小说",
+   "engine": "吉里吉里",
    "play": [
     "视觉小说",
     "文字冒险多选项"
@@ -9747,6 +10104,7 @@
    "about_hant": "扮演製作人管理超天醬的日常直播、日程與心理狀態，走向多種不同結局",
    "original": "NEEDY GIRL OVERDOSEの超絶最かわてんしちゃんから送られて...",
    "part": "经营养成",
+   "engine": "Unity",
    "play": [
     "时间管理",
     "视觉小说"
@@ -9755,11 +10113,11 @@
    "hours": 0,
    "url": "https://huangyouku.com/g/zhubonvhai",
    "android": {
-    "file": "NeedyStreamerOverload-v1.4.0-Android-v59.apk",
-    "size": 565942084,
-    "sha256": "d1f9768e76666ea1037e8e362942bc9007b35ad0c6b751654388fe9b265f3121",
+    "file": "NeedyStreamerOverload-v1.4.0-Android-v61.apk",
+    "size": 565974852,
+    "sha256": "42777c7fab0d094d3c846deb5d4d3a9f96ff056fa9e2866d62156ce2595406ce",
     "version": "v1.4.0",
-    "scanned": "2026-12-30",
+    "scanned": "",
     "first_run": "第一次打开要在应用里再下 1.6 GB，请连 Wi-Fi，手机先留 8 GB 空间"
    },
    "windows": {
@@ -9779,6 +10137,7 @@
    "about_hant": "末日佐米營地的像素生存角色扮演，白天搜尋物資、整修據點並推進故事",
    "original": "Zombie's Retreat 2: Gridlocked",
    "part": "动作和其他",
+   "engine": "RPG Maker",
    "play": [
     "生存建造",
     "自由日程沙盒",
@@ -9805,6 +10164,202 @@
   }
  ],
  "changes": [
+  [
+   "2027-01-01",
+   "thecensordx",
+   "社群审查DX",
+   "社群審查DX",
+   "换了安卓包"
+  ],
+  [
+   "2027-01-01",
+   "jizuixiunv",
+   "棘罪修女 ThornSin",
+   "棘罪修女 ThornSin",
+   "换了安卓包"
+  ],
+  [
+   "2027-01-01",
+   "romanticescapades",
+   "极品采花郎",
+   "極品採花郎",
+   "换了安卓包"
+  ],
+  [
+   "2027-01-01",
+   "ntraholic",
+   "NTR狂热",
+   "NTR狂熱",
+   "换了安卓包"
+  ],
+  [
+   "2027-01-01",
+   "madisland",
+   "疯狂岛 Mad Island",
+   "瘋狂島 Mad Island",
+   "换了安卓包"
+  ],
+  [
+   "2027-01-01",
+   "sinisistar",
+   "哥特少女勇闯恶魔城2",
+   "哥特少女勇闖惡魔城2",
+   "换了安卓包"
+  ],
+  [
+   "2027-01-01",
+   "peepingdormmanager",
+   "管理员的窥视",
+   "管理員的窺視",
+   "换了安卓包"
+  ],
+  [
+   "2027-01-01",
+   "xiuganma",
+   "修干嘛？二手3C店的闇营业",
+   "修幹嘛？二手3C店的闇營業",
+   "换了安卓包"
+  ],
+  [
+   "2027-01-01",
+   "yemuzhihuagame",
+   "夜幕之花",
+   "夜幕之花",
+   "换了安卓包"
+  ],
+  [
+   "2027-01-01",
+   "lifeguardholic",
+   "救生员狂热",
+   "救生員狂熱",
+   "换了安卓包"
+  ],
+  [
+   "2027-01-01",
+   "happyislandfantasy",
+   "幸福岛幻想",
+   "幸福島幻想",
+   "换了安卓包"
+  ],
+  [
+   "2027-01-01",
+   "ntrlegend",
+   "NTR传说",
+   "NTR傳說",
+   "换了安卓包"
+  ],
+  [
+   "2027-01-01",
+   "saileika2",
+   "隐秘露出 真菜香的禁忌快感",
+   "隱秘露出 真菜香的禁忌快感",
+   "换了安卓包"
+  ],
+  [
+   "2027-01-01",
+   "lonarpg",
+   "洛娜的世界",
+   "洛娜的世界",
+   "换了安卓包"
+  ],
+  [
+   "2027-01-01",
+   "shengqishilika",
+   "圣骑士莉卡物语 白翼与淫翼姐妹",
+   "聖騎士莉卡物語 白翼與淫翼姐妹",
+   "换了安卓包"
+  ],
+  [
+   "2027-01-01",
+   "lianghuajiang",
+   "凉花酱的烦恼",
+   "涼花醬的煩惱",
+   "换了安卓包"
+  ],
+  [
+   "2027-01-01",
+   "beideyuchang",
+   "背德浴场",
+   "背德浴場",
+   "换了安卓包"
+  ],
+  [
+   "2027-01-01",
+   "shetuanxuejie",
+   "社团学姐",
+   "社團學姐",
+   "换了安卓包"
+  ],
+  [
+   "2027-01-01",
+   "jiujiezhishang",
+   "九界之上",
+   "九界之上",
+   "换了安卓包"
+  ],
+  [
+   "2027-01-01",
+   "daxiakuangxiangqu",
+   "大侠狂想曲",
+   "大俠狂想曲",
+   "换了安卓包"
+  ],
+  [
+   "2027-01-01",
+   "toweroftrample",
+   "践踏之塔",
+   "踐踏之塔",
+   "换了安卓包"
+  ],
+  [
+   "2027-01-01",
+   "succubussuccessor",
+   "魅魔继承者",
+   "魅魔繼承者",
+   "换了安卓包"
+  ],
+  [
+   "2027-01-01",
+   "tiaojiaonvjing",
+   "调教女警 - 无尽堕落的深渊",
+   "調教女警 - 無盡墮落的深淵",
+   "换了安卓包"
+  ],
+  [
+   "2027-01-01",
+   "zhubonvhai",
+   "主播女孩重度依赖",
+   "主播女孩重度依賴",
+   "换了安卓包"
+  ],
+  [
+   "2027-01-01",
+   "jiuguinvshen",
+   "酒鬼女神的酒诡",
+   "酒鬼女神的酒詭",
+   "换了安卓包"
+  ],
+  [
+   "2027-01-01",
+   "kimitokanojo",
+   "君与彼女与彼女之恋",
+   "君與彼女與彼女之戀",
+   "换了安卓包"
+  ],
+  [
+   "2027-01-01",
+   "monvshenpan",
+   "魔法少女的魔女审判",
+   "魔法少女的魔女審判",
+   "换了安卓包"
+  ],
+  [
+   "2027-01-01",
+   "mansion-days",
+   "豪宅日",
+   "豪宅日",
+   "新增"
+  ],
   [
    "2027-01-01",
    "pubpet",
@@ -9888,202 +10443,6 @@
    "夜幕之花",
    "夜幕之花",
    "换了电脑版"
-  ],
-  [
-   "2027-01-01",
-   "yingsejianran",
-   "影色渐染 ～阿斯林顿的妹神官～",
-   "影色漸染 ～阿斯林頓的妹神官～",
-   "换了电脑版"
-  ],
-  [
-   "2027-01-01",
-   "nadiyazhibao",
-   "纳迪亚之宝",
-   "納迪亞之寶",
-   "换了电脑版"
-  ],
-  [
-   "2027-01-01",
-   "shezhijiaoxiangqu",
-   "蛇之交响曲 Symphony of the Serpent",
-   "蛇之交響曲 Symphony of the Serpent",
-   "换了电脑版"
-  ],
-  [
-   "2027-01-01",
-   "cyanbrain",
-   "青之脑 CYAN BRAIN",
-   "青之腦 CYAN BRAIN",
-   "换了安卓包"
-  ],
-  [
-   "2027-01-01",
-   "feisexiuxianlu",
-   "绯色修仙录",
-   "緋色修仙錄",
-   "换了电脑版"
-  ],
-  [
-   "2027-01-01",
-   "isekai-ntr-inn",
-   "异世界NTR旅馆",
-   "異世界NTR旅館",
-   "新增"
-  ],
-  [
-   "2027-01-01",
-   "ntrmaster",
-   "NTR大师",
-   "NTR大師",
-   "换了安卓包，v1.0.5 → v1.0.7"
-  ],
-  [
-   "2027-01-01",
-   "ntrmaster",
-   "NTR大师",
-   "NTR大師",
-   "换了电脑版，v1.0.5 → v1.0.7"
-  ],
-  [
-   "2027-01-01",
-   "saileika",
-   "为了不被发现穿着裸大衣的塞雷卡",
-   "為了不被發現穿著裸大衣的塞雷卡",
-   "换了安卓包"
-  ],
-  [
-   "2027-01-01",
-   "peepingofficeworker",
-   "办公室的窥视",
-   "辦公室的窺視",
-   "换了安卓包"
-  ],
-  [
-   "2027-01-01",
-   "cursedarmor",
-   "诅咒铠甲",
-   "詛咒鎧甲",
-   "换了电脑版"
-  ],
-  [
-   "2027-01-01",
-   "mushanggonglue",
-   "母上攻略",
-   "母上攻略",
-   "换了电脑版"
-  ],
-  [
-   "2026-12-31",
-   "thecensordx",
-   "社群审查DX",
-   "社群審查DX",
-   "换了安卓包"
-  ],
-  [
-   "2026-12-31",
-   "jizuixiunv",
-   "棘罪修女 ThornSin",
-   "棘罪修女 ThornSin",
-   "换了安卓包"
-  ],
-  [
-   "2026-12-31",
-   "romanticescapades",
-   "极品采花郎",
-   "極品採花郎",
-   "换了安卓包"
-  ],
-  [
-   "2026-12-31",
-   "ntraholic",
-   "NTR狂热",
-   "NTR狂熱",
-   "换了安卓包"
-  ],
-  [
-   "2026-12-31",
-   "gebulinchaoxue",
-   "哥布林巢穴 统一版",
-   "哥布林巢穴 統一版",
-   "换了安卓包"
-  ],
-  [
-   "2026-12-31",
-   "sinisistar",
-   "哥特少女勇闯恶魔城2",
-   "哥特少女勇闖惡魔城2",
-   "换了安卓包"
-  ],
-  [
-   "2026-12-31",
-   "peepingdormmanager",
-   "管理员的窥视",
-   "管理員的窺視",
-   "换了安卓包"
-  ],
-  [
-   "2026-12-31",
-   "xiuganma",
-   "修干嘛？二手3C店的闇营业",
-   "修幹嘛？二手3C店的闇營業",
-   "换了安卓包"
-  ],
-  [
-   "2026-12-31",
-   "happyislandfantasy",
-   "幸福岛幻想",
-   "幸福島幻想",
-   "换了安卓包"
-  ],
-  [
-   "2026-12-31",
-   "ntrlegend",
-   "NTR传说",
-   "NTR傳說",
-   "换了安卓包"
-  ],
-  [
-   "2026-12-31",
-   "hornycraft",
-   "我的世界H版",
-   "我的世界H版",
-   "换了安卓包，v0.34 → v0.35.1"
-  ],
-  [
-   "2026-12-31",
-   "hornycraft",
-   "我的世界H版",
-   "我的世界H版",
-   "换了电脑版，v0.34 → v0.35.1"
-  ],
-  [
-   "2026-12-31",
-   "cyanbrain",
-   "青之脑 CYAN BRAIN",
-   "青之腦 CYAN BRAIN",
-   "换了安卓包"
-  ],
-  [
-   "2026-12-31",
-   "laosig",
-   "老司G 不塞车只塞你",
-   "老司G 不塞車只塞你",
-   "新增"
-  ],
-  [
-   "2026-12-31",
-   "lonarpg",
-   "洛娜的世界",
-   "洛娜的世界",
-   "换了电脑版"
-  ],
-  [
-   "2026-12-31",
-   "banyaorenshaonv",
-   "半妖忍少女",
-   "半妖忍少女",
-   "换了安卓包"
   ]
  ]
 }
