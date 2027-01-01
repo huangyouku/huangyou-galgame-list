@@ -3610,7 +3610,13 @@
     "scanned": "2026-12-30",
     "first_run": "第一次打开会释放约 410 MB 内置数据，手机先留 1.5 GB 空间"
    },
-   "windows": null,
+   "windows": {
+    "file": "JinlinChizhongwu-v0.4-CN.zip",
+    "size": 2132744734,
+    "sha256": "4b68fe845007f76269df850afb960843d1508bf41af7e0f7202ffbf64d4223dd",
+    "version": "v0.4",
+    "scanned": ""
+   },
    "online": true
   },
   {
@@ -5425,11 +5431,11 @@
     "scanned": "2026-12-29"
    },
    "windows": {
-    "file": "MushangGonglue-v3.0-CN-r2.zip",
-    "size": 3516905309,
-    "sha256": "0c5f08a62b7a492e16da6d5316ffd128f6600f28639b844659bd48240a41366f",
+    "file": "MushangGonglue-v3.0-CN-r4.zip",
+    "size": 3517528646,
+    "sha256": "26c9bb3d823178ce1ab5a9177cba8d906d29b6ac764ba266416d011921d669e4",
     "version": "v3.0",
-    "scanned": "2026-12-25"
+    "scanned": ""
    },
    "online": false
   },
@@ -8094,11 +8100,11 @@
     "first_run": "第一次打开会下载约 2.5 GB 游戏数据，请连 Wi-Fi，手机先留 9 GB 空间"
    },
    "windows": {
-    "file": "SiNiSistar2-v1.3.1-CN-r4.zip",
-    "size": 2590187769,
-    "sha256": "3500702c2b9dd53d678b2a815e2c650745019eb0f0f7d7be26ad475bca6ecd8c",
+    "file": "SiNiSistar2-v1.3.1-CN-r5.zip",
+    "size": 2590192152,
+    "sha256": "e42c6b62ed3d64077f03b72547e06547ee727f179b45c5f4101b18204e0ef726",
     "version": "1.3.1",
-    "scanned": "2026-12-28"
+    "scanned": ""
    },
    "online": false
   },
@@ -8509,11 +8515,11 @@
     "first_run": "第一次打开要解压，安装前手机先留 11 GB 空间"
    },
    "windows": {
-    "file": "Succubus-Successor-v1.0.061-CN-r4.zip",
-    "size": 453116822,
-    "sha256": "97842d3ebda9081b9e51ded332693417c406d210f501966c69fc81a7c534eba4",
+    "file": "Succubus-Successor-v1.0.061-CN-r5.zip",
+    "size": 453120957,
+    "sha256": "c9b1614735c2709a8094a203a6db88a7346765b75deb52c639b65f39c4e453bc",
     "version": "1.0.061",
-    "scanned": "2026-12-27"
+    "scanned": ""
    },
    "online": false
   },
@@ -10166,6 +10172,34 @@
  "changes": [
   [
    "2027-01-01",
+   "sinisistar",
+   "哥特少女勇闯恶魔城2",
+   "哥特少女勇闖惡魔城2",
+   "换了电脑版"
+  ],
+  [
+   "2027-01-01",
+   "mushanggonglue",
+   "母上攻略",
+   "母上攻略",
+   "换了电脑版"
+  ],
+  [
+   "2027-01-01",
+   "succubussuccessor",
+   "魅魔继承者",
+   "魅魔繼承者",
+   "换了电脑版"
+  ],
+  [
+   "2027-01-01",
+   "jinlinchizhongwu",
+   "金鳞岂是池中物",
+   "金鱗豈是池中物",
+   "加了电脑版"
+  ],
+  [
+   "2027-01-01",
    "thecensordx",
    "社群审查DX",
    "社群審查DX",
@@ -10415,34 +10449,6 @@
    "护身术道场",
    "護身術道場",
    "换了安卓包"
-  ],
-  [
-   "2027-01-01",
-   "hushenshudaochang",
-   "护身术道场",
-   "護身術道場",
-   "加了电脑版"
-  ],
-  [
-   "2027-01-01",
-   "isekai-ntr-inn",
-   "异世界NTR旅馆",
-   "異世界NTR旅館",
-   "换了安卓包，1.17 → v2.14"
-  ],
-  [
-   "2027-01-01",
-   "mushanggonglue",
-   "母上攻略",
-   "母上攻略",
-   "换了电脑版"
-  ],
-  [
-   "2027-01-01",
-   "yemuzhihuagame",
-   "夜幕之花",
-   "夜幕之花",
-   "换了电脑版"
   ]
  ]
 }

@@ -211,6 +211,7 @@
 | 异族崛起 | 安卓 | jikage-rising-android-261208.apk | 1671912720 | 2026-12-25 | `11151168b1f82b12522309852bcea03ed7f1ef0f1ee21867af7e1e11755b93cb` |
 | 异族崛起 | Windows | jikage-rising-windows-261208.zip | 1738346165 | 2026-12-24 | `d39cf2c315b1325a8fbd9220ab3516f03215316ca60a03673717db0b84aa3b89` |
 | 金鳞岂是池中物 | 安卓 | JinlinChizhongwu-v0.4-Android-r2.apk | 452418940 | 2026-12-30 | `f4ef953a034815eb55a41580a43c271c7b2d668973faf7930bef0831b2e58353` |
+| 金鳞岂是池中物 | Windows | JinlinChizhongwu-v0.4-CN.zip | 2132744734 | — | `4b68fe845007f76269df850afb960843d1508bf41af7e0f7202ffbf64d4223dd` |
 | 酒鬼女神的酒诡 | 安卓 | PukeyGoddessShotTrick-v1.0.2-Android-v61.apk | 1587980171 | — | `548b7df397e5c059ce6a785e61f7440ef89293cbe9c5a83040aa90f90e5edcfc` |
 | 酒鬼女神的酒诡 | Windows | PukeyGoddessShotTrick-v1.0.2-CN.zip | 1059632242 | 2026-12-27 | `de8ba8659695fa78e197ff5fdb1de9dfefaaa8b3bb5c409dde639437b8b783aa` |
 | 九界之上 | 安卓 | AboveTheImmortalityRealm-v0.9.1-p-Android-v61.apk | 2048939915 | — | `adeeda021282d67b3be7e8b7f9f5bcd36a37919f83f826af1639c886e35b0e5a` |
@@ -313,7 +314,7 @@
 | 活下去！无人岛生存性活 | 安卓 | mujintou-survival-android-260930.apk | 342302280 | 2026-12-08 | `c6c8cb35c243dce258d05ec73d34a3983d6b396c80076bc88e5405b64519439d` |
 | 活下去！无人岛生存性活 | Windows | mujintou-survival-windows-261011.zip | 480332639 | 2026-12-21 | `e415434366dd35522ec1f5a40b7d0d1405200ee5c183f54e4e52176488ce8692` |
 | 母上攻略 | 安卓 | MushangGonglue-v3.0-Android-r3.apk | 634421207 | 2026-12-29 | `b240cce6a6731c13155b08ec2c1bfef61b16854f91a3c0eebcb13a4024ce59d7` |
-| 母上攻略 | Windows | MushangGonglue-v3.0-CN-r2.zip | 3516905309 | 2026-12-25 | `0c5f08a62b7a492e16da6d5316ffd128f6600f28639b844659bd48240a41366f` |
+| 母上攻略 | Windows | MushangGonglue-v3.0-CN-r4.zip | 3517528646 | — | `26c9bb3d823178ce1ab5a9177cba8d906d29b6ac764ba266416d011921d669e4` |
 | 我的女友是恶霸 | 安卓 | my-bully-is-my-lover-android-261226.apk | 2696361159 | 2026-12-26 | `eb2a99b94114a54d4b89d082fc3c8a95e23628eb48edbf6573590d0654fa8e5a` |
 | 我的女友是恶霸 | Windows | my-bully-is-my-lover-windows-261226.zip | 13693809434 | 2026-12-26 | `0453023173c783848784a2fccbc7fba3b28f6a319763780f1721d62a4baa988a` |
 | 我的可爱室友2 | 安卓 | my-cute-roommate-2-android-261224.apk | 1281501231 | 2026-12-24 | `cee155bb41b82b2ddaf44de5bf0bda9ab46cb588b517ba2741770ca4f3990aae` |
@@ -457,7 +458,7 @@
 | 白诘戒指 | 安卓 | shirotsume-yubiwa-android-261223.apk | 1755457980 | 2026-12-24 | `edb07e96f119adafd3d412b0981917516a9a32843c7e4dc99980e355b8630632` |
 | 糖调！ | 安卓 | shugaten-android-261216.apk | 1262803065 | 2026-12-16 | `777a966805474c2b7893d554b37cc9bc6cc781f622766d22c446e74e81d63cac` |
 | 哥特少女勇闯恶魔城2 | 安卓 | SiNiSistar2-v1.3.1-Android-v62.apk | 565978948 | — | `71a9078b2e36d12c3bca067063dc28d47c420007e245542bf5d5102dae146573` |
-| 哥特少女勇闯恶魔城2 | Windows | SiNiSistar2-v1.3.1-CN-r4.zip | 2590187769 | 2026-12-28 | `3500702c2b9dd53d678b2a815e2c650745019eb0f0f7d7be26ad475bca6ecd8c` |
+| 哥特少女勇闯恶魔城2 | Windows | SiNiSistar2-v1.3.1-CN-r5.zip | 2590192152 | — | `e42c6b62ed3d64077f03b72547e06547ee727f179b45c5f4101b18204e0ef726` |
 | 小杯咖啡 | 安卓 | small-coffee-android-261006.apk | 2506016492 | 2026-12-22 | `7c2f65a1e66b7e168135ec08ca8c0e190861b6246f631b9b278a6985e9446538` |
 | 小杯咖啡 | Windows | small-coffee-windows-261128.zip | 2519128735 | 2026-12-01 | `b6baed03c42aa1d5ccfa8263dd958ca78f9665c4d99f3077497e6e368d3071b2` |
 | 亚洲之子 | 安卓 | son-of-asia-android-261222.apk | 419040108 | 2026-12-25 | `13390301df307ad1ce5fa0ed9625f2f40c4cf2ed17fd31c05c6941b2f38df8d8` |
@@ -481,7 +482,7 @@
 | 流浪狗未婚夫 | 安卓 | stray-dog-fiance-android-261224.apk | 2693697012 | 2026-12-24 | `ff19616854e92c3a11684f5862449ca72e584d937ca362df0a9286c1eee14ab7` |
 | 流浪狗未婚夫 | Windows | stray-dog-fiance-windows-261215.zip | 2825265821 | 2026-12-15 | `0192b794b0896ef35f7ecb1adf699b63b87b2f149059f026c253f482c4f11682` |
 | 魅魔继承者 | 安卓 | Succubus-Successor-v1.060-Android-v62.apk | 933209995 | — | `7178ff099e4e38882b0b91f60a7a0d44b8e45668b0ca2dfb423f13f8ee030e22` |
-| 魅魔继承者 | Windows | Succubus-Successor-v1.0.061-CN-r4.zip | 453116822 | 2026-12-27 | `97842d3ebda9081b9e51ded332693417c406d210f501966c69fc81a7c534eba4` |
+| 魅魔继承者 | Windows | Succubus-Successor-v1.0.061-CN-r5.zip | 453120957 | — | `c9b1614735c2709a8094a203a6db88a7346765b75deb52c639b65f39c4e453bc` |
 | 被夺走的夏天 | 安卓 | summer-stolen-paradise-android-261221.apk | 925408354 | 2026-12-21 | `84e71ee106ea53295c8980e83395dccf1f506c50b6d59a75eed444a8c694b464` |
 | 被夺走的夏天 | Windows | summer-stolen-paradise-windows-261214.zip | 4183395891 | 2026-12-14 | `5ab65415110245ace0f6bc37857548abc0501dfdb855f611334de7b1ed8d356f` |
 | 甜蜜魅魔之家 | 安卓 | sweet-succubus-home-android-261226.apk | 565933962 | 2026-12-26 | `04a1f92efbf3a33a8d477a3d4fd9b06ff60edc023ef5dd7c4adc27a736bd9e19` |

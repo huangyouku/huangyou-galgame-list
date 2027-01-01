@@ -1,6 +1,6 @@
 # 免費黃油網站「黃油庫」：329 款黃遊和中文 Galgame 下載清單
 
-Android 直裝 **329** 款，電腦版 **242** 款，蘋果手機能線上玩 **165** 款。不用註冊，不走百度網盤，沒有解壓縮密碼，點進去就下。
+Android 直裝 **329** 款，電腦版 **243** 款，蘋果手機能線上玩 **165** 款。不用註冊，不走百度網盤，沒有解壓縮密碼，點進去就下。
 
 找免費 Galgame 資源站、黃油網站、黃遊網站的話，這一頁不是網址導航，是能直接下載的清單：成人遊戲（Hgame）的大小和掃毒日期都寫在表裡，每天核一遍，有新的就加，最近一次是 2027-01-01。
 
@@ -21,7 +21,7 @@ Android 直裝 **329** 款，電腦版 **242** 款，蘋果手機能線上玩 **
 
 ## 熱門 20 款
 
-| 遊⁠戲 | 講⁠什⁠麼 | A⁠n⁠d⁠r⁠o⁠i⁠d | 電⁠腦 | 線⁠上⁠玩 |
+| 遊戲 | 講⁠什⁠麼 | A⁠n⁠d⁠r⁠o⁠i⁠d | 電⁠腦 | 線⁠上⁠玩 |
 |---|---|---|---|---|
 | [亞洲之子](https://huangyouku.com/zh-hant/g/son-of-asia) | 在現代都市與山間酒莊之間按時間段調查、交談並推進多角色事件的真人影像模擬遊戲。 | 419 MB \* | 81.64 GB | ✓ |
 | [緋月仙行錄](https://huangyouku.com/zh-hant/g/feiyuexianxinglu) | 亡國公主從頭修仙，一路打回去 | 2.07 GB | 3.74 GB | ✓ |
@@ -80,8 +80,12 @@ Ren'Py 做的中文版有 72 款 Android 直裝包：
 
 ## 最近更新
 
-| 日⁠期 | 遊⁠戲 | 變⁠動 |
+| 日期 | 遊⁠戲 | 變⁠動 |
 |---|---|---|
+| 2027-01-01 | [哥特少女勇闖惡魔城2](https://huangyouku.com/zh-hant/g/sinisistar) | 換了電腦版 |
+| 2027-01-01 | [母上攻略](https://huangyouku.com/zh-hant/g/mushanggonglue) | 換了電腦版 |
+| 2027-01-01 | [魅魔繼承者](https://huangyouku.com/zh-hant/g/succubussuccessor) | 換了電腦版 |
+| 2027-01-01 | [金鱗豈是池中物](https://huangyouku.com/zh-hant/g/jinlinchizhongwu) | 加了電腦版 |
 | 2027-01-01 | [社群審查DX](https://huangyouku.com/zh-hant/g/thecensordx) | 換了 Android 包 |
 | 2027-01-01 | [棘罪修女 ThornSin](https://huangyouku.com/zh-hant/g/jizuixiunv) | 換了 Android 包 |
 | 2027-01-01 | [極品採花郎](https://huangyouku.com/zh-hant/g/romanticescapades) | 換了 Android 包 |
@@ -90,16 +94,12 @@ Ren'Py 做的中文版有 72 款 Android 直裝包：
 | 2027-01-01 | [哥特少女勇闖惡魔城2](https://huangyouku.com/zh-hant/g/sinisistar) | 換了 Android 包 |
 | 2027-01-01 | [管理員的窺視](https://huangyouku.com/zh-hant/g/peepingdormmanager) | 換了 Android 包 |
 | 2027-01-01 | [修幹嘛？二手3C店的闇營業](https://huangyouku.com/zh-hant/g/xiuganma) | 換了 Android 包 |
-| 2027-01-01 | [夜幕之花](https://huangyouku.com/zh-hant/g/yemuzhihuagame) | 換了 Android 包 |
-| 2027-01-01 | [救生員狂熱](https://huangyouku.com/zh-hant/g/lifeguardholic) | 換了 Android 包 |
-| 2027-01-01 | [幸福島幻想](https://huangyouku.com/zh-hant/g/happyislandfantasy) | 換了 Android 包 |
-| 2027-01-01 | [NTR傳說](https://huangyouku.com/zh-hant/g/ntrlegend) | 換了 Android 包 |
 
 ## Galgame 和視覺小說（92）
 
 評分來自視覺小說資料庫 VNDB，滿分 10 分，按評分從高到低排。
 
-| 遊⁠戲 | 原⁠名 | 評⁠分 | 多⁠長 | A⁠n⁠d⁠r⁠o⁠i⁠d | 電⁠腦 | 掃⁠毒 |
+| Galgame 中文版下載 | 原⁠名 | 評⁠分 | 多⁠長 | A⁠n⁠d⁠r⁠o⁠i⁠d | 電⁠腦 | 掃⁠毒 |
 |---|---|---|---|---|---|---|
 | [魔法使之夜](https://huangyouku.com/zh-hant/g/mahoutsukai-no-yoru) | 魔法使いの夜 | 8.62 | 31 小時 | 1.03 GB | — | 2026-12-24 |
 | [幕末盡忠報國烈士傳 MIBURO](https://huangyouku.com/zh-hant/g/bakumatsu-miburo) | 幕末尽忠報国烈士伝 MIBURO | 8.3 | 66 小時 | 1.96 GB | — | 2026-12-24 |
@@ -196,7 +196,7 @@ Ren'Py 做的中文版有 72 款 Android 直裝包：
 
 ## 劇情冒險（48）
 
-| 遊⁠戲 | 原⁠名 | 玩⁠法 | A⁠n⁠d⁠r⁠o⁠i⁠d | 電⁠腦 | 線⁠上⁠玩 | 掃⁠毒 |
+| 劇情黃油中文版下載 | 原⁠名 | 玩⁠法 | A⁠n⁠d⁠r⁠o⁠i⁠d | 電⁠腦 | 線⁠上⁠玩 | 掃⁠毒 |
 |---|---|---|---|---|---|---|
 | [永恆世界](https://huangyouku.com/zh-hant/g/eternumplay) | Eternum | 視覺小說、文字冒險多選項 | 2.82 GB | 11.99 GB | ✓ | — |
 | [創世秩序](https://huangyouku.com/zh-hant/g/the-genesis-order) | The Genesis Order | 視覺小說、點擊探索 | 2.77 GB | 23.87 GB | ✓ | 2026-12-11 |
@@ -224,8 +224,8 @@ Ren'Py 做的中文版有 72 款 Android 直裝包：
 | [忠誠的妻子](https://huangyouku.com/zh-hant/g/devoted-wife) | その日、献身的な妻は身を捧げた。 | 視覺小說、文字冒險多選項 | 883 MB | 877 MB | ✓ | 2026-12-01 |
 | [曦升之城](https://huangyouku.com/zh-hant/g/heliorise) | Heliorise | 視覺小說、文字冒險多選項 | 2.18 GB | 2.98 GB | ✓ | 2026-12-01 |
 | [女子監獄看守](https://huangyouku.com/zh-hant/g/the-prison-guard) | The Prison Guard | 視覺小說、文字冒險多選項 | 1.88 GB | 4.11 GB | ✓ | 2026-12-01 |
-| [我與妹妹](https://huangyouku.com/zh-hant/g/my-sister-and-i) | My Sister & I | 視覺小說、戀愛模擬 | 3.48 GB | 3.85 GB | ✓ | 2026-12-25 |
 | [調教女警 - 無盡墮落的深淵](https://huangyouku.com/zh-hant/g/tiaojiaonvjing) |  | 視覺小說、點擊探索 | 566 MB \* | 9.53 GB | — | — |
+| [我與妹妹](https://huangyouku.com/zh-hant/g/my-sister-and-i) | My Sister & I | 視覺小說、戀愛模擬 | 3.48 GB | 3.85 GB | ✓ | 2026-12-25 |
 | [我的宿舍](https://huangyouku.com/zh-hant/g/my-dorm) | My Dorm | 視覺小說、文字冒險多選項 | 3.46 GB | 3.44 GB | ✓ | 2026-12-18 |
 | [君與彼女與彼女之戀](https://huangyouku.com/zh-hant/g/kimitokanojo) | 君と彼女と彼女の恋。 | 視覺小說、文字冒險多選項 | 566 MB \* | 3.4 GB | — | — |
 | [掌中美母](https://huangyouku.com/zh-hant/g/beautiful-mother) | The Beautiful Mother in the Palm | 視覺小說 | 2.98 GB | 2.98 GB | ✓ | 2026-12-20 |
@@ -238,8 +238,8 @@ Ren'Py 做的中文版有 72 款 Android 直裝包：
 | [豪宅日](https://huangyouku.com/zh-hant/g/mansion-days) | Mansion Days | 視覺小說 | 1.34 GB | 1.09 GB | — | 2026-12-23 |
 | [咖啡時間：神秘誘惑](https://huangyouku.com/zh-hant/g/coffee-break) | Coffee Break | 視覺小說、文字冒險多選項 | 1.78 GB | 1.73 GB | ✓ | 2026-12-01 |
 | [淫婦](https://huangyouku.com/zh-hant/g/jezebel) | Jezebel | 視覺小說、文字冒險多選項 | 2.01 GB | 2.01 GB | ✓ | 2026-12-01 |
+| [金鱗豈是池中物](https://huangyouku.com/zh-hant/g/jinlinchizhongwu) |  | 視覺小說、文字冒險多選項 | 452 MB \* | 2.13 GB | ✓ | — |
 | [跨界沉淪：性愛摔跤秀](https://huangyouku.com/zh-hant/g/going-over) | Going Over | 視覺小說、文字冒險多選項 | 2.95 GB | 2.92 GB | ✓ | 2026-12-01 |
-| [金鱗豈是池中物](https://huangyouku.com/zh-hant/g/jinlinchizhongwu) |  | 視覺小說、文字冒險多選項 | 452 MB \* | — | ✓ | 2026-12-30 |
 | [兩極分化：全動態後宮懸疑](https://huangyouku.com/zh-hant/g/polarity) | Polarity | 視覺小說、文字冒險多選項 | 2.12 GB | 2.09 GB | ✓ | 2026-12-01 |
 | [斬男無數：快感與生存](https://huangyouku.com/zh-hant/g/bodycount) | Bodycount | 視覺小說、文字冒險多選項 | 1.9 GB | 1.89 GB | ✓ | 2026-12-01 |
 | [血親：末日家族的交配](https://huangyouku.com/zh-hant/g/kindread-the-redburns) | Kindread: The Redburns | 視覺小說、文字冒險多選項 | 643 MB | 619 MB | ✓ | 2026-12-01 |
@@ -249,7 +249,7 @@ Ren'Py 做的中文版有 72 款 Android 直裝包：
 
 ## 自由日程沙盒（58）
 
-| 遊⁠戲 | 原⁠名 | 玩⁠法 | A⁠n⁠d⁠r⁠o⁠i⁠d | 電⁠腦 | 線⁠上⁠玩 | 掃⁠毒 |
+| 沙盒黃油中文版下載 | 原⁠名 | 玩⁠法 | A⁠n⁠d⁠r⁠o⁠i⁠d | 電⁠腦 | 線⁠上⁠玩 | 掃⁠毒 |
 |---|---|---|---|---|---|---|
 | [社群審查DX](https://huangyouku.com/zh-hant/g/thecensordx) | The Censor | 點擊探索 | 1.45 GB \* | 915 MB | — | — |
 | [我的幸福人生](https://huangyouku.com/zh-hant/g/myhappylife) | My Happy Life | 回合制RPG | 992 MB | 1.63 GB | ✓ | 2026-12-27 |
@@ -312,7 +312,7 @@ Ren'Py 做的中文版有 72 款 Android 直裝包：
 
 ## 角色扮演 RPG（52）
 
-| 遊⁠戲 | 原⁠名 | 玩⁠法 | A⁠n⁠d⁠r⁠o⁠i⁠d | 電⁠腦 | 線⁠上⁠玩 | 掃⁠毒 |
+| RPG 黃油漢化版下載 | 原⁠名 | 玩⁠法 | A⁠n⁠d⁠r⁠o⁠i⁠d | 電⁠腦 | 線⁠上⁠玩 | 掃⁠毒 |
 |---|---|---|---|---|---|---|
 | [緋月仙行錄](https://huangyouku.com/zh-hant/g/feiyuexianxinglu) | 緋月仙行錄 | 回合制RPG | 2.07 GB | 3.74 GB | ✓ | — |
 | [卡琳的監獄](https://huangyouku.com/zh-hant/g/karrynsprison) | Karryn's Prison | 回合制RPG、時間管理 | 2.27 GB | 2.36 GB | ✓ | — |
@@ -369,7 +369,7 @@ Ren'Py 做的中文版有 72 款 Android 直裝包：
 
 ## 經營養成（42）
 
-| 遊⁠戲 | 原⁠名 | 玩⁠法 | A⁠n⁠d⁠r⁠o⁠i⁠d | 電⁠腦 | 線⁠上⁠玩 | 掃⁠毒 |
+| 經營養成黃油中文版下載 | 原⁠名 | 玩⁠法 | A⁠n⁠d⁠r⁠o⁠i⁠d | 電⁠腦 | 線⁠上⁠玩 | 掃⁠毒 |
 |---|---|---|---|---|---|---|
 | [亞洲之子](https://huangyouku.com/zh-hant/g/son-of-asia) | Son of Asia | 時間管理、點擊探索 | 419 MB \* | 81.64 GB | ✓ | 2026-12-23 |
 | [護身術道場](https://huangyouku.com/zh-hant/g/hushenshudaochang) | 護身術道場 秘密のNTRレッスン | 養成調教 | 942 MB | 883 MB | — | — |
@@ -396,7 +396,7 @@ Ren'Py 做的中文版有 72 款 Android 直裝包：
 | [甜蜜魅魔之家](https://huangyouku.com/zh-hant/g/sweet-succubus-home) | スイートサキュバスホーム | 時間管理、戀愛模擬 | 566 MB \* | 1.9 GB | — | 2026-12-24 |
 | [蛋少女](https://huangyouku.com/zh-hant/g/egg-maiden) | Egg Maiden | 養成調教、經營店鋪城鎮 | 3.02 GB | 3.44 GB | ✓ | 2026-12-12 |
 | [大俠狂想曲](https://huangyouku.com/zh-hant/g/daxiakuangxiangqu) |  | 經營店鋪城鎮、時間管理 | 1.78 GB \* | 1.81 GB | — | — |
-| [母上攻略](https://huangyouku.com/zh-hant/g/mushanggonglue) |  | — | 634 MB | 3.52 GB | — | 2026-12-25 |
+| [母上攻略](https://huangyouku.com/zh-hant/g/mushanggonglue) |  | — | 634 MB | 3.52 GB | — | — |
 | [墮落的聖痕：夜行傳令](https://huangyouku.com/zh-hant/g/ochita-seikon) | 堕ちた聖痕:夜行伝令 | 時間管理、自由日程沙盒 | 2.47 GB | 2.52 GB | ✓ | 2026-12-12 |
 | [轉生酒館](https://huangyouku.com/zh-hant/g/rebirthpub) | Rebirth Pub | 經營店鋪城鎮、地牢探索 | 566 MB \* | 3.92 GB | — | — |
 | [墮落：嶄新世界](https://huangyouku.com/zh-hant/g/fallen-brand-new-world) | Fallen / Brand New World | 經營店鋪城鎮、換裝 | 1.86 GB \* | 1.32 GB | — | 2026-12-25 |
@@ -416,7 +416,7 @@ Ren'Py 做的中文版有 72 款 Android 直裝包：
 
 ## 動作和其他（37）
 
-| 遊⁠戲 | 原⁠名 | 玩⁠法 | A⁠n⁠d⁠r⁠o⁠i⁠d | 電⁠腦 | 線⁠上⁠玩 | 掃⁠毒 |
+| 動作黃油中文版下載 | 原⁠名 | 玩⁠法 | A⁠n⁠d⁠r⁠o⁠i⁠d | 電⁠腦 | 線⁠上⁠玩 | 掃⁠毒 |
 |---|---|---|---|---|---|---|
 | [棘罪修女 ThornSin](https://huangyouku.com/zh-hant/g/jizuixiunv) | ThornSin | 橫向捲軸動作、地牢探索 | 1.3 GB \* | 870 MB | — | — |
 | [殭屍生活](https://huangyouku.com/zh-hant/g/zombiesretreat) | Zombie's Retreat 2: Gridlocked | 生存建造、自由日程沙盒 | 1.89 GB | 1.94 GB | ✓ | — |
@@ -434,8 +434,8 @@ Ren'Py 做的中文版有 72 款 Android 直裝包：
 | [半妖忍少女](https://huangyouku.com/zh-hant/g/banyaorenshaonv) | Half-Demon Shinobi | 卡牌構築DBG、回合制RPG | 2.17 GB | 3.92 GB | ✓ | — |
 | [透明人間](https://huangyouku.com/zh-hant/g/toumei-ningen) | 透明人間 | 觸摸互動 | 594 MB | 656 MB | — | 2026-12-15 |
 | [莉可的不可思議差事](https://huangyouku.com/zh-hant/g/riko-no-fushigi-na-otsukai) | リコの不思議なお使い | 動作RPG、地牢探索 | 1.66 GB | 2.4 GB | ✓ | 2026-12-19 |
-| [酒吧嬌寵 SS](https://huangyouku.com/zh-hant/g/pubpet) | PUBPET | 賭博撲克麻將、卡牌對戰 | 750 MB \* | 678 MB | — | — |
 | [為了不被發現穿著裸大衣的塞雷卡](https://huangyouku.com/zh-hant/g/saileika) | バレないように裸コートで露出するセレカさん | 3D動作 | 1.95 GB \* | 1.58 GB | — | — |
+| [酒吧嬌寵 SS](https://huangyouku.com/zh-hant/g/pubpet) | PUBPET | 賭博撲克麻將、卡牌對戰 | 750 MB \* | 678 MB | — | — |
 | [刀劍江湖路](https://huangyouku.com/zh-hant/g/daojianjianghulu) | Path of Kung Fu | 橫向捲軸動作、動作RPG | 566 MB \* | 7.82 GB | — | — |
 | [髒亂房間的公主](https://huangyouku.com/zh-hant/g/obeya-no-hime) | 汚部屋の姫 ～更生or堕落Hシミュレーション～ | 觸摸互動、養成調教 | 50 MB | 105 MB | — | 2026-12-24 |
 | [涼花醬的煩惱](https://huangyouku.com/zh-hant/g/lianghuajiang) | 涼花ちゃんの悩み | 3D動作、換裝 | 566 MB \* | 2.49 GB | — | — |
