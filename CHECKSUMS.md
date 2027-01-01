@@ -189,7 +189,8 @@
 | 我的世界H版 | Windows | hornycraft-windows-261230.zip | 3953112056 | 2026-12-30 | `54bdd64e59e6bcc2df48d1f7ceb6a31bfd1427b02b7532ebeea1d02f141ed170` |
 | 混沌之子 | 安卓 | hundun-zhizi-android-261221.apk | 868474822 | 2026-12-21 | `33c37da6c4a1695021ed1621ad7772c36df7adbe03347ff56f68a01f56d658f6` |
 | 混沌之子 | Windows | hundun-zhizi-windows-261116.zip | 905093515 | 2026-12-25 | `b061146e39506431442f81a4f3e03b19a0e0c07408cd3cd8091c07d17591df5f` |
-| 护身术道场 | 安卓 | SelfDefenseDojo-v1.9.12-Android.apk | 941597969 | 2026-12-28 | `ec924a0ea594ae7c43acf7a1ea9429983a986f4acfcd34ea20ab4e83e9ae5e66` |
+| 护身术道场 | 安卓 | SelfDefenseDojo-v1.9.12-Android-v6.apk | 941606161 | — | `5143f7baa4b69a1d95fc2a768578e1115f9a7e8f43e2d4011ab1d6fc732e55e8` |
+| 护身术道场 | Windows | SelfDefenseDojo-v1.9.14-CN.zip | 882968682 | — | `864f6f133fec083e005144a8ce04a727227c78a3e0f6439d960ba0198a7218d1` |
 | 不可以！同居生活 | 安卓 | ikenai-dousei-life-android-261226.apk | 1067297662 | 2026-12-26 | `c216b7e3cdaf46c571d9fdc1566a0060d25a90836fddc645ceddf0dd0ab2b6d2` |
 | 不可以！同居生活 | Windows | ikenai-dousei-life-windows-260921.zip | 1207349618 | 2026-12-25 | `5a9e1d209ef67bba4b34545b597f7be331e0d146fa1eac3fdbba50a9112484b1` |
 | 死命必守！ | 安卓 | inochi-ni-kaetemo-android-250701.apk | 1973610153 | 2026-12-15 | `612d95a7157acff7ce67b2695d455caa8ece137a1d91927373016bb9c6fc77a3` |
@@ -197,7 +198,7 @@
 | 异世界觉醒 | 安卓 | isekai-awakening-android-261224.apk | 337987198 | 2026-12-24 | `507571db97229d216b6442776461a4344ba94febbeeeb089bd9a59dd244f8396` |
 | 异世界觉醒 | Windows | isekai-awakening-windows-261222.zip | 436881700 | 2026-12-22 | `a957cf5a53c12a8cacacf5bcd74bb4f27d1b8b39e164695450fec6601737d438` |
 | 异世界王国淫乱后宫 | 安卓 | isekai-harem-android-261223.apk | 1741663232 | 2026-12-23 | `e52961a354cc661da6d7675101c87dee807d76c6d3f634025ddfd5c3262c7523` |
-| 异世界NTR旅馆 | 安卓 | isekai-ntr-inn-android-261229.apk | 565937988 | 2026-12-29 | `e83a8343559be42240d7aa0015cd4f4b1108afd43ce7dcbe684d719d716dba64` |
+| 异世界NTR旅馆 | 安卓 | isekai-ntr-inn-android-270101.apk | 566011786 | 2027-01-01 | `cc31c152b23d47239b65e86e37768f992ac865804cd275062f3b844c01d14837` |
 | 异世界NTR旅馆 | Windows | isekai-ntr-inn-windows-270101.zip | 5063506992 | 2027-01-01 | `ab31e101c54821bf51a24fe9bfaa485d1097f9c7ea6a5f5df00e7816993efcb3` |
 | 重生之岛 | 安卓 | island-of-rebirth-android-261224.apk | 2320750843 | 2026-12-24 | `8c0af0727adf337f483c1a06649da46365b1ca7a89171532c643d76d0999681b` |
 | 重生之岛 | Windows | island-of-rebirth-windows-261016.zip | 2394046073 | 2026-12-18 | `2cee7849fcf5735145a912abdff72d8ee749786f7bcf2af556b6c76de015fa76` |
@@ -308,7 +309,7 @@
 | 活下去！无人岛生存性活 | 安卓 | mujintou-survival-android-260930.apk | 342302280 | 2026-12-08 | `c6c8cb35c243dce258d05ec73d34a3983d6b396c80076bc88e5405b64519439d` |
 | 活下去！无人岛生存性活 | Windows | mujintou-survival-windows-261011.zip | 480332639 | 2026-12-21 | `e415434366dd35522ec1f5a40b7d0d1405200ee5c183f54e4e52176488ce8692` |
 | 母上攻略 | 安卓 | MushangGonglue-v3.0-Android-r3.apk | 634421207 | 2026-12-29 | `b240cce6a6731c13155b08ec2c1bfef61b16854f91a3c0eebcb13a4024ce59d7` |
-| 母上攻略 | Windows | MushangGonglue-v3.0-CN-r3.zip | 3517526426 | — | `8f41020a523e98db546f4f0b3aacd9200da3f30056983ef276e826e9b2bfc583` |
+| 母上攻略 | Windows | MushangGonglue-v3.0-CN-r2.zip | 3516905309 | 2026-12-25 | `0c5f08a62b7a492e16da6d5316ffd128f6600f28639b844659bd48240a41366f` |
 | 我的女友是恶霸 | 安卓 | my-bully-is-my-lover-android-261226.apk | 2696361159 | 2026-12-26 | `eb2a99b94114a54d4b89d082fc3c8a95e23628eb48edbf6573590d0654fa8e5a` |
 | 我的女友是恶霸 | Windows | my-bully-is-my-lover-windows-261226.zip | 13693809434 | 2026-12-26 | `0453023173c783848784a2fccbc7fba3b28f6a319763780f1721d62a4baa988a` |
 | 我的可爱室友2 | 安卓 | my-cute-roommate-2-android-261224.apk | 1281501231 | 2026-12-24 | `cee155bb41b82b2ddaf44de5bf0bda9ab46cb588b517ba2741770ca4f3990aae` |

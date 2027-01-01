@@ -1450,8 +1450,8 @@
    "id": "daojianjianghulu",
    "name": "刀剑江湖路",
    "name_hant": "刀劍江湖路",
-   "about": "横版像素江湖武侠动作角色扮演，在多派系门派与江湖任务之间自由切磋成长",
-   "about_hant": "橫向捲軸像素江湖武俠動作角色扮演，在多派系門派與江湖任務之間自由切磋成長",
+   "about": "以传统武侠剧情和横版动作战斗为核心的江湖角色扮演，五大门派故事线之外还能建帮派、运镖、参加武林大会",
+   "about_hant": "以傳統武俠劇情和橫向捲軸動作戰鬥為核心的江湖角色扮演，五大門派故事線之外還能建幫派、運鏢、參加武林大會",
    "original": "Path of Kung Fu",
    "part": "动作和其他",
    "play": [
@@ -3146,13 +3146,19 @@
    "hours": 0,
    "url": "https://huangyouku.com/g/hushenshudaochang",
    "android": {
-    "file": "SelfDefenseDojo-v1.9.12-Android.apk",
-    "size": 941597969,
-    "sha256": "ec924a0ea594ae7c43acf7a1ea9429983a986f4acfcd34ea20ab4e83e9ae5e66",
+    "file": "SelfDefenseDojo-v1.9.12-Android-v6.apk",
+    "size": 941606161,
+    "sha256": "5143f7baa4b69a1d95fc2a768578e1115f9a7e8f43e2d4011ab1d6fc732e55e8",
     "version": "v1.9.12",
-    "scanned": "2026-12-28"
+    "scanned": ""
    },
-   "windows": null,
+   "windows": {
+    "file": "SelfDefenseDojo-v1.9.14-CN.zip",
+    "size": 882968682,
+    "sha256": "864f6f133fec083e005144a8ce04a727227c78a3e0f6439d960ba0198a7218d1",
+    "version": "v1.9.14",
+    "scanned": ""
+   },
    "online": false
   },
   {
@@ -3291,12 +3297,12 @@
    "hours": 0,
    "url": "https://huangyouku.com/g/isekai-ntr-inn",
    "android": {
-    "file": "isekai-ntr-inn-android-261229.apk",
-    "size": 565937988,
-    "sha256": "e83a8343559be42240d7aa0015cd4f4b1108afd43ce7dcbe684d719d716dba64",
-    "version": "1.17",
-    "scanned": "2026-12-29",
-    "first_run": "第一次打开要在应用里再下 3.7 GB，请连 Wi-Fi，手机先留 10 GB 空间"
+    "file": "isekai-ntr-inn-android-270101.apk",
+    "size": 566011786,
+    "sha256": "cc31c152b23d47239b65e86e37768f992ac865804cd275062f3b844c01d14837",
+    "version": "v2.14",
+    "scanned": "2027-01-01",
+    "first_run": "第一次打开要在应用里再下 5.0 GB，请连 Wi-Fi，手机先留 12 GB 空间"
    },
    "windows": {
     "file": "isekai-ntr-inn-windows-270101.zip",
@@ -4332,8 +4338,8 @@
    "id": "laosig",
    "name": "老司G 不塞车只塞你",
    "name_hant": "老司G 不塞車只塞你",
-   "about": "以都市网约车司机日常接单为主线的多分支模拟剧情游戏，在昼夜穿梭中触发各类事件",
-   "about_hant": "以都市網約車司機日常接單為主線的多分支模擬劇情遊戲，在晝夜穿梭中觸發各類事件",
+   "about": "计程车司机每天出车，用叫车软件挑选乘客，在送往目的地的路上推进对话与各类事件",
+   "about_hant": "計程車司機每天出車，用叫車軟體挑選乘客，在送往目的地的路上推進對話與各類事件",
    "original": "Ride Me, Taxi Driver",
    "part": "自由日程沙盒",
    "play": [
@@ -4824,8 +4830,8 @@
    "id": "marriedintohell",
    "name": "最终魔王是岳母",
    "name_hant": "最終魔王是岳母",
-   "about": "以新婚家庭日常与多角色关系抉择为主线的多分支视觉小说",
-   "about_hant": "以新婚家庭日常與多角色關係抉擇為主線的多分支視覺小說",
+   "about": "恶魔贵族为了向魔王提亲，带着出走的公主穿越十八层试炼，在大富翁式掷骰棋盘上触发事件、强化装备与自动战斗",
+   "about_hant": "惡魔貴族為了向魔王提親，帶著出走的公主穿越十八層試煉，在大富翁式擲骰棋盤上觸發事件、強化裝備與自動戰鬥",
    "original": "Married Into Hell",
    "part": "角色扮演 RPG",
    "play": [
@@ -5182,11 +5188,11 @@
     "scanned": "2026-12-29"
    },
    "windows": {
-    "file": "MushangGonglue-v3.0-CN-r3.zip",
-    "size": 3517526426,
-    "sha256": "8f41020a523e98db546f4f0b3aacd9200da3f30056983ef276e826e9b2bfc583",
+    "file": "MushangGonglue-v3.0-CN-r2.zip",
+    "size": 3516905309,
+    "sha256": "0c5f08a62b7a492e16da6d5316ffd128f6600f28639b844659bd48240a41366f",
     "version": "v3.0",
-    "scanned": ""
+    "scanned": "2026-12-25"
    },
    "online": false
   },
@@ -8762,8 +8768,8 @@
    "id": "tongjisheng2",
    "name": "同级生2 重制版",
    "name_hant": "同級生2 重製版",
-   "about": "经典恋爱模拟游戏高清重制版，在暑假两周内走遍城镇街区结识多位女主角并触发多线结局",
-   "about_hant": "經典戀愛模擬遊戲高畫質重製版，在暑假兩週內走遍城鎮街區結識多位女主角並觸發多線結局",
+   "about": "经典校园恋爱冒险《同级生2》的全高清重制版，保留地图自由移动与时间日程玩法，新增简易模式，并收录外传《毕业生》",
+   "about_hant": "經典校園戀愛冒險《同級生2》的全高畫質重製版，保留地圖自由移動與時間日程玩法，新增簡易模式，並收錄外傳《畢業生》",
    "original": "",
    "part": "自由日程沙盒",
    "play": [
@@ -9703,6 +9709,34 @@
  "changes": [
   [
    "2027-01-01",
+   "hushenshudaochang",
+   "护身术道场",
+   "護身術道場",
+   "换了安卓包"
+  ],
+  [
+   "2027-01-01",
+   "hushenshudaochang",
+   "护身术道场",
+   "護身術道場",
+   "加了电脑版"
+  ],
+  [
+   "2027-01-01",
+   "isekai-ntr-inn",
+   "异世界NTR旅馆",
+   "異世界NTR旅館",
+   "换了安卓包，1.17 → v2.14"
+  ],
+  [
+   "2027-01-01",
+   "mushanggonglue",
+   "母上攻略",
+   "母上攻略",
+   "换了电脑版"
+  ],
+  [
+   "2027-01-01",
    "yemuzhihuagame",
    "夜幕之花",
    "夜幕之花",
@@ -9952,34 +9986,6 @@
    "大侠狂想曲",
    "大俠狂想曲",
    "换了安卓包"
-  ],
-  [
-   "2026-12-31",
-   "hehuanzongnvxiuchuan",
-   "合欢宗女修传",
-   "合歡宗女修傳",
-   "换了安卓包"
-  ],
-  [
-   "2026-12-31",
-   "xiersidamaoxian",
-   "希尔丝大冒险",
-   "希爾絲大冒險",
-   "换了安卓包"
-  ],
-  [
-   "2026-12-31",
-   "cangsezhiguang",
-   "苍色之光与魔剑锻造师",
-   "蒼色之光與魔劍鍛造師",
-   "换了安卓包"
-  ],
-  [
-   "2026-12-31",
-   "marriedintohell",
-   "最终魔王是岳母",
-   "最終魔王是岳母",
-   "新增"
   ]
  ]
 }

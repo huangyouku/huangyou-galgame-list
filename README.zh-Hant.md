@@ -1,6 +1,6 @@
 # 免費黃油網站「黃油庫」：325 款黃遊和中文 Galgame 下載清單
 
-Android 直裝 **325** 款，電腦版 **237** 款，蘋果手機能線上玩 **163** 款。不用註冊，不走雲端硬碟，沒有解壓縮密碼。
+Android 直裝 **325** 款，電腦版 **238** 款，蘋果手機能線上玩 **163** 款。不用註冊，不走雲端硬碟，沒有解壓縮密碼。
 
 想找黃油網站、黃遊網站的話，這一頁不是網址導航，是能直接下載的黃油資源清單，成人遊戲（Hgame）的大小和掃毒日期都寫在表裡。
 
@@ -22,6 +22,10 @@ Android 直裝 **325** 款，電腦版 **237** 款，蘋果手機能線上玩 **
 
 | 日⁠期 | 遊⁠戲 | 變⁠動 |
 |---|---|---|
+| 2027-01-01 | [護身術道場](https://huangyouku.com/zh-hant/g/hushenshudaochang) | 換了 Android 包 |
+| 2027-01-01 | [護身術道場](https://huangyouku.com/zh-hant/g/hushenshudaochang) | 加了電腦版 |
+| 2027-01-01 | [異世界NTR旅館](https://huangyouku.com/zh-hant/g/isekai-ntr-inn) | 換了 Android 包，1.17 → v2.14 |
+| 2027-01-01 | [母上攻略](https://huangyouku.com/zh-hant/g/mushanggonglue) | 換了電腦版 |
 | 2027-01-01 | [夜幕之花](https://huangyouku.com/zh-hant/g/yemuzhihuagame) | 換了電腦版 |
 | 2027-01-01 | [影色漸染 ～阿斯林頓的妹神官～](https://huangyouku.com/zh-hant/g/yingsejianran) | 換了電腦版 |
 | 2027-01-01 | [納迪亞之寶](https://huangyouku.com/zh-hant/g/nadiyazhibao) | 換了電腦版 |
@@ -30,10 +34,6 @@ Android 直裝 **325** 款，電腦版 **237** 款，蘋果手機能線上玩 **
 | 2027-01-01 | [緋色修仙錄](https://huangyouku.com/zh-hant/g/feisexiuxianlu) | 換了電腦版 |
 | 2027-01-01 | [異世界NTR旅館](https://huangyouku.com/zh-hant/g/isekai-ntr-inn) | 新增 |
 | 2027-01-01 | [NTR大師](https://huangyouku.com/zh-hant/g/ntrmaster) | 換了 Android 包，v1.0.5 → v1.0.7 |
-| 2027-01-01 | [NTR大師](https://huangyouku.com/zh-hant/g/ntrmaster) | 換了電腦版，v1.0.5 → v1.0.7 |
-| 2027-01-01 | [為了不被發現穿著裸大衣的塞雷卡](https://huangyouku.com/zh-hant/g/saileika) | 換了 Android 包 |
-| 2027-01-01 | [辦公室的窺視](https://huangyouku.com/zh-hant/g/peepingofficeworker) | 換了 Android 包 |
-| 2027-01-01 | [詛咒鎧甲](https://huangyouku.com/zh-hant/g/cursedarmor) | 換了電腦版 |
 
 ## 熱門 20 款
 
@@ -43,7 +43,7 @@ Android 直裝 **325** 款，電腦版 **237** 款，蘋果手機能線上玩 **
 | [緋月仙行錄](https://huangyouku.com/zh-hant/g/feiyuexianxinglu) | 亡國公主從頭修仙，一路打回去 | 2.07 GB | 3.74 GB | ✓ |
 | [永恆世界](https://huangyouku.com/zh-hant/g/eternumplay) | 連上虛擬世界的高中生活，在魔法學院、西部小鎮和霓虹街區之間來回跑 | 2.82 GB | 11.99 GB | ✓ |
 | [社群審查DX](https://huangyouku.com/zh-hant/g/thecensordx) | 扮演社群平台內容審查員，白天審核帖子，下班走訪公寓居民推進多線劇情 | 1.45 GB \* | 915 MB | — |
-| [護身術道場](https://huangyouku.com/zh-hant/g/hushenshudaochang) | 在道場與海邊小鎮推進日常訓練、小遊戲與角色故事 | 942 MB | — | — |
+| [護身術道場](https://huangyouku.com/zh-hant/g/hushenshudaochang) | 在道場與海邊小鎮推進日常訓練、小遊戲與角色故事 | 942 MB | 883 MB | — |
 | [我的幸福人生](https://huangyouku.com/zh-hant/g/myhappylife) | 車禍後在陌生的城市醒來，107 個任務 | 992 MB | 1.63 GB | ✓ |
 | [棘罪修女 ThornSin](https://huangyouku.com/zh-hant/g/jizuixiunv) | 修女闖地牢，邊走邊收集聖遺物的橫向捲軸動作 | 1.3 GB \* | 870 MB | — |
 | [殭屍生活](https://huangyouku.com/zh-hant/g/zombiesretreat) | 末日佐米營地的像素生存角色扮演，白天搜尋物資、整修據點並推進故事 | 1.89 GB | 1.94 GB | ✓ |
@@ -335,7 +335,7 @@ Android 直裝 **325** 款，電腦版 **237** 款，蘋果手機能線上玩 **
 | 遊⁠戲 | 原⁠名 | 玩⁠法 | A⁠n⁠d⁠r⁠o⁠i⁠d | 電⁠腦 | 線⁠上⁠玩 | 掃⁠毒 |
 |---|---|---|---|---|---|---|
 | [亞洲之子](https://huangyouku.com/zh-hant/g/son-of-asia) | Son of Asia | 時間管理、點擊探索 | 419 MB \* | 81.64 GB | ✓ | 2026-12-23 |
-| [護身術道場](https://huangyouku.com/zh-hant/g/hushenshudaochang) | 護身術道場 秘密のNTRレッスン | 養成調教 | 942 MB | — | — | 2026-12-28 |
+| [護身術道場](https://huangyouku.com/zh-hant/g/hushenshudaochang) | 護身術道場 秘密のNTRレッスン | 養成調教 | 942 MB | 883 MB | — | — |
 | [異族崛起](https://huangyouku.com/zh-hant/g/jikage-rising) | Jikage Rising | 經營店鋪城鎮、養成調教 | 1.67 GB | 1.74 GB | ✓ | 2026-12-24 |
 | [NTR狂熱](https://huangyouku.com/zh-hant/g/ntraholic) | Ntraholic | 養成調教、時間管理 | 1.16 GB \* | 661 MB | — | 2026-12-27 |
 | [哥布林巢穴 統一版](https://huangyouku.com/zh-hant/g/gebulinchaoxue) | ゴブリンの巣穴 | 時間管理、戰棋SRPG | 3.61 GB \* | 3.61 GB | — | — |
@@ -349,7 +349,7 @@ Android 直裝 **325** 款，電腦版 **237** 款，蘋果手機能線上玩 **
 | [墮落精靈·芙蕾雅](https://huangyouku.com/zh-hant/g/duoluojingling) | Fallen Elf Freya | 養成調教、時間管理 | 521 MB | 1.2 GB | — | 2026-12-27 |
 | [後宮!牧場生活](https://huangyouku.com/zh-hant/g/harem-bokujou-life) | ハーレム!牧場らいふ | 時間管理、自由日程沙盒 | 1 GB | 970 MB | ✓ | 2026-12-21 |
 | [母愛](https://huangyouku.com/zh-hant/g/mu-ai) | 28歳童貞である僕が母を姦した | 養成調教、時間管理 | 372 MB | 388 MB | — | 2026-12-15 |
-| [異世界NTR旅館](https://huangyouku.com/zh-hant/g/isekai-ntr-inn) | 異世界NTR旅館 ～恋人と妹が知らない間に奪われていく～ | 時間管理、經營店鋪城鎮 | 566 MB \* | 5.06 GB | — | 2026-12-29 |
+| [異世界NTR旅館](https://huangyouku.com/zh-hant/g/isekai-ntr-inn) | 異世界NTR旅館 ～恋人と妹が知らない間に奪われていく～ | 時間管理、經營店鋪城鎮 | 566 MB \* | 5.06 GB | — | 2027-01-01 |
 | [戀愛拉麵海嶽亭](https://huangyouku.com/zh-hant/g/kurage-life) | くらげらいふ | 經營店鋪城鎮、養成調教 | 1.84 GB | 1.88 GB | ✓ | 2026-12-07 |
 | [NTR大師](https://huangyouku.com/zh-hant/g/ntrmaster) | NTR Master | 養成調教 | 1.81 GB | 3.8 GB | — | — |
 | [隔壁太太今天也獨自一人 2](https://huangyouku.com/zh-hant/g/gebitaitai2) | おとなりの奥様は今日も独り2 遅咲きの青い春 | 時間管理、視覺小說 | 761 MB | 813 MB | — | 2026-12-31 |
@@ -359,7 +359,7 @@ Android 直裝 **325** 款，電腦版 **237** 款，蘋果手機能線上玩 **
 | [甜蜜魅魔之家](https://huangyouku.com/zh-hant/g/sweet-succubus-home) | スイートサキュバスホーム | 時間管理、戀愛模擬 | 566 MB \* | 1.9 GB | — | 2026-12-24 |
 | [蛋少女](https://huangyouku.com/zh-hant/g/egg-maiden) | Egg Maiden | 養成調教、經營店鋪城鎮 | 3.02 GB | 3.44 GB | ✓ | 2026-12-12 |
 | [大俠狂想曲](https://huangyouku.com/zh-hant/g/daxiakuangxiangqu) |  | 經營店鋪城鎮、時間管理 | 1.78 GB \* | 1.81 GB | — | 2026-12-25 |
-| [母上攻略](https://huangyouku.com/zh-hant/g/mushanggonglue) |  | — | 634 MB | 3.52 GB | — | — |
+| [母上攻略](https://huangyouku.com/zh-hant/g/mushanggonglue) |  | — | 634 MB | 3.52 GB | — | 2026-12-25 |
 | [墮落的聖痕：夜行傳令](https://huangyouku.com/zh-hant/g/ochita-seikon) | 堕ちた聖痕:夜行伝令 | 時間管理、自由日程沙盒 | 2.47 GB | 2.52 GB | ✓ | 2026-12-12 |
 | [轉生酒館](https://huangyouku.com/zh-hant/g/rebirthpub) | Rebirth Pub | 經營店鋪城鎮、地牢探索 | 566 MB \* | 3.92 GB | — | 2026-12-27 |
 | [墮落：嶄新世界](https://huangyouku.com/zh-hant/g/fallen-brand-new-world) | Fallen / Brand New World | 經營店鋪城鎮、換裝 | 1.86 GB \* | 1.32 GB | — | 2026-12-25 |
@@ -396,8 +396,8 @@ Android 直裝 **325** 款，電腦版 **237** 款，蘋果手機能線上玩 **
 | [半妖忍少女](https://huangyouku.com/zh-hant/g/banyaorenshaonv) | Half-Demon Shinobi | 卡牌構築DBG、回合制RPG | 2.17 GB | 3.92 GB | ✓ | — |
 | [透明人間](https://huangyouku.com/zh-hant/g/toumei-ningen) | 透明人間 | 觸摸互動 | 594 MB | 656 MB | — | 2026-12-15 |
 | [莉可的不可思議差事](https://huangyouku.com/zh-hant/g/riko-no-fushigi-na-otsukai) | リコの不思議なお使い | 動作RPG、地牢探索 | 1.66 GB | 2.4 GB | ✓ | 2026-12-19 |
-| [刀劍江湖路](https://huangyouku.com/zh-hant/g/daojianjianghulu) | Path of Kung Fu | 橫向捲軸動作、動作RPG | 566 MB \* | 7.82 GB | — | — |
 | [為了不被發現穿著裸大衣的塞雷卡](https://huangyouku.com/zh-hant/g/saileika) | バレないように裸コートで露出するセレカさん | 3D動作 | 1.95 GB \* | 1.58 GB | — | — |
+| [刀劍江湖路](https://huangyouku.com/zh-hant/g/daojianjianghulu) | Path of Kung Fu | 橫向捲軸動作、動作RPG | 566 MB \* | 7.82 GB | — | — |
 | [髒亂房間的公主](https://huangyouku.com/zh-hant/g/obeya-no-hime) | 汚部屋の姫 ～更生or堕落Hシミュレーション～ | 觸摸互動、養成調教 | 50 MB | 105 MB | — | 2026-12-23 |
 | [涼花醬的煩惱](https://huangyouku.com/zh-hant/g/lianghuajiang) | 涼花ちゃんの悩み | 3D動作、換裝 | 566 MB \* | 2.49 GB | — | 2026-12-25 |
 | [薇薇與魔法之島](https://huangyouku.com/zh-hant/g/vivi-to-mahou-no-shima) | ヴィヴィと魔法の島 | 橫向捲軸動作 | 1.4 GB \* | 920 MB | — | 2026-12-24 |
